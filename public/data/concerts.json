@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-11-28T23:26:05.347Z",
+  "lastSyncTime": "2026-11-29T05:39:21.028Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 15,
@@ -626,7 +626,7 @@
       "originalDateStr": "Sat, Dec 12, 2026, 03:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 3000,
-      "maxPrice": 4000,
+      "maxPrice": 5000,
       "ticketLink": "https://www.ticketsministry.com/concerts/rise-up/22c0ea46-81ea-46cc-b4c0-34ec2702067d",
       "status": "active",
       "tags": [
