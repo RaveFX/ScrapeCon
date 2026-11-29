@@ -1,127 +1,12 @@
 {
-  "lastSyncTime": "2026-11-29T05:39:21.028Z",
+  "lastSyncTime": "2026-11-29T15:03:18.071Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 15,
-    "TicketsMinistry": 73,
-    "Total": 88
+    "OneTicket": 14,
+    "TicketsMinistry": 68,
+    "Total": 82
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1387",
-      "source": "TicketsMinistry",
-      "name": "WONDERLAND - 2026",
-      "description": "<p>Get ready for 𝐨𝐧𝐞 𝐡𝐞𝐥𝐥 𝐨𝐟 𝐚 𝐉𝐎𝐔𝐑𝐍𝐄𝐘! 🔥</p><p>On 28th November 2026, Colombo is about to experience an electrifying EDM designed for true ravers. Expect mind-blowing music, incredible vibes, great energy, & an unforgettable experience from start to finish.</p><p>🎧 The Artists? That’s a surprise. 👀The lineup will be revealed at a later date.</p><p>Save the date. Come hungry. Leave unforgettable. 🔥</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TtvqgYw7LTc24WPgSCr8bWtvMc8bGQ7HYjhmQJLO.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/lff3V0aZtwrkCo04v0WIek0uTy7IWEGaOtK3KWTA.png",
-      "venue": "Mount Lavinia Hotel",
-      "city": "Mount Lavinia",
-      "dateTime": "2026-11-28T10:00:00.000Z",
-      "originalDateStr": "Sat, Nov 28, 2026, 03:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 7000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/wonderland-2026/6afa92f3d980c",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.833142693164847,
-      "longitude": 79.85933297499568
-    },
-    {
-      "id": "ticketsministry-1260",
-      "source": "TicketsMinistry",
-      "name": "WONDERLAND 2026",
-      "description": "<p>Get ready for 𝐨𝐧𝐞 𝐡𝐞𝐥𝐥 𝐨𝐟 𝐚 𝐉𝐎𝐔𝐑𝐍𝐄𝐘! 🔥</p><p>On 28th November 2026, Colombo is about to experience an electrifying EDM designed for true ravers. Expect mind-blowing music, incredible vibes, great energy, & an unforgettable experience from start to finish.</p><p>🎧 The Artists? That’s a surprise. 👀The lineup will be revealed at a later date.</p><p>Save the date. Come hungry. Leave unforgettable. 🔥</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TtvqgYw7LTc24WPgSCr8bWtvMc8bGQ7HYjhmQJLO.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/lff3V0aZtwrkCo04v0WIek0uTy7IWEGaOtK3KWTA.png",
-      "venue": "Mount Lavinia Hotel",
-      "city": "Mount Lavinia",
-      "dateTime": "2026-11-28T10:00:00.000Z",
-      "originalDateStr": "Sat, Nov 28, 2026, 03:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/wonderland-2026/546633af-e2fe-4db6-bf39-fb47e5f297b3",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.833142693164847,
-      "longitude": 79.85933297499568
-    },
-    {
-      "id": "ticketsministry-1257",
-      "source": "TicketsMinistry",
-      "name": "NEWSCHOOLCOMMUNITY",
-      "description": "<p>NEWSCHOOLCOMMUNITY </p><p>Cheers to a night in its own dimension. 🥂🌇✨</p><p>🗓️ 28th November 2026</p><p>⏰ 6PM to Dawn</p><p>📍Colombo, Sri Lanka</p><p>#NEWCHOOLCOMMUNITY #DimuthK #Kyotto #AllNightLong #GLOBALPRESENCE #BerniTurletti #INTHEMOMENT #THEMEMBERSONLY</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/55gilJn6TldpUiGAFBaSoAPi4V6VfAAWNHHVgaI4.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/moSjnNqHzjVXqIDp7nMhnbEIcCAfADjtEeWC1PxJ.jpg",
-      "venue": "Port City Colombo",
-      "city": "Colombo 01",
-      "dateTime": "2026-11-28T18:00:00.000Z",
-      "originalDateStr": "Sat, Nov 28, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 80000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/newschoolcommunity/6a81de7039645",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.93209148908351,
-      "longitude": 79.82232014775676
-    },
-    {
-      "id": "ticketsministry-1367",
-      "source": "TicketsMinistry",
-      "name": "VAZIAN'S NIGHT WITH MARIANS",
-      "description": "<p>🎶✨ **VAZIANS’ NIGHT 2026 – THE ULTIMATE MUSICAL EXPERIENCE!** ✨🎶</p><p> 🔥 One Night. One Stage. Unforgettable Memories! 🔥 </p><p>Get ready for an electrifying musical night with MARIANS featuring SAJITH PERERA, alongside an incredible lineup of talented artists! 🎤🎸💃 </p><p>📅 Date: 28th November 2026 </p><p>📍Venue: Grandezza, Negombo </p><p>⏰ Time: 8.00 PM onwards </p><p>🎟️ Tickets:LKR 6,000 </p><p></p><p>💙 Proudly organized by the Old Boys’ Association of St. Joseph Vaz College.</p><p> 🎉 Great Music | Great Friends | Great Memories 🎟️ Grab your tickets now </p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/9eRyGR7t0eFY2iMgf2RDxWAIvRrW8S6uVJaeMiVl.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/SzaJNZtI58i4D61iDStrsQJeuGllzawp9a314ESR.jpg",
-      "venue": "Grandeeza Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2026-11-28T20:00:00.000Z",
-      "originalDateStr": "Sun, Nov 29, 2026, 01:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/vazians-night-with-marians/6ae1b91dbd5fe",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.182460707392528,
-      "longitude": 79.86020890635984
-    },
-    {
-      "id": "ticketsministry-1411",
-      "source": "TicketsMinistry",
-      "name": "BOOMTOWN WITH ISKOLE MAGE 2026",
-      "description": "<p>Experience an unforgettable musical night! Organized by PPA CCK, \"Iskole Mage 2026\" proudly features the spectacular FM Derana BOOM TOWN concert. Enjoy an electrifying live performance by AVATAR on November 28th, from 8:00 PM onwards, at the Kuliyapitiya Technical College Ground. Secure your tickets today and join us for a premier evening of outstanding live entertainment!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611191843-boomtown-with-iskole-mage-2026-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/fCowKBShuwxf1ObPOV2Sf6azm1hoTnp0RfvSJHMM.jpg",
-      "venue": "Technical Ground Kuliyapitiya",
-      "city": "Kuliyapitiya",
-      "dateTime": "2026-11-28T20:00:00.000Z",
-      "originalDateStr": "Sun, Nov 29, 2026, 01:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/boomtown-with-iskole-mage-2026/6aff1b8a33ab1",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.465291992546237,
-      "longitude": 80.02386807500172
-    },
     {
       "id": "ticketsministry-1277",
       "source": "TicketsMinistry",
@@ -144,30 +29,6 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
-    },
-    {
-      "id": "oneticket-453",
-      "source": "OneTicket",
-      "name": "Alen Bandi (ආලෙන් බැඳී) Live in Concert by Mahiru Senarathne",
-      "description": "Alen Bandi (ආලෙන් බැඳී) Live in Concert by Mahiru Senarathne happening at BMICH KAMATHA. Date & Time: Fri, Dec 4, 2026, 11:30 PM. Tickets start from 5000 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/23323450-b8b7f9a6-389a-48e5-9c40-8b427724b1b7.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/76442939-b272cd91-b1dd-43df-9939-5323b6c562d7.jpg",
-      "venue": "BMICH KAMATHA",
-      "city": "BMICH KAMATHA",
-      "dateTime": "2026-12-04T18:00:00.000Z",
-      "originalDateStr": "Fri, Dec 4, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 5000,
-      "ticketLink": "https://oneticket.lk/event/alen-bandi-live-in-concert-by-mahiru-senarathne",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.9011,
-      "longitude": 79.8736
     },
     {
       "id": "ticketsministry-1391",
@@ -263,29 +124,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1247",
-      "source": "TicketsMinistry",
-      "name": "FDY 0",
-      "description": "<p>Flying Dust Festival 2026 Year-0 </p><p>Artist - Mariano Mellino | Noiyse Project | Ultra | Kyotto | Maze 28</p><p>Date - 05th December 2026</p><p>Location - Port City Colombo Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/202608111115-fdy-0-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/202608111115-fdy-0-thumbnail.jpg",
-      "venue": "Colombo",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-05T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 7000,
-      "maxPrice": 45000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/fdy-0/6a7ab6e294f3b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.921836877837569,
-      "longitude": 79.81500565289788
-    },
-    {
       "id": "ticketsministry-1405",
       "source": "TicketsMinistry",
       "name": "ROOF OVER HER HEAD",
@@ -307,6 +145,29 @@
       ],
       "latitude": 6.915855099999999,
       "longitude": 79.8689539
+    },
+    {
+      "id": "ticketsministry-1247",
+      "source": "TicketsMinistry",
+      "name": "FDY 0",
+      "description": "<p>Flying Dust Festival 2026 Year-0 </p><p>Artist - Mariano Mellino | Noiyse Project | Ultra | Kyotto | Maze 28</p><p>Date - 05th December 2026</p><p>Location - Port City Colombo Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/202608111115-fdy-0-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/202608111115-fdy-0-thumbnail.jpg",
+      "venue": "Colombo",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-05T18:00:00.000Z",
+      "originalDateStr": "Sat, Dec 5, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 7000,
+      "maxPrice": 45000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/fdy-0/6a7ab6e294f3b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.921836877837569,
+      "longitude": 79.81500565289788
     },
     {
       "id": "oneticket-437",
@@ -1080,30 +941,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1399",
-      "source": "TicketsMinistry",
-      "name": "SALLI - AALEY DADDY WITH NEWS",
-      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1351",
       "source": "TicketsMinistry",
       "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
@@ -1126,6 +963,30 @@
       ],
       "latitude": 7.02161270833638,
       "longitude": 79.90873673105374
+    },
+    {
+      "id": "ticketsministry-1399",
+      "source": "TicketsMinistry",
+      "name": "SALLI - AALEY DADDY WITH NEWS",
+      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1365",
@@ -1663,29 +1524,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1707,6 +1545,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1968,15 +1829,15 @@
       "source": "TicketsMinistry",
       "name": "LEGENDS OF LOVE",
       "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/S0RvvBOjzC1mM73j40qB5dwQNbuxw7abnHzZleoc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/jxab576aa4aed4z3xR4CPOVWE5kmRj6bZiCmIf2O.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
       "venue": "Taj Samudra Colombo",
       "city": "Colombo 03",
       "dateTime": "2027-02-13T19:00:00.000Z",
       "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
       "priceCurrency": "LKR",
       "minPrice": 6000,
-      "maxPrice": 10000,
+      "maxPrice": 75000,
       "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
       "status": "active",
       "tags": [
