@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-11-30T06:12:50.360Z",
+  "lastSyncTime": "2026-11-30T20:49:04.243Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 14,
-    "TicketsMinistry": 68,
-    "Total": 82
+    "TicketsMinistry": 69,
+    "Total": 83
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1277",
-      "source": "TicketsMinistry",
-      "name": "SNEHAYE NAGARAYA 5.0",
-      "description": "<p>ප්‍රේමණීය සිත්සතන් ප්‍රේමයෙන් මුණගස්සන මායාකාරීය හවස්වරුව 🌼</p><p>ස්නේහයේනගරය 𝟓.𝟎 - 𝐋𝐞𝐠𝐞𝐧𝐝𝐬 𝐄𝐝𝐢𝐭𝐢𝐨𝐧 </p><p>𝐃𝐚𝐭𝐞 : 𝟐𝟗𝐭𝐡 𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫 𝟐𝟎𝟐𝟔 </p><p>𝐕𝐞𝐧𝐮𝐞 : 𝐌𝐮𝐬𝐚𝐞𝐮𝐬 𝐂𝐨𝐥𝐥𝐞𝐠𝐞 𝐀𝐮𝐝𝐢𝐭𝐨𝐫𝐢𝐮𝐦  </p><p>𝐓𝐢𝐦𝐞 :𝟎𝟕 :𝟑𝟎 𝐏𝐌</p><p>සුනිල් එදිරිසිංහ | T.M.ජයරත්න |  අමරසිරි පීරිස් | කරුණාරත්න දිවුල්ගනේ | කීර්ති පැස්කුවල් | දයාන් විතාරණ</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/zWtAuRzggK6JtTEAv9C3S3dM2T30sNecYg7KXFSd.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iF6JnJCIXr09JulUKtcccwk8ES0fUIngstmkxWZ3.jpg",
-      "venue": "Musaeus College Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-11-29T19:30:00.000Z",
-      "originalDateStr": "Mon, Nov 30, 2026, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/snehaye-nagaraya-50/6a993c1f0b349",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.913580993085938,
-      "longitude": 79.86562587418905
-    },
     {
       "id": "ticketsministry-1391",
       "source": "TicketsMinistry",
@@ -1039,9 +1016,9 @@
       "id": "ticketsministry-1335",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA - 26TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/JxxSvrG26Gk1lqiIkU9er7jqhCYargCcaQpcNDSU.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/R2O3DYXVrL5JcrXSmvdHcoXiaDjc5cZPVfZpx9Vm.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/T4sscXne4EVi0yr2KMjcrAfPfr2AEN46HiKswq9U.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/FuP8pyAMNQBTAHPCZJtdcqM1peohfwIZmqtFeVHK.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-26T16:00:00.000Z",
@@ -1057,6 +1034,29 @@
       ],
       "latitude": 6.9513662,
       "longitude": 80.780947
+    },
+    {
+      "id": "ticketsministry-1441",
+      "source": "TicketsMinistry",
+      "name": "WANNAMA GRAND BLAST",
+      "description": "<p>THE NEXT Event Management presents WANNAMA 2026 GRAND BLAST — a live concert night featuring INFINITY, special DJ performer TAFARI and the artists featured on the official event banner. Saturday, 26 December 2026 · 6:00 PM / Shakthi Ground, Puttalam. Explore the official artwork, compare ticket zones and save the date before you go.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/6LY0hw7oeY5EpDYO89mvDjB6cEJWm6wiq6SExW2e.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/VeB7UUpJMH7OpGwkSQJEoQgoDJJYkTEImVsBzeSL.jpg",
+      "venue": "SHAKTHI GROUND PUTTALAM",
+      "city": "Puttalam",
+      "dateTime": "2026-12-26T18:00:00.000Z",
+      "originalDateStr": "Sat, Dec 26, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1500,
+      "maxPrice": 35000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/wannama-grand-blast/6b0d11a935126",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Conert"
+      ],
+      "latitude": 8.022209192004214,
+      "longitude": 79.83286347500767
     },
     {
       "id": "oneticket-465",
@@ -1132,9 +1132,9 @@
       "id": "ticketsministry-1336",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA 27TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/RG7h5PSqQG2FAGVtRFLzu2z2bb4O6xFYEiHfqFL0.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/SUUkK79iBSzT8rp0ihStCtg8Qt3jzpKWTcBHQL3U.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/PiipLUBb3ajm6dHlEWJosNoH2uFbkjOGrYz2qhtZ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/yTQqVln6Sk4HbZSvQSVA8i8hSReZBCuF8tg6rjjW.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-27T16:00:00.000Z",
@@ -1155,9 +1155,9 @@
       "id": "ticketsministry-1337",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA 28TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/CxqpvGZlcRuQeR9FZ52swem4wltYYvi2MJJMeozo.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BiU7NoecQVslJVq8q0NdcjY6sOmjH1ArpZeSDNsk.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/XFKUzpOrAEnzAYEbQGdTSETI9raHjNs82JdiID7x.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/oa5SjC67my6pN2QusjaKzro5kCeVhijwqQwIC4fH.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-28T16:00:00.000Z",
@@ -1178,9 +1178,9 @@
       "id": "ticketsministry-1338",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA 29TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/H4rZE0x7VGgq1azF46PS2ber1QDiPfN9IXZArKa5.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/tYy7RWZLXbJRPsYrpE9PN0LmSzM70LL2mpizdDVj.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/DgKfnixI0BTM82RoGvZb3WRBy7eSAsNd8zEQTfPl.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/o2KeEX4HjnsoTkD2DcgJr50fO0ANhLU1KLZ4xLzj.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-29T16:00:00.000Z",
@@ -1201,9 +1201,9 @@
       "id": "ticketsministry-1339",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA 30TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/tzwqtXGNEuhtP2mVUTGN1OYZjjMgCJSIKDccYxQX.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/MR8tD5WJvvSboubFJXaaLsY5MRsF7XNHTPiwxUjI.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/wr81mKu5x66ItaEfm0fjsYPzDLIfOtsDguqxcGok.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/wtcGv6CUZmWxG7d0CD4hFOZfPY4nkqRTHreWwjXf.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-30T16:00:00.000Z",
@@ -1224,9 +1224,9 @@
       "id": "ticketsministry-1340",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA 31ST DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA The best event this season is ready for you, the biggest pub in nuwara eliya.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Aygr02zgqlWxLBP06078dZqyofRK2OTcHI1QH4aV.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/qg161YSH4EkmBub14PVkuSHQIvtZ3evKVCETne7k.png",
+      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VpuHVMLOJDCKOHLE8dFqDVtLES2SH6dvtttkLbtJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/5DaXal0DDEIqqvAyK0vRN0KEXyAi4dNCgDRJCt80.png",
       "venue": "Nuwara Eliya",
       "city": "Nuwara Eliya",
       "dateTime": "2026-12-31T16:00:00.000Z",
@@ -1242,29 +1242,6 @@
       ],
       "latitude": 6.9513662,
       "longitude": 80.780947
-    },
-    {
-      "id": "ticketsministry-1439",
-      "source": "TicketsMinistry",
-      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
-      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
-      "venue": "Hospital Street Colombo 01",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 19500,
-      "maxPrice": 19500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.933924093065978,
-      "longitude": 79.8413408749966
     },
     {
       "id": "ticketsministry-1358",
@@ -1288,6 +1265,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1439",
+      "source": "TicketsMinistry",
+      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
+      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
+      "venue": "Hospital Street Colombo 01",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 19500,
+      "maxPrice": 19500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.933924093065978,
+      "longitude": 79.8413408749966
     },
     {
       "id": "ticketsministry-1409",
@@ -1317,8 +1317,8 @@
       "source": "TicketsMinistry",
       "name": "EXCLUSIVE NYE YACHT PARTY",
       "description": "<p>EXCLUSIVE NYE YACHT PARTY 2027 🥂 </p><p>Welcome 2027 in style aboard a luxury yacht, surrounded by breathtaking Colombo skyline views, live music and an unforgettable midnight celebration at sea and it BYOB (Bring Your Own Bottle). </p><p>This Includes: </p><p>🛥️ 5-Hour Luxury Yacht Cruise | 🍹 Welcome Refreshments | 🍽️ Delicious Individual Food Platter | 🍚 Midnight Traditional Kiribath with Lunu miris | Unlimited Bites | 🎧 Live DJ Entertainment with Professional Sound System | 📸 Professional Event Photography |  🎆 Enjoy the New Year’s Fireworks from the Sea (subject to visibility) | 🧊 Complimentary Soft Drinks & Ice | 👨‍✈️ Professional Captain & Crew | 🌃 Breathtaking Colombo Skyline Views | 🎉 New Year Countdown Celebration</p><p>Ticket Categories:</p><p>VIP (BYOB) Single: LKR 35,000 Includes all of the above</p><p>VVIP Couple: LKR 98,000 Includes all of the above + an A/C private cabin </p><p></p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/fUnPseksrSIQn0gjp9tuYfPcO8sjdqhKUd9mVV3r.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/Rz5DGKeBEXP6iNcgVIaWLCHpxozQda7e7oM7oxG9.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/lBEMd4VvjoKD2JS1thoWgOHNEYUiMGpnKJqoV9FP.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cfs0WNWOJfRYig6DIvVrQcoGUfwUCQge1p4uHwwW.png",
       "venue": "Port City Colombo",
       "city": "Colombo 01",
       "dateTime": "2026-12-31T20:30:00.000Z",
@@ -1524,29 +1524,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -1568,6 +1545,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -1663,29 +1663,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1700,6 +1677,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1799,6 +1799,29 @@
       ],
       "latitude": 6.9128626,
       "longitude": 79.8639658
+    },
+    {
+      "id": "ticketsministry-1442",
+      "source": "TicketsMinistry",
+      "name": "AMARANEEYA SWARA MATARA",
+      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2027-02-13T06:30:00.000Z",
+      "originalDateStr": "Sat, Feb 13, 2027, 12:00 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "oneticket-471",
