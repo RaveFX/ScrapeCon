@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-01T10:23:14.842Z",
+  "lastSyncTime": "2026-12-02T10:06:51.627Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 14,
-    "TicketsMinistry": 69,
-    "Total": 83
+    "TicketsMinistry": 71,
+    "Total": 85
   },
   "concerts": [
     {
@@ -243,29 +243,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1410",
-      "source": "TicketsMinistry",
-      "name": "YAKSHAGAMANAYA",
-      "description": "<p>YAKSHĀGAMANAYA 2026 | යක්ෂාගමනය 🎶🌴 The Ultimate Beachside Musical Experience in Chilaw! Get ready for an unforgettable night of live music, entertainment, and incredible beachside vibes as YAKSHĀGAMANAYA 2026 takes over the beautiful shores of Chilaw! Proudly presented by OAPEC (Pvt) Ltd, this spectacular musical evening brings together some of Sri Lanka's most loved performers for one extraordinary night. 🎤 LIVE ARTIST LINEUP ⭐ Chamara Ranawaka ⭐ Falan Andrea ⭐ Romesh Sugathapala ⭐ Bachi Susan ⭐ Chanuka Mora 🥁 Live Music by YAKA CREW Experience your favourite hits, powerful live performances, and an electrifying concert atmosphere under the stars, right by the ocean. 📅 Date: Saturday, 05 December 2026 🕖 Time: 7:00 PM onwards 📍 Venue: Chilaw Beach, Sri Lanka 🎟️ TICKET CATEGORIES 🎫 Standing - LKR 1,000 🎫 VIP Seating - LKR 3,000 🎫 VVIP Seating - LKR 5,000 (Includes complimentary benefits) 📞 Ticket Inquiries: 077 447 6823 | 071 282 2823 🌊 Feel the ocean breeze, enjoy the rhythm of live music, and celebrate an incredible night with friends and family. One Beach. One Night. One Unforgettable Musical Experience. YAKSHĀGAMANAYA 2026 - Be There!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611191431-yakshāgamanaya-|-යක්ෂාගමනය-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vTw47ggGKrpMTTOkHvOBDqVfQ16mZOKzDZZSED8o.jpg",
-      "venue": "Chilaw Beach Ground",
-      "city": "Chilaw",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/yakshagamanaya/6afedc10cb80b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.586576946137536,
-      "longitude": 79.76695824074423
-    },
-    {
       "id": "ticketsministry-1373",
       "source": "TicketsMinistry",
       "name": "PREMANIYA RAHASAK",
@@ -287,6 +264,29 @@
       ],
       "latitude": 7.02161270833638,
       "longitude": 79.90873673105374
+    },
+    {
+      "id": "ticketsministry-1410",
+      "source": "TicketsMinistry",
+      "name": "YAKSHAGAMANAYA",
+      "description": "<p>YAKSHĀGAMANAYA 2026 | යක්ෂාගමනය 🎶🌴 The Ultimate Beachside Musical Experience in Chilaw! Get ready for an unforgettable night of live music, entertainment, and incredible beachside vibes as YAKSHĀGAMANAYA 2026 takes over the beautiful shores of Chilaw! Proudly presented by OAPEC (Pvt) Ltd, this spectacular musical evening brings together some of Sri Lanka's most loved performers for one extraordinary night. 🎤 LIVE ARTIST LINEUP ⭐ Chamara Ranawaka ⭐ Falan Andrea ⭐ Romesh Sugathapala ⭐ Bachi Susan ⭐ Chanuka Mora 🥁 Live Music by YAKA CREW Experience your favourite hits, powerful live performances, and an electrifying concert atmosphere under the stars, right by the ocean. 📅 Date: Saturday, 05 December 2026 🕖 Time: 7:00 PM onwards 📍 Venue: Chilaw Beach, Sri Lanka 🎟️ TICKET CATEGORIES 🎫 Standing - LKR 1,000 🎫 VIP Seating - LKR 3,000 🎫 VVIP Seating - LKR 5,000 (Includes complimentary benefits) 📞 Ticket Inquiries: 077 447 6823 | 071 282 2823 🌊 Feel the ocean breeze, enjoy the rhythm of live music, and celebrate an incredible night with friends and family. One Beach. One Night. One Unforgettable Musical Experience. YAKSHĀGAMANAYA 2026 - Be There!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611191431-yakshāgamanaya-|-යක්ෂාගමනය-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vTw47ggGKrpMTTOkHvOBDqVfQ16mZOKzDZZSED8o.jpg",
+      "venue": "Chilaw Beach Ground",
+      "city": "Chilaw",
+      "dateTime": "2026-12-05T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 1000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/yakshagamanaya/6afedc10cb80b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.586576946137536,
+      "longitude": 79.76695824074423
     },
     {
       "id": "ticketsministry-1299",
@@ -522,29 +522,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1326",
-      "source": "TicketsMinistry",
-      "name": "SANDAKAN WASSANAYA",
-      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 7500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1393",
       "source": "TicketsMinistry",
       "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
@@ -568,6 +545,29 @@
       "longitude": 79.86562587418905
     },
     {
+      "id": "ticketsministry-1326",
+      "source": "TicketsMinistry",
+      "name": "SANDAKAN WASSANAYA",
+      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2026-12-12T18:30:00.000Z",
+      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 7500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
+    },
+    {
       "id": "ticketsministry-1341",
       "source": "TicketsMinistry",
       "name": "ALL OF US",
@@ -580,7 +580,7 @@
       "originalDateStr": "Sun, Dec 13, 2026, 03:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 5000,
-      "maxPrice": 6000,
+      "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/all-of-us/6accbc29ea54b",
       "status": "active",
       "tags": [
@@ -918,30 +918,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1399",
-      "source": "TicketsMinistry",
-      "name": "SALLI - AALEY DADDY WITH NEWS",
-      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1351",
       "source": "TicketsMinistry",
       "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
@@ -964,6 +940,30 @@
       ],
       "latitude": 7.02161270833638,
       "longitude": 79.90873673105374
+    },
+    {
+      "id": "ticketsministry-1399",
+      "source": "TicketsMinistry",
+      "name": "SALLI - AALEY DADDY WITH NEWS",
+      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1365",
@@ -1013,6 +1013,29 @@
       "longitude": 79.86998932406588
     },
     {
+      "id": "ticketsministry-1408",
+      "source": "TicketsMinistry",
+      "name": "GRIDLOCK EVENTS PRES. SHINKAI 深海",
+      "description": "<p>Get ready to experience an extraordinary celebration of music, energy, and unforgettable moments! 🌌🔥</p><p>SHINKAI brings you a unique atmosphere where music meets magic, creating an experience like no other.</p><p>Join us on 26th December 2026 at the Southern Coast for an unforgettable event filled with incredible vibes and memories that will last forever.</p><p>✨ One Night. One Experience. Endless Memories.</p><p>SHINKAI – Enter the Experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/yia3AmO76Qg9C3tbODxD5yvCUSG2zHJn22VZDs9K.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/LNFZbomEJ5bFvTJmT5ETxjPBabATr7SKSw4mK7cT.jpg",
+      "venue": "Down South, Sri Lanka",
+      "city": "Unawatuna",
+      "dateTime": "2026-12-26T15:00:00.000Z",
+      "originalDateStr": "Sat, Dec 26, 2026, 08:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/gridlock-events-pres-shinkai/6affd62d4e0d4",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.01167794433715,
+      "longitude": 80.23375474611859
+    },
+    {
       "id": "ticketsministry-1335",
       "source": "TicketsMinistry",
       "name": "PUB LONDON NUWARA ELIYA - 26TH DECEMBER",
@@ -1025,7 +1048,7 @@
       "originalDateStr": "Sat, Dec 26, 2026, 09:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 20000,
+      "maxPrice": 25000,
       "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-26th-december/6acc6cf7a03b0",
       "status": "active",
       "tags": [
@@ -1407,29 +1430,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1330",
-      "source": "TicketsMinistry",
-      "name": "SOBASARA LIVE IN CONCERT 2027",
-      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
-      "venue": "Holy Cross College Auditorium Gampaha",
-      "city": "Gampaha",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.088022577256503,
-      "longitude": 80.0026606708474
-    },
-    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -1451,6 +1451,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1330",
+      "source": "TicketsMinistry",
+      "name": "SOBASARA LIVE IN CONCERT 2027",
+      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
+      "venue": "Holy Cross College Auditorium Gampaha",
+      "city": "Gampaha",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.088022577256503,
+      "longitude": 80.0026606708474
     },
     {
       "id": "ticketsministry-1440",
@@ -1729,6 +1752,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1446",
+      "source": "TicketsMinistry",
+      "name": "AWARE VIP BAJAWWA",
+      "description": "<p>අවාරේ VIP බජව්ව</p><p>This is an open-air concert. We have planned it with a VIP experience in mind. It’s a concert you can enjoy in complete freedom.......</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611301255-අවාරේ-vip-බජව්ව-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/3BNR4lgwyusKYOGT7uTGEvj4bKHghdAUL2Ioeo9o.jpg",
+      "venue": "Hotel Grand Guardian",
+      "city": "Ratnapura",
+      "dateTime": "2027-01-30T19:00:00.000Z",
+      "originalDateStr": "Sun, Jan 31, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2000,
+      "maxPrice": 2000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aware-vip-bajawwa/6b0e85f57d7f8",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.743000593253266,
+      "longitude": 80.37678187499496
     },
     {
       "id": "ticketsministry-1385",
