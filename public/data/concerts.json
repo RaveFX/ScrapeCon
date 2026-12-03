@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-02T10:06:51.627Z",
+  "lastSyncTime": "2026-12-03T14:28:36.444Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 14,
-    "TicketsMinistry": 71,
-    "Total": 85
+    "TicketsMinistry": 72,
+    "Total": 86
   },
   "concerts": [
     {
@@ -522,29 +522,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1393",
-      "source": "TicketsMinistry",
-      "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
-      "description": "<p>THE FUTURE IS CALLING. ARE YOU READY? One stage. Multiple generations. Incredible dancers. Explosive choreography. Futuristic performances. Experience the energy, feel the beats & witness a spectacular dance concert like never before! 🚀 ROCKET 2026 – MORE THAN A DANCE CONCERT. AN UNFORGETTABLE EXPERIENCE. **SECURE YOUR TICKETS NOW!**</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611101658-cool-steps-rocket-dance-concert-by-ramod-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vMww8ePktDpyxRIIzWtS3ehai6WLAirl6c6CkN1l.jpg",
-      "venue": "Musaeus College Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/cool-steps-rocket-dance-concert-by-ramod/6af300b7ef536",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Dance Concert"
-      ],
-      "latitude": 6.913580993085938,
-      "longitude": 79.86562587418905
-    },
-    {
       "id": "ticketsministry-1326",
       "source": "TicketsMinistry",
       "name": "SANDAKAN WASSANAYA",
@@ -566,6 +543,29 @@
       ],
       "latitude": 5.937981700000001,
       "longitude": 80.5734152
+    },
+    {
+      "id": "ticketsministry-1393",
+      "source": "TicketsMinistry",
+      "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
+      "description": "<p>THE FUTURE IS CALLING. ARE YOU READY? One stage. Multiple generations. Incredible dancers. Explosive choreography. Futuristic performances. Experience the energy, feel the beats & witness a spectacular dance concert like never before! 🚀 ROCKET 2026 – MORE THAN A DANCE CONCERT. AN UNFORGETTABLE EXPERIENCE. **SECURE YOUR TICKETS NOW!**</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611101658-cool-steps-rocket-dance-concert-by-ramod-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vMww8ePktDpyxRIIzWtS3ehai6WLAirl6c6CkN1l.jpg",
+      "venue": "Musaeus College Auditorium",
+      "city": "Colombo 07",
+      "dateTime": "2026-12-12T18:30:00.000Z",
+      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/cool-steps-rocket-dance-concert-by-ramod/6af300b7ef536",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Dance Concert"
+      ],
+      "latitude": 6.913580993085938,
+      "longitude": 79.86562587418905
     },
     {
       "id": "ticketsministry-1341",
@@ -667,7 +667,7 @@
       "description": "<p>Blazing Abyss 2026 is a spectacular outdoor electronic music festival, bringing together international and local artists to promote tourism, celebrate music, and establish Sri Lanka’s southern coast as an entertainment destination.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/iVqFHnvuvrJoxRnZePzxFNBHE2IQNX6CqABJdZUG.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/Ab0SMrnkylxEnxy8g7FjdwBKxT2HweuNHZDpbVtC.jpg",
-      "venue": "Mirissa",
+      "venue": "Dutch Bay Mirissa - Blazing Abyss",
       "city": "Mirissa",
       "dateTime": "2026-12-19T10:00:00.000Z",
       "originalDateStr": "Sat, Dec 19, 2026, 03:30 PM",
@@ -680,8 +680,8 @@
         "Concert",
         "EDM"
       ],
-      "latitude": 5.951581072363866,
-      "longitude": 80.42285450072872
+      "latitude": 5.9406868,
+      "longitude": 80.4924722
     },
     {
       "id": "ticketsministry-1380",
@@ -801,29 +801,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1414",
-      "source": "TicketsMinistry",
-      "name": "COLOMBO EXPRESS",
-      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
-      "venue": "Headquarters By W15",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9206978,
-      "longitude": 79.86148949999999
-    },
-    {
       "id": "ticketsministry-1378",
       "source": "TicketsMinistry",
       "name": "AURA LIVE IN CONCERT",
@@ -845,6 +822,29 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
+    },
+    {
+      "id": "ticketsministry-1414",
+      "source": "TicketsMinistry",
+      "name": "COLOMBO EXPRESS",
+      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1355",
@@ -1430,6 +1430,29 @@
       "longitude": 79.8519
     },
     {
+      "id": "ticketsministry-1432",
+      "source": "TicketsMinistry",
+      "name": "THE CHAIN",
+      "description": "<p>SAHASRA x DEEP CULTURE Presents THE CHAIN AN UNBREAKABLE JOURNEY TOGETHER. </p><p>An unbreakable journey, united by music, energy, and connection. </p><p>A new concept, a new chapter, but the same spirit that brings us together</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/n49C1Ra9q8BpnCJt6dsudk9hcONNed60E1tbhyhv.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DLerROdIIATpdkNRPl7GRCjMV8y6EuKwEQ8jxIlQ.jpg",
+      "venue": "TBA",
+      "city": "Colombo 07",
+      "dateTime": "2027-01-16T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 16, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-chain/6b067c8ce7183",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.857684999999999,
+      "longitude": 80.70625
+    },
+    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -1685,29 +1708,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1722,6 +1722,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
