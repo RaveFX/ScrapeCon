@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-03T14:28:36.444Z",
+  "lastSyncTime": "2026-12-04T08:51:39.374Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 14,
-    "TicketsMinistry": 72,
-    "Total": 86
+    "TicketsMinistry": 74,
+    "Total": 88
   },
   "concerts": [
     {
@@ -45,7 +45,7 @@
       "minPrice": 1000,
       "maxPrice": 35000,
       "ticketLink": "https://www.ticketsministry.com/concerts/galu-fun-blast-chapter-2/6ae182e43213d",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Outdoor Musical Concert"
@@ -101,29 +101,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1405",
-      "source": "TicketsMinistry",
-      "name": "ROOF OVER HER HEAD",
-      "description": "<p>A ROOF OVER HER HEAD. A FUTURE FOR HER CHILDREN. </p><p>Behind this charity concert is the story of a young mother and her two little sons, survivors of domestic violence, who are now left without a home or a support system to turn to. This December, Sisters-at-Law, with the generous support of Dr. Manella Joseph, invites you to be part of an evening of music, love and giving. </p><p>Join us for a special Sing-Along Musical Evening featuring Dr. Manella Joseph, a renowned singer and retired histopathologist attached to Sri Jayawardenepura General Hospital, as she performs her own original songs alongside much-loved old favourites. Come enjoy the music, sing along and be part of a meaningful cause! Every ticket purchased will contribute towards purchasing a piece of land on which a safe and permanent home can be built for this young mother and her children. </p><p>Your presence can help turn a story of hardship into one of hope, security and new beginnings. </p><p>📅 Date: 5th December 2026</p><p>🕡 Time: 6.30 PM Onwards </p><p>📍 Venue: Sri Lanka Medical Association Auditorium </p><p>🎟️ Ticket Price: Rs. 2,500/- </p><p>Come for the music. Sing for a cause. Help build a home. Organized by Sisters-at-Law, with the generous support of Dr. Manella Joseph.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/DTWgKB9buN4zfXjzJdTbUHYS5YzRrD6DzFXYsRUO.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/3e0CQdZ0e1gjBCkEef9lj7tyAzfMFia42AjjfjAn.jpg",
-      "venue": "Sri Lanka Medical Association Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-05T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 2500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/roof-over-her-head/6afd46016a089",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.915855099999999,
-      "longitude": 79.8689539
-    },
-    {
       "id": "ticketsministry-1247",
       "source": "TicketsMinistry",
       "name": "FDY 0",
@@ -145,6 +122,29 @@
       ],
       "latitude": 6.921836877837569,
       "longitude": 79.81500565289788
+    },
+    {
+      "id": "ticketsministry-1405",
+      "source": "TicketsMinistry",
+      "name": "ROOF OVER HER HEAD",
+      "description": "<p>A ROOF OVER HER HEAD. A FUTURE FOR HER CHILDREN. </p><p>Behind this charity concert is the story of a young mother and her two little sons, survivors of domestic violence, who are now left without a home or a support system to turn to. This December, Sisters-at-Law, with the generous support of Dr. Manella Joseph, invites you to be part of an evening of music, love and giving. </p><p>Join us for a special Sing-Along Musical Evening featuring Dr. Manella Joseph, a renowned singer and retired histopathologist attached to Sri Jayawardenepura General Hospital, as she performs her own original songs alongside much-loved old favourites. Come enjoy the music, sing along and be part of a meaningful cause! Every ticket purchased will contribute towards purchasing a piece of land on which a safe and permanent home can be built for this young mother and her children. </p><p>Your presence can help turn a story of hardship into one of hope, security and new beginnings. </p><p>📅 Date: 5th December 2026</p><p>🕡 Time: 6.30 PM Onwards </p><p>📍 Venue: Sri Lanka Medical Association Auditorium </p><p>🎟️ Ticket Price: Rs. 2,500/- </p><p>Come for the music. Sing for a cause. Help build a home. Organized by Sisters-at-Law, with the generous support of Dr. Manella Joseph.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/DTWgKB9buN4zfXjzJdTbUHYS5YzRrD6DzFXYsRUO.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/3e0CQdZ0e1gjBCkEef9lj7tyAzfMFia42AjjfjAn.jpg",
+      "venue": "Sri Lanka Medical Association Auditorium",
+      "city": "Colombo 07",
+      "dateTime": "2026-12-05T18:00:00.000Z",
+      "originalDateStr": "Sat, Dec 5, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 2500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/roof-over-her-head/6afd46016a089",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.915855099999999,
+      "longitude": 79.8689539
     },
     {
       "id": "oneticket-437",
@@ -243,29 +243,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1373",
-      "source": "TicketsMinistry",
-      "name": "PREMANIYA RAHASAK",
-      "description": "<p>\"Premaniya rahasak\" Memory Book In Concert. </p><p>උපන් දා සිට,</p><p>කාටවත් නොකියාම,</p><p>හිතේ හිරකරගෙන උන් ආදරණීය මතකවලට,</p><p>ආයෙමත් වතාවක්, ආදරයෙන් කතා කරන්න..❤️</p><p>ප්‍රේමය ,ආදරය සහ ජීවිතය එකම වේදිකාවක,</p><p>එකට මුණගැහෙන පලවෙනි concert එක තමා මේ..</p><p>ඇවිත්ම බලන්න...</p><p>ඒ හැමදේම </p><p>❤️\"ප්‍රේමණීය රහසක්...\"❤️</p><p></p><p>මේ ආදර කතාව,ප්‍රේම කතාවක් විතරක්ම නෙවෙයි.උපන්දා සිට ඔබ එකතු කරගත් ආදරණීය මතක පොතේ කතාවයි.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/mpFyfTYdQL7vR3uCes47FXpHDpwzKAaLom2FDvXU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/OoF5BMW2pmU1WTj4KMOmbVhhUbf5eO2UFSyFSiJT.jpg",
-      "venue": "Wave n' Lake Navy Banquet Hall",
-      "city": "Ragama",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/premaniya-rahasak/6ae2ee535693e",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.02161270833638,
-      "longitude": 79.90873673105374
-    },
-    {
       "id": "ticketsministry-1410",
       "source": "TicketsMinistry",
       "name": "YAKSHAGAMANAYA",
@@ -287,6 +264,29 @@
       ],
       "latitude": 7.586576946137536,
       "longitude": 79.76695824074423
+    },
+    {
+      "id": "ticketsministry-1373",
+      "source": "TicketsMinistry",
+      "name": "PREMANIYA RAHASAK",
+      "description": "<p>\"Premaniya rahasak\" Memory Book In Concert. </p><p>උපන් දා සිට,</p><p>කාටවත් නොකියාම,</p><p>හිතේ හිරකරගෙන උන් ආදරණීය මතකවලට,</p><p>ආයෙමත් වතාවක්, ආදරයෙන් කතා කරන්න..❤️</p><p>ප්‍රේමය ,ආදරය සහ ජීවිතය එකම වේදිකාවක,</p><p>එකට මුණගැහෙන පලවෙනි concert එක තමා මේ..</p><p>ඇවිත්ම බලන්න...</p><p>ඒ හැමදේම </p><p>❤️\"ප්‍රේමණීය රහසක්...\"❤️</p><p></p><p>මේ ආදර කතාව,ප්‍රේම කතාවක් විතරක්ම නෙවෙයි.උපන්දා සිට ඔබ එකතු කරගත් ආදරණීය මතක පොතේ කතාවයි.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/mpFyfTYdQL7vR3uCes47FXpHDpwzKAaLom2FDvXU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/OoF5BMW2pmU1WTj4KMOmbVhhUbf5eO2UFSyFSiJT.jpg",
+      "venue": "Wave n' Lake Navy Banquet Hall",
+      "city": "Ragama",
+      "dateTime": "2026-12-05T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/premaniya-rahasak/6ae2ee535693e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.02161270833638,
+      "longitude": 79.90873673105374
     },
     {
       "id": "ticketsministry-1299",
@@ -464,7 +464,7 @@
       "originalDateStr": "Sat, Dec 12, 2026, 03:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 3000,
-      "maxPrice": 5000,
+      "maxPrice": 8000,
       "ticketLink": "https://www.ticketsministry.com/concerts/rise-up/22c0ea46-81ea-46cc-b4c0-34ec2702067d",
       "status": "active",
       "tags": [
@@ -522,29 +522,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1326",
-      "source": "TicketsMinistry",
-      "name": "SANDAKAN WASSANAYA",
-      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 7500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1393",
       "source": "TicketsMinistry",
       "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
@@ -566,6 +543,29 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
+    },
+    {
+      "id": "ticketsministry-1326",
+      "source": "TicketsMinistry",
+      "name": "SANDAKAN WASSANAYA",
+      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2026-12-12T18:30:00.000Z",
+      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 7500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "ticketsministry-1341",
@@ -801,29 +801,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1378",
-      "source": "TicketsMinistry",
-      "name": "AURA LIVE IN CONCERT",
-      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
-      "venue": "Open Air Theatre Kurunegala",
-      "city": "Kurunegala",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.491157400000002,
-      "longitude": 80.36728060000002
-    },
-    {
       "id": "ticketsministry-1414",
       "source": "TicketsMinistry",
       "name": "COLOMBO EXPRESS",
@@ -845,6 +822,29 @@
       ],
       "latitude": 6.9206978,
       "longitude": 79.86148949999999
+    },
+    {
+      "id": "ticketsministry-1378",
+      "source": "TicketsMinistry",
+      "name": "AURA LIVE IN CONCERT",
+      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
+      "venue": "Open Air Theatre Kurunegala",
+      "city": "Kurunegala",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.491157400000002,
+      "longitude": 80.36728060000002
     },
     {
       "id": "ticketsministry-1355",
@@ -954,7 +954,7 @@
       "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
       "priceCurrency": "LKR",
       "minPrice": 6000,
-      "maxPrice": 60000,
+      "maxPrice": 45000,
       "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
       "status": "active",
       "tags": [
@@ -1048,7 +1048,7 @@
       "originalDateStr": "Sat, Dec 26, 2026, 09:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 25000,
+      "maxPrice": 30000,
       "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-26th-december/6acc6cf7a03b0",
       "status": "active",
       "tags": [
@@ -1150,6 +1150,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1450",
+      "source": "TicketsMinistry",
+      "name": "YAGARAVA 2026",
+      "description": "<p>Join us for YAGARAVA 2026 — a high-energy DJ night and food festival with live percussion, games, fireworks, vehicle show, photo booth and food stalls. Dec 27, Space Park, Homagama. Presale tickets from LKR 1,000. Doors open 2 PM</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612021959-yagarava-2026-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iKKYbXptbzif7DnWEMzSLtJs7BgJacqhwmsoEmm4.jpg",
+      "venue": "Space Park Ground Homagama",
+      "city": "Homagama",
+      "dateTime": "2026-12-27T14:00:00.000Z",
+      "originalDateStr": "Sun, Dec 27, 2026, 07:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1000,
+      "maxPrice": 4500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/yagarava-2026/6b123ff838374",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 6.842623,
+      "longitude": 79.9998124
     },
     {
       "id": "ticketsministry-1336",
@@ -1267,29 +1290,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1439",
-      "source": "TicketsMinistry",
-      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
-      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
-      "venue": "Hospital Street Colombo 01",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 19500,
-      "maxPrice": 19500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.933924093065978,
-      "longitude": 79.8413408749966
-    },
-    {
       "id": "ticketsministry-1358",
       "source": "TicketsMinistry",
       "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
@@ -1311,6 +1311,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1439",
+      "source": "TicketsMinistry",
+      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
+      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
+      "venue": "Hospital Street Colombo 01",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 19500,
+      "maxPrice": 19500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.933924093065978,
+      "longitude": 79.8413408749966
     },
     {
       "id": "ticketsministry-1409",
@@ -1347,7 +1370,7 @@
       "dateTime": "2026-12-31T20:30:00.000Z",
       "originalDateStr": "Fri, Jan 1, 2027, 02:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 35000,
+      "minPrice": 12000,
       "maxPrice": 98000,
       "ticketLink": "https://www.ticketsministry.com/concerts/exclusive-nye-yacht-party/6b07b502d706c",
       "status": "active",
@@ -1708,29 +1731,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1745,6 +1745,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1823,6 +1846,29 @@
       "longitude": 79.84425677499648
     },
     {
+      "id": "ticketsministry-1431",
+      "source": "TicketsMinistry",
+      "name": "MEMORIES OF CLARANCE WITH MARIANS",
+      "description": "<p>Memories of Clarence with Marians brings timeless melodies and unforgettable performances together for a magical evening. Celebrate the legendary music of Clarence Wijewardena, beautifully performed by Marians, in a nostalgic concert filled with classic hits, cherished memories, and exceptional live entertainment</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/202611241139-memories-of-clarance-with-marians-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/202611241139-memories-of-clarance-with-marians-thumbnail.jpg",
+      "venue": "Cinnamon Lakeside AC Marquee (Imperial Court)",
+      "city": "Colombo",
+      "dateTime": "2027-01-30T19:30:00.000Z",
+      "originalDateStr": "Sun, Jan 31, 2027, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 7500,
+      "maxPrice": 50000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/memories-of-clarance-with-marians/6b052f49d1674",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9291703930706126,
+      "longitude": 79.84672127417231
+    },
+    {
       "id": "ticketsministry-1412",
       "source": "TicketsMinistry",
       "name": "SANDHARA",
@@ -1869,29 +1915,6 @@
       "longitude": 79.8639658
     },
     {
-      "id": "ticketsministry-1442",
-      "source": "TicketsMinistry",
-      "name": "AMARANEEYA SWARA MATARA",
-      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2027-02-13T06:30:00.000Z",
-      "originalDateStr": "Sat, Feb 13, 2027, 12:00 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "oneticket-471",
       "source": "OneTicket",
       "name": "හැන්දෑවක Valentine's Edition",
@@ -1914,6 +1937,29 @@
       ],
       "latitude": 6.9197,
       "longitude": 79.8519
+    },
+    {
+      "id": "ticketsministry-1442",
+      "source": "TicketsMinistry",
+      "name": "AMARANEEYA SWARA MATARA",
+      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "ticketsministry-1347",
