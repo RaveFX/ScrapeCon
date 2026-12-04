@@ -1,9 +1,9 @@
 {
-  "lastSyncTime": "2026-12-04T08:51:39.374Z",
+  "lastSyncTime": "2026-12-04T18:43:05.967Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 14,
-    "TicketsMinistry": 74,
+    "OneTicket": 13,
+    "TicketsMinistry": 75,
     "Total": 88
   },
   "concerts": [
@@ -54,30 +54,6 @@
       "longitude": 80.21436039999999
     },
     {
-      "id": "ticketsministry-1321",
-      "source": "TicketsMinistry",
-      "name": "MARIANS WITH NEWS",
-      "description": "<p>MARIANS with NEWS - TWO GENERATIONS, ONE STAGE ✨For the first time ever, two of Sri Lanka’s most famous and loved bands, representing two generations of Sri Lankan music, come together for one BIG night of live entertainment!Get ready for an unforgettable evening with The Marians and News, sharing the same stage for the very first time. 🎤✨From timeless classics that have become part of Sri Lanka’s musical history to the sounds that have captivated a new generation, this is a rare opportunity to experience two iconic bands from two musical eras together on one stage.📅 December 4th⏰ 7:30 PM onwards📍 Water’s Edge – Outdoor Premises🎟️ Ticket PricesPlatinum – LKR 7,500/-Gold – LKR 5,000/-Bring your friends and family and get ready for a night filled with great music, unforgettable songs and an incredible live experience.✨ Two Famous Bands. Two Generations. One Stage. One Unforgettable Night. ✨Marians with News - Together on one stage for the first time.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/nLYEnJvSkRMhlXq8auw5uMmxTXKTQsM5PRCr1hg9.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/bdpj2aMP3y9cKsRR6rx5vQRM4uXe14BdoBOd03qK.jpg",
-      "venue": "Waters Edge Outdoor",
-      "city": "Battaramulla",
-      "dateTime": "2026-12-04T19:30:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/marians-with-news/6abdd9c560893",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 6.905563358876491,
-      "longitude": 79.91147419910696
-    },
-    {
       "id": "ticketsministry-1279",
       "source": "TicketsMinistry",
       "name": "FOUR NOTES",
@@ -99,6 +75,29 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
+    },
+    {
+      "id": "ticketsministry-1321",
+      "source": "TicketsMinistry",
+      "name": "MARIANS WITH NEWS",
+      "description": "<p>MARIANS with NEWS - TWO GENERATIONS, ONE STAGE ✨For the first time ever, two of Sri Lanka’s most famous and loved bands, representing two generations of Sri Lankan music, come together for one BIG night of live entertainment!Get ready for an unforgettable evening with The Marians and News, sharing the same stage for the very first time. 🎤✨From timeless classics that have become part of Sri Lanka’s musical history to the sounds that have captivated a new generation, this is a rare opportunity to experience two iconic bands from two musical eras together on one stage.📅 December 4th⏰ 7:30 PM onwards📍 Water’s Edge – Outdoor Premises🎟️ Ticket PricesPlatinum – LKR 7,500/-Gold – LKR 5,000/-Bring your friends and family and get ready for a night filled with great music, unforgettable songs and an incredible live experience.✨ Two Famous Bands. Two Generations. One Stage. One Unforgettable Night. ✨Marians with News - Together on one stage for the first time.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/nLYEnJvSkRMhlXq8auw5uMmxTXKTQsM5PRCr1hg9.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/bdpj2aMP3y9cKsRR6rx5vQRM4uXe14BdoBOd03qK.jpg",
+      "venue": "Waters Edge Outdoor",
+      "city": "Battaramulla",
+      "dateTime": "2026-12-04T19:30:00.000Z",
+      "originalDateStr": "Sat, Dec 5, 2026, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/marians-with-news/6abdd9c560893",
+      "status": "sold-out",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.905563358876491,
+      "longitude": 79.91147419910696
     },
     {
       "id": "ticketsministry-1247",
@@ -216,30 +215,6 @@
         "Indoor"
       ],
       "latitude": 6.896825490196079,
-      "longitude": 79.87453333333333
-    },
-    {
-      "id": "oneticket-461",
-      "source": "OneTicket",
-      "name": "ඩොපමීන් හීනයක් (Dopamine Heenayak) Live in Concert",
-      "description": "ඩොපමීන් හීනයක් (Dopamine Heenayak) Live in Concert happening at Viharamahadevi Outdoor. Date & Time: Sun, Dec 6, 2026, 12:30 AM. Tickets start from 2500 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/13936395-336d6ad5-678c-44d7-9fa2-0674a9f6bc66.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/28908777-454cdb51-7642-42b0-a4e9-9220810938cd.jpg",
-      "venue": "Viharamahadevi Outdoor",
-      "city": "Viharamahadevi Outdoor",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 2500,
-      "ticketLink": "https://oneticket.lk/event/dopamine-heenayak-live-in-concert",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.9335313725490195,
       "longitude": 79.87453333333333
     },
     {
@@ -918,30 +893,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1351",
-      "source": "TicketsMinistry",
-      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
-      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
-      "venue": "Wave N' Lake Welisara",
-      "city": "Negombo",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 7.02161270833638,
-      "longitude": 79.90873673105374
-    },
-    {
       "id": "ticketsministry-1399",
       "source": "TicketsMinistry",
       "name": "SALLI - AALEY DADDY WITH NEWS",
@@ -964,6 +915,30 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1351",
+      "source": "TicketsMinistry",
+      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
+      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
+      "venue": "Wave N' Lake Welisara",
+      "city": "Negombo",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 7.02161270833638,
+      "longitude": 79.90873673105374
     },
     {
       "id": "ticketsministry-1365",
@@ -2029,6 +2004,29 @@
       ],
       "latitude": 6.927035493072726,
       "longitude": 79.8557598741892
+    },
+    {
+      "id": "ticketsministry-1448",
+      "source": "TicketsMinistry",
+      "name": "HANTHANA SIHINAYA LIVE IN CONCERT",
+      "description": "<p>Hanthana Sihinaya Live in Concert – A Journey to Inner Freedom brings together four of Sri Lanka’s most celebrated voices.</p><p>Featuring: Kasun Kalhara, Amarasiri Peiris, Sashika Nisansala, and Suneera Sumanga, accompanied by the live orchestra led by Manoj Peiris and hosted by Kelum Srimal. </p><p>Experience a captivating collection of timeless melodies, soulful performances, and cherished memories in an elegant concert setting. Whether with family, friends, or someone special, let the music take you on a journey beyond the ordinary. </p><p>Date: 26 February 2027 </p><p>Venue: Musaeus College Auditorium, Colombo </p><p>Time: 7.30 pm Onwards </p><p>Presented by Peak Entertainment & Splendeur Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/2l25M2SvVg7q0TGojA5dkrt3NrV28DUB2Nxl8VbC.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/6Vg4aerxN3mvJBaYqK1uKNpZFDIvLsSpNkSiNPif.png",
+      "venue": "Musaeus College Auditorium",
+      "city": "Colombo 07",
+      "dateTime": "2027-02-26T19:30:00.000Z",
+      "originalDateStr": "Sat, Feb 27, 2027, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 12500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hanthana-sihinaya-live-in-concert/6b1286333dddd",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.913580993085938,
+      "longitude": 79.86562587418905
     },
     {
       "id": "ticketsministry-1433",
