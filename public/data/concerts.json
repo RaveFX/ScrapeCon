@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-04T18:43:05.967Z",
+  "lastSyncTime": "2026-12-05T02:14:43.069Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 13,
-    "TicketsMinistry": 75,
-    "Total": 88
+    "TicketsMinistry": 71,
+    "Total": 84
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1391",
-      "source": "TicketsMinistry",
-      "name": "KENDARE",
-      "description": "<p>Kendare with We Plus & Red Band Artists - Sereena Batagoda Yasas Madagedara Piyath Rajapaksha Ravi Jay with Yuki Jaya Sri Venue - Negambo Cricket Arena Kadolkale Ground</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611081811-kendare-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iyNc6eaXDlwHqHJ1i2gF7iSszBZxEcJogawdnPEU.jpg",
-      "venue": "Kadolkale Ground Negombo",
-      "city": "Negombo",
-      "dateTime": "2026-12-04T18:30:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/kendare/6af073c5ada38",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.201768592803714,
-      "longitude": 79.84071897419228
-    },
     {
       "id": "ticketsministry-1359",
       "source": "TicketsMinistry",
@@ -52,52 +29,6 @@
       ],
       "latitude": 6.030886499999999,
       "longitude": 80.21436039999999
-    },
-    {
-      "id": "ticketsministry-1279",
-      "source": "TicketsMinistry",
-      "name": "FOUR NOTES",
-      "description": "<p>FOUR NOTES — A musical fusion that brings together four remarkable artists on one stage, blending their unique sounds into a single unforgettable harmony. </p><p>Experience an evening where rhythm meets emotion, melody meets soul, and every note tells a story.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aU4BALzoNZzndE2lwaoP8aTUYXjfrfT4TgIaWnVc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/IxfJ327kHrLUkgD519SmKL5QbfWmBtRdGyMLBIb3.png",
-      "venue": "Musaeus College Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-04T19:30:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4500,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/four-notes/6a9fa571ce061",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.913580993085938,
-      "longitude": 79.86562587418905
-    },
-    {
-      "id": "ticketsministry-1321",
-      "source": "TicketsMinistry",
-      "name": "MARIANS WITH NEWS",
-      "description": "<p>MARIANS with NEWS - TWO GENERATIONS, ONE STAGE ✨For the first time ever, two of Sri Lanka’s most famous and loved bands, representing two generations of Sri Lankan music, come together for one BIG night of live entertainment!Get ready for an unforgettable evening with The Marians and News, sharing the same stage for the very first time. 🎤✨From timeless classics that have become part of Sri Lanka’s musical history to the sounds that have captivated a new generation, this is a rare opportunity to experience two iconic bands from two musical eras together on one stage.📅 December 4th⏰ 7:30 PM onwards📍 Water’s Edge – Outdoor Premises🎟️ Ticket PricesPlatinum – LKR 7,500/-Gold – LKR 5,000/-Bring your friends and family and get ready for a night filled with great music, unforgettable songs and an incredible live experience.✨ Two Famous Bands. Two Generations. One Stage. One Unforgettable Night. ✨Marians with News - Together on one stage for the first time.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/nLYEnJvSkRMhlXq8auw5uMmxTXKTQsM5PRCr1hg9.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/bdpj2aMP3y9cKsRR6rx5vQRM4uXe14BdoBOd03qK.jpg",
-      "venue": "Waters Edge Outdoor",
-      "city": "Battaramulla",
-      "dateTime": "2026-12-04T19:30:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/marians-with-news/6abdd9c560893",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.905563358876491,
-      "longitude": 79.91147419910696
     },
     {
       "id": "ticketsministry-1247",
@@ -611,29 +542,6 @@
       ],
       "latitude": 6.961586299999999,
       "longitude": 79.92074199999999
-    },
-    {
-      "id": "ticketsministry-1394",
-      "source": "TicketsMinistry",
-      "name": "WEPLUS WITH MIDLANE",
-      "description": "<p>Get ready for an unforgettable night of live music at 𝗪𝗘𝗣𝗟𝗨𝗦 𝗪𝗜𝗧𝗛 𝗠𝗜𝗗𝗟𝗔𝗡𝗘 on 𝟭𝟴𝗧𝗛 𝗗𝗘𝗖𝗘𝗠𝗕𝗘𝗥 𝟮𝟬𝟮𝟲 at 𝗘𝗣𝗜𝗧𝗢𝗠𝗘, 𝗞𝗨𝗥𝗨𝗡𝗘𝗚𝗔𝗟𝗔! 🎶🔥 Experience electrifying live performances by 𝗪𝗘𝗣𝗟𝗨𝗦, 𝗠𝗜𝗗𝗟𝗔𝗡𝗘, 𝗖𝗘𝗡𝗧𝗜𝗚𝗥𝗔𝗗𝗭, 𝗝𝗔𝗬𝗔 𝗦𝗥𝗜, 𝗣𝗜𝗬𝗔𝗧𝗛, 𝗗𝗜𝗡𝗘𝗦𝗛, 𝗞𝗔𝗜𝗭𝗘𝗥, 𝗖𝗛𝗔𝗠𝗠𝗔 & 𝗩𝗜𝗡𝗨𝗝𝗔, bringing your favourite hits to life on one incredible stage! 🎟️ 𝗗𝗢𝗡'𝗧 𝗠𝗜𝗦𝗦 𝗢𝗨𝗧! Grab your tickets now, reserve your preferred seats, and get ready for an extraordinary night of music and entertainment!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611110103-weplus-with-midlane-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vCn7l78xhgG9XPwiOnOx8vkXtHRooUSqiUFvh1Qu.jpg",
-      "venue": "The Epitome Hotel Kurunegala",
-      "city": "Kurunegala",
-      "dateTime": "2026-12-18T19:00:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 80000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/weplus-with-midlane/6af3e54f97ef1",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.507550900000001,
-      "longitude": 80.40448719999999
     },
     {
       "id": "ticketsministry-1333",
@@ -1265,29 +1173,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1358",
-      "source": "TicketsMinistry",
-      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "NYE"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1439",
       "source": "TicketsMinistry",
       "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
@@ -1309,6 +1194,29 @@
       ],
       "latitude": 6.933924093065978,
       "longitude": 79.8413408749966
+    },
+    {
+      "id": "ticketsministry-1358",
+      "source": "TicketsMinistry",
+      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
+      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "NYE"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "ticketsministry-1409",
@@ -1567,29 +1475,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1611,6 +1496,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1706,29 +1614,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1743,6 +1628,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1798,29 +1706,6 @@
       "longitude": 80.37678187499496
     },
     {
-      "id": "ticketsministry-1385",
-      "source": "TicketsMinistry",
-      "name": "BAILA JUNCTION",
-      "description": "<p>බයිලා 𝐉𝐮𝐧𝐜𝐭𝐢𝐨𝐧! Get ready for a night full of baila beats, non stop dancing, and unforgettable vibes! 📅 Date: 30th January 2027 ⏰ Time: 07:30 PM 📍 Venue: TAJ Samudra – AC Marquee #BailaJunction #ComingSoon #BailaVibes #SriLankaEvents #SNTEntertainment</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/L2Xnx9PFTB3k716i38ZlUV2BKbKaSXsilSKo1UbV.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/xe3P3KdqY9yEVY6JqkNsjQOfqLbxiMyt2Ebd3jVQ.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-01-30T19:30:00.000Z",
-      "originalDateStr": "Sun, Jan 31, 2027, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/baila-junction/6aeb1ff676e5e",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1431",
       "source": "TicketsMinistry",
       "name": "MEMORIES OF CLARANCE WITH MARIANS",
@@ -1842,6 +1727,29 @@
       ],
       "latitude": 6.9291703930706126,
       "longitude": 79.84672127417231
+    },
+    {
+      "id": "ticketsministry-1385",
+      "source": "TicketsMinistry",
+      "name": "BAILA JUNCTION",
+      "description": "<p>බයිලා 𝐉𝐮𝐧𝐜𝐭𝐢𝐨𝐧! Get ready for a night full of baila beats, non stop dancing, and unforgettable vibes! 📅 Date: 30th January 2027 ⏰ Time: 07:30 PM 📍 Venue: TAJ Samudra – AC Marquee #BailaJunction #ComingSoon #BailaVibes #SriLankaEvents #SNTEntertainment</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/L2Xnx9PFTB3k716i38ZlUV2BKbKaSXsilSKo1UbV.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/xe3P3KdqY9yEVY6JqkNsjQOfqLbxiMyt2Ebd3jVQ.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-01-30T19:30:00.000Z",
+      "originalDateStr": "Sun, Jan 31, 2027, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/baila-junction/6aeb1ff676e5e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1412",
