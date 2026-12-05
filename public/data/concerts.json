@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-05T12:55:45.312Z",
+  "lastSyncTime": "2026-12-05T21:42:45.317Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 14,
-    "TicketsMinistry": 72,
-    "Total": 86
+    "TicketsMinistry": 69,
+    "Total": 83
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1449",
-      "source": "TicketsMinistry",
-      "name": "ROAD TO EDA RAA",
-      "description": "<p>ROAD TO EDA RAA – THE UP-CLOSE EDITION is an exclusive, intimate live musical evening and meet-and-greet experience celebrating the timeless music, cherished memories, and extraordinary legacy of the late legendary MILTON MALLAWARACHCHI. </p><p>An evening that brings the performers of EDA RAA and music lovers together in a unique, up-close setting to share personal stories, relive unforgettable memories, sing along to timeless melodies, and celebrate the incredible musical journey of a true legend. </p><p>This special gathering promises a heartfelt experience filled with live music, meaningful conversations, personal interactions, and unforgettable moments, bringing everyone closer to the music and memories that have touched generations. </p><p>FEEL THE MILTON IN YOU! ♥️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/E2gmD9J8snDxAOwhPKyUQnrx8JVBPiZKIWnAMb14.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BZe2DXIXnz2GuD61YRnBFE90ktKFvhrxXWh4iR7h.jpg",
-      "venue": "CINNAMON LAKESIDE – WATER GARDEN",
-      "city": "Colombo 02",
-      "dateTime": "2026-12-05T16:45:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 10:15 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 8000,
-      "maxPrice": 8000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/road-to-eda-raa/6b11d778b8ed4",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170399999999,
-      "longitude": 79.8492962
-    },
     {
       "id": "ticketsministry-1407",
       "source": "TicketsMinistry",
@@ -55,29 +32,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1405",
-      "source": "TicketsMinistry",
-      "name": "ROOF OVER HER HEAD",
-      "description": "<p>A ROOF OVER HER HEAD. A FUTURE FOR HER CHILDREN. </p><p>Behind this charity concert is the story of a young mother and her two little sons, survivors of domestic violence, who are now left without a home or a support system to turn to. This December, Sisters-at-Law, with the generous support of Dr. Manella Joseph, invites you to be part of an evening of music, love and giving. </p><p>Join us for a special Sing-Along Musical Evening featuring Dr. Manella Joseph, a renowned singer and retired histopathologist attached to Sri Jayawardenepura General Hospital, as she performs her own original songs alongside much-loved old favourites. Come enjoy the music, sing along and be part of a meaningful cause! Every ticket purchased will contribute towards purchasing a piece of land on which a safe and permanent home can be built for this young mother and her children. </p><p>Your presence can help turn a story of hardship into one of hope, security and new beginnings. </p><p>📅 Date: 5th December 2026</p><p>🕡 Time: 6.30 PM Onwards </p><p>📍 Venue: Sri Lanka Medical Association Auditorium </p><p>🎟️ Ticket Price: Rs. 2,500/- </p><p>Come for the music. Sing for a cause. Help build a home. Organized by Sisters-at-Law, with the generous support of Dr. Manella Joseph.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/DTWgKB9buN4zfXjzJdTbUHYS5YzRrD6DzFXYsRUO.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/3e0CQdZ0e1gjBCkEef9lj7tyAzfMFia42AjjfjAn.jpg",
-      "venue": "Sri Lanka Medical Association Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-05T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 5, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 2500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/roof-over-her-head/6afd46016a089",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.915855099999999,
-      "longitude": 79.8689539
-    },
-    {
       "id": "ticketsministry-1247",
       "source": "TicketsMinistry",
       "name": "FDY 0",
@@ -92,7 +46,7 @@
       "minPrice": 7000,
       "maxPrice": 45000,
       "ticketLink": "https://www.ticketsministry.com/concerts/fdy-0/6a7ab6e294f3b",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "EDM"
@@ -147,52 +101,6 @@
       ],
       "latitude": 6.896825490196079,
       "longitude": 79.87453333333333
-    },
-    {
-      "id": "ticketsministry-1410",
-      "source": "TicketsMinistry",
-      "name": "YAKSHAGAMANAYA",
-      "description": "<p>YAKSHĀGAMANAYA 2026 | යක්ෂාගමනය 🎶🌴 The Ultimate Beachside Musical Experience in Chilaw! Get ready for an unforgettable night of live music, entertainment, and incredible beachside vibes as YAKSHĀGAMANAYA 2026 takes over the beautiful shores of Chilaw! Proudly presented by OAPEC (Pvt) Ltd, this spectacular musical evening brings together some of Sri Lanka's most loved performers for one extraordinary night. 🎤 LIVE ARTIST LINEUP ⭐ Chamara Ranawaka ⭐ Falan Andrea ⭐ Romesh Sugathapala ⭐ Bachi Susan ⭐ Chanuka Mora 🥁 Live Music by YAKA CREW Experience your favourite hits, powerful live performances, and an electrifying concert atmosphere under the stars, right by the ocean. 📅 Date: Saturday, 05 December 2026 🕖 Time: 7:00 PM onwards 📍 Venue: Chilaw Beach, Sri Lanka 🎟️ TICKET CATEGORIES 🎫 Standing - LKR 1,000 🎫 VIP Seating - LKR 3,000 🎫 VVIP Seating - LKR 5,000 (Includes complimentary benefits) 📞 Ticket Inquiries: 077 447 6823 | 071 282 2823 🌊 Feel the ocean breeze, enjoy the rhythm of live music, and celebrate an incredible night with friends and family. One Beach. One Night. One Unforgettable Musical Experience. YAKSHĀGAMANAYA 2026 - Be There!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611191431-yakshāgamanaya-|-යක්ෂාගමනය-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vTw47ggGKrpMTTOkHvOBDqVfQ16mZOKzDZZSED8o.jpg",
-      "venue": "Chilaw Beach Ground",
-      "city": "Chilaw",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/yakshagamanaya/6afedc10cb80b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.586576946137536,
-      "longitude": 79.76695824074423
-    },
-    {
-      "id": "ticketsministry-1373",
-      "source": "TicketsMinistry",
-      "name": "PREMANIYA RAHASAK",
-      "description": "<p>\"Premaniya rahasak\" Memory Book In Concert. </p><p>උපන් දා සිට,</p><p>කාටවත් නොකියාම,</p><p>හිතේ හිරකරගෙන උන් ආදරණීය මතකවලට,</p><p>ආයෙමත් වතාවක්, ආදරයෙන් කතා කරන්න..❤️</p><p>ප්‍රේමය ,ආදරය සහ ජීවිතය එකම වේදිකාවක,</p><p>එකට මුණගැහෙන පලවෙනි concert එක තමා මේ..</p><p>ඇවිත්ම බලන්න...</p><p>ඒ හැමදේම </p><p>❤️\"ප්‍රේමණීය රහසක්...\"❤️</p><p></p><p>මේ ආදර කතාව,ප්‍රේම කතාවක් විතරක්ම නෙවෙයි.උපන්දා සිට ඔබ එකතු කරගත් ආදරණීය මතක පොතේ කතාවයි.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/mpFyfTYdQL7vR3uCes47FXpHDpwzKAaLom2FDvXU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/OoF5BMW2pmU1WTj4KMOmbVhhUbf5eO2UFSyFSiJT.jpg",
-      "venue": "Wave n' Lake Navy Banquet Hall",
-      "city": "Ragama",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/premaniya-rahasak/6ae2ee535693e",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.02161270833638,
-      "longitude": 79.90873673105374
     },
     {
       "id": "ticketsministry-1299",
@@ -825,30 +733,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1399",
-      "source": "TicketsMinistry",
-      "name": "SALLI - AALEY DADDY WITH NEWS",
-      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 45000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1351",
       "source": "TicketsMinistry",
       "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
@@ -871,6 +755,30 @@
       ],
       "latitude": 7.02161270833638,
       "longitude": 79.90873673105374
+    },
+    {
+      "id": "ticketsministry-1399",
+      "source": "TicketsMinistry",
+      "name": "SALLI - AALEY DADDY WITH NEWS",
+      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 45000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1365",
@@ -1638,29 +1546,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1675,6 +1560,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1775,6 +1683,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1451",
+      "source": "TicketsMinistry",
+      "name": "PUTAU GANG",
+      "description": "<p>An unforgettable 12-hour Tamil DJ experience bringing together music lovers for a night of non-stop beats, energy, and entertainment. Featuring talented DJs, progressive music, and an electrifying atmosphere, our event is designed for the young generation and everyone who loves Tamil music, nightlife, and good vibes. What makes it special? A unique journey from 6 PM to 6 AM, combining Tamil DJ hits with progressive sounds to create an unforgettable night of music, memories, and energy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/lRXWALPkZDG7cbCgEgaxFd0oYNciZoBth4V4FrBK.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/fx6ghr7yDtigNLzA9HOJ3sDytYNhtD9IuU4HrrDg.jpg",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2027-02-06T18:00:00.000Z",
+      "originalDateStr": "Sat, Feb 6, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 4000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/putau-gang/6b137117d0e44",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1412",
