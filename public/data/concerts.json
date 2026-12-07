@@ -1,36 +1,12 @@
 {
-  "lastSyncTime": "2026-12-07T02:59:49.605Z",
+  "lastSyncTime": "2026-12-07T14:40:47.165Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 14,
-    "TicketsMinistry": 67,
-    "Total": 81
+    "OneTicket": 13,
+    "TicketsMinistry": 66,
+    "Total": 79
   },
   "concerts": [
-    {
-      "id": "oneticket-437",
-      "source": "OneTicket",
-      "name": "Saptha Swara -සප්ත ස්වර - මීළඟ ස්වරය",
-      "description": "Saptha Swara -සප්ත ස්වර - මීළඟ ස්වරය happening at Musaeus College,Colombo. Date & Time: Sun, Dec 6, 2026, 12:00 AM. Tickets start from 3500 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/57411967-fb7a922a-ad4b-41cd-b9c6-5a581b990db5.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/40867490-6b1c45f0-f4ca-4a96-96a1-af05baf7fe26.jpg",
-      "venue": "Musaeus College,Colombo",
-      "city": "Musaeus College,Colombo",
-      "dateTime": "2026-12-05T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 3500,
-      "ticketLink": "https://oneticket.lk/event/saptha-swara-සපත-සවර-chapter-2",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.9135,
-      "longitude": 79.8656
-    },
     {
       "id": "oneticket-428",
       "source": "OneTicket",
@@ -54,29 +30,6 @@
       ],
       "latitude": 6.896825490196079,
       "longitude": 79.87453333333333
-    },
-    {
-      "id": "ticketsministry-1299",
-      "source": "TicketsMinistry",
-      "name": "TACENDA",
-      "description": "<p>After creating something unforgettable the first time, Dayfall returns with TACENDA — taking the experience a step further and creating a day you’ll remember for a very long time.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/lYRRVF81AY9vMTpOyd6J0flQ1PNVbki8bYi5Dw2z.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/xmoFMNqLT9v3HaOXKIBLIm3JOGVNSiX1dApBuDRH.png",
-      "venue": "Kurunegala",
-      "city": "Kurunegala",
-      "dateTime": "2026-12-06T11:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 170000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/tacenda/d804f22b-ef50-4f23-85f0-b410deed9361",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.480618437897388,
-      "longitude": 80.31658034784374
     },
     {
       "id": "oneticket-474",
@@ -626,7 +579,7 @@
       "dateTime": "2026-12-19T19:30:00.000Z",
       "originalDateStr": "Sun, Dec 20, 2026, 01:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
+      "minPrice": 5000,
       "maxPrice": 60000,
       "ticketLink": "https://www.ticketsministry.com/concerts/2forty2-padura/6ad8a234d59eb",
       "status": "active",
@@ -787,21 +740,21 @@
       "description": "<p>Get ready to experience an extraordinary celebration of music, energy, and unforgettable moments! 🌌🔥</p><p>SHINKAI brings you a unique atmosphere where music meets magic, creating an experience like no other.</p><p>Join us on 26th December 2026 at the Southern Coast for an unforgettable event filled with incredible vibes and memories that will last forever.</p><p>✨ One Night. One Experience. Endless Memories.</p><p>SHINKAI – Enter the Experience!</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/yia3AmO76Qg9C3tbODxD5yvCUSG2zHJn22VZDs9K.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/LNFZbomEJ5bFvTJmT5ETxjPBabATr7SKSw4mK7cT.jpg",
-      "venue": "Down South, Sri Lanka",
-      "city": "Unawatuna",
+      "venue": "Shima Guni Beach Club",
+      "city": "Matara",
       "dateTime": "2026-12-26T15:00:00.000Z",
       "originalDateStr": "Sat, Dec 26, 2026, 08:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 5000,
-      "maxPrice": 5000,
+      "maxPrice": 6000,
       "ticketLink": "https://www.ticketsministry.com/concerts/gridlock-events-pres-shinkai/6affd62d4e0d4",
       "status": "active",
       "tags": [
         "Concert",
         "EDM"
       ],
-      "latitude": 6.01167794433715,
-      "longitude": 80.23375474611859
+      "latitude": 5.936691194047839,
+      "longitude": 80.51337047498804
     },
     {
       "id": "ticketsministry-1335",
@@ -1650,7 +1603,7 @@
       "originalDateStr": "Sat, Feb 6, 2027, 11:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 4000,
-      "maxPrice": 4000,
+      "maxPrice": 80000,
       "ticketLink": "https://www.ticketsministry.com/concerts/putaapu-gang/6b137117d0e44",
       "status": "active",
       "tags": [
