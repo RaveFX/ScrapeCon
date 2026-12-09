@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-09T03:13:37.116Z",
+  "lastSyncTime": "2026-12-09T17:38:00.418Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 13,
+    "OneTicket": 12,
     "TicketsMinistry": 68,
-    "Total": 81
+    "Total": 80
   },
   "concerts": [
     {
@@ -30,53 +30,6 @@
       ],
       "latitude": 6.896825490196079,
       "longitude": 79.87453333333333
-    },
-    {
-      "id": "oneticket-474",
-      "source": "OneTicket",
-      "name": "Geethanjalee 2026",
-      "description": "Geethanjalee 2026 happening at Gymnasium, University. Date & Time: Wed, Dec 9, 2026, 12:30 AM. Tickets start from 1500 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/54763637-a4e4f4ff-fbec-4671-a0af-06ad3d7fb322.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/13591787-b1d22770-52f9-40f4-bdf2-d5d0dfbf252b.jpg",
-      "venue": "Gymnasium, University",
-      "city": "Gymnasium, University",
-      "dateTime": "2026-12-08T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 9, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1500,
-      "maxPrice": 1500,
-      "ticketLink": "https://oneticket.lk/event/geethanjalee-2026",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.944198039215687,
-      "longitude": 79.87453333333333
-    },
-    {
-      "id": "ticketsministry-1381",
-      "source": "TicketsMinistry",
-      "name": "GEETHANJALEE 2026",
-      "description": "<p>GEETHANJALEE 2026 – THE BIGGEST MUSICAL NIGHT AT THE UNIVERSITY OF PERADENIYA Get ready for an extraordinary night of music, rhythm, and electrifying entertainment! Featuring the sensational NEWS Band alongside the incredible Umaria, Yuki, Ravi Jay, and Romesh, GEETHANJALEE 2026 promises an unforgettable musical experience filled with spectacular live performances and your favorite hits. Gather your friends, feel the energy, and be part of a spectacular night where music brings everyone together and memories last a lifetime! Date: 08th December 2026 Time: 7:00 PM onwards Venue: University of Peradeniya Gymnasium Organized by: Science Students’ Union, University of Peradeniya GEETHANJALEE 2026 One Stage. Iconic Artists. Unforgettable Memories. DON’T MISS OUT — GRAB YOUR TICKETS NOW!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/lsCQkVZpyEvf8Pd0kzRcw27HOBxqpSYX6ITerQnC.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/0AObbzVZeBYCzpG51Injskr925chZ1DZynRztWSS.jpg",
-      "venue": "Gymnasium - University of Peradeniya",
-      "city": "Kandy",
-      "dateTime": "2026-12-08T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 9, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/geethanjalee-2026/6ae964d982891",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.255931292750765,
-      "longitude": 80.59250327499966
     },
     {
       "id": "ticketsministry-1392",
@@ -116,7 +69,7 @@
       "minPrice": 3000,
       "maxPrice": 3000,
       "ticketLink": "https://oneticket.lk/event/madya-miyasiya",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Indoor Musical Event",
@@ -545,29 +498,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1414",
-      "source": "TicketsMinistry",
-      "name": "COLOMBO EXPRESS",
-      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
-      "venue": "Headquarters By W15",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9206978,
-      "longitude": 79.86148949999999
-    },
-    {
       "id": "ticketsministry-1378",
       "source": "TicketsMinistry",
       "name": "AURA LIVE IN CONCERT",
@@ -589,6 +519,29 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
+    },
+    {
+      "id": "ticketsministry-1414",
+      "source": "TicketsMinistry",
+      "name": "COLOMBO EXPRESS",
+      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1355",
@@ -715,7 +668,7 @@
       "name": "ORA INFINITA",
       "description": "<p>ORA INFINITA - Live in Concert 🐵 INFINITY BAND නත්තල් සමය සැමරීමට සුදානම් වෙන්න.! INFINITY Band එක සමගින් එකම රාත්‍රියක අමතක නොවන සංගීත අත්දැකීමක් කටුනේරිය පුරවරයේ.. Artist - Raveen Tharuka Hana Shafa Romesh Sugathapala Nilan Hettiarachchi 📍 St' Sebastian's College Ground, Katuneriya 📅 December 22 🕖 7:00 PM Onwards Tickets Prices Rs. 10,000 = 4 Seats Rs. 5,000 = 1 Seats Rs. 1,000 = Standing Main Sponsored by - DAYAN BAKERS Organization - St' Sebastian's Old Cricket wings. ටිකට් සීමතයි! ඉක්මනට ඔයාගේ ටිකට් එක වෙන් කරගන්න</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612071908-ora-infinita-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/tz01wQA8zvCVkToCig2qa4JN9x39iPt8qAA5cGyk.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/95deEZYwaTy88Pza7DpPuu3JIEZgilcZf58A97Tl.jpg",
       "venue": "St' Sebastian's College Ground Katuneriya",
       "city": "Katuneriya",
       "dateTime": "2026-12-22T19:00:00.000Z",
@@ -931,7 +884,7 @@
       "originalDateStr": "Sun, Dec 27, 2026, 07:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 4500,
+      "maxPrice": 25000,
       "ticketLink": "https://www.ticketsministry.com/concerts/yagarava-2026/6b123ff838374",
       "status": "active",
       "tags": [
@@ -1149,6 +1102,29 @@
       "longitude": 79.82232014775676
     },
     {
+      "id": "ticketsministry-1411",
+      "source": "TicketsMinistry",
+      "name": "BOOMTOWN WITH ISKOLE MAGE",
+      "description": "<p>Experience an unforgettable musical night! Organized by PPA CCK, \"Iskole Mage 2026\" proudly features the spectacular FM Derana BOOM TOWN concert. Enjoy an electrifying live performance by AVATAR on November 28th, from 8:00 PM onwards, at the Kuliyapitiya Technical College Ground. Secure your tickets today and join us for a premier evening of outstanding live entertainment!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/O1fOrCqHQKPQIbpabujWSgws8TFPYpCden0JtCeF.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ZkwPduobEGnTGcSphLNIr1DAgToihR0tXCjvi38w.jpg",
+      "venue": "Technical Ground Kuliyapitiya",
+      "city": "Kuliyapitiya",
+      "dateTime": "2027-01-02T20:00:00.000Z",
+      "originalDateStr": "Sun, Jan 3, 2027, 01:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 1000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/boomtown-with-iskole-mage/6aff1b8a33ab1",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.465291992546237,
+      "longitude": 80.02386807500172
+    },
+    {
       "id": "ticketsministry-1400",
       "source": "TicketsMinistry",
       "name": "RUM JUNGLE",
@@ -1243,29 +1219,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -1287,6 +1240,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1359,6 +1335,29 @@
       "longitude": 79.86562587418905
     },
     {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
+    },
+    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1380,29 +1379,6 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
-    },
-    {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1498,29 +1474,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1535,6 +1488,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1635,29 +1611,6 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
-    },
-    {
-      "id": "ticketsministry-1451",
-      "source": "TicketsMinistry",
-      "name": "PUTAAPU GANG",
-      "description": "<p>An unforgettable 12-hour Tamil DJ experience bringing together music lovers for a night of non-stop beats, energy, and entertainment. Featuring talented DJs, progressive music, and an electrifying atmosphere, our event is designed for the young generation and everyone who loves Tamil music, nightlife, and good vibes. What makes it special? A unique journey from 6 PM to 6 AM, combining Tamil DJ hits with progressive sounds to create an unforgettable night of music, memories, and energy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/lRXWALPkZDG7cbCgEgaxFd0oYNciZoBth4V4FrBK.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/fx6ghr7yDtigNLzA9HOJ3sDytYNhtD9IuU4HrrDg.jpg",
-      "venue": "Headquarters By W15",
-      "city": "Colombo 01",
-      "dateTime": "2027-02-06T18:00:00.000Z",
-      "originalDateStr": "Sat, Feb 6, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 80000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/putaapu-gang/6b137117d0e44",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9206978,
-      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1412",
@@ -1826,8 +1779,8 @@
       "source": "TicketsMinistry",
       "name": "PARINAMAYA 2027",
       "description": "<p>PARINAMAYA | පරිණාමය A Legacy of Music. An Evolution of Experiences. Born from a passion for music and unforgettable live experiences, PARINAMAYA has grown into a remarkable concert experience in Sri Lanka. From bringing together over 7,000 music lovers at Viharamahadevi Grounds to welcoming more than 15,000 attendees at the iconic Colombo Lotus Tower, PARINAMAYA has continued to create extraordinary moments through music. Building on the success of its previous editions, PARINAMAYA returns with a renewed vision, bigger ambitions, and a commitment to delivering an unforgettable musical experience. *The Journey Continues. The Evolution Never Stops.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/iC1QjPWqZB3oNjdC3ipiIzw2geikUegsAsDeEkRb.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/h2PShr5uoe3baASNLriNwcT14miBIugt5g6WfDuN.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/xthO69MtEKqRJnirhEdhYi6WuNIzljm5Ps7NKlqe.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/6WiZjoqFJuN7WNBbSUv4OeBZxMNPvGihRt3upQGo.jpg",
       "venue": "Lotus Tower Colombo",
       "city": "Colombo 01",
       "dateTime": "2027-02-26T18:30:00.000Z",
@@ -1889,6 +1842,29 @@
       ],
       "latitude": 7.507550900000001,
       "longitude": 80.40448719999999
+    },
+    {
+      "id": "ticketsministry-1451",
+      "source": "TicketsMinistry",
+      "name": "PUTAAPU GANG",
+      "description": "<p>An unforgettable 12-hour Tamil DJ experience bringing together music lovers for a night of non-stop beats, energy, and entertainment. Featuring talented DJs, progressive music, and an electrifying atmosphere, our event is designed for the young generation and everyone who loves Tamil music, nightlife, and good vibes. What makes it special? A unique journey from 6 PM to 6 AM, combining Tamil DJ hits with progressive sounds to create an unforgettable night of music, memories, and energy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/lRXWALPkZDG7cbCgEgaxFd0oYNciZoBth4V4FrBK.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/fx6ghr7yDtigNLzA9HOJ3sDytYNhtD9IuU4HrrDg.jpg",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2027-03-13T18:00:00.000Z",
+      "originalDateStr": "Sat, Mar 13, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 80000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/putaapu-gang/6b137117d0e44",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     }
   ]
 }
