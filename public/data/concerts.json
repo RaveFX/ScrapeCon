@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-09T17:38:00.418Z",
+  "lastSyncTime": "2026-12-10T07:20:37.337Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 12,
-    "TicketsMinistry": 68,
-    "Total": 80
+    "TicketsMinistry": 69,
+    "Total": 81
   },
   "concerts": [
     {
@@ -498,29 +498,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1378",
-      "source": "TicketsMinistry",
-      "name": "AURA LIVE IN CONCERT",
-      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
-      "venue": "Open Air Theatre Kurunegala",
-      "city": "Kurunegala",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.491157400000002,
-      "longitude": 80.36728060000002
-    },
-    {
       "id": "ticketsministry-1414",
       "source": "TicketsMinistry",
       "name": "COLOMBO EXPRESS",
@@ -542,6 +519,29 @@
       ],
       "latitude": 6.9206978,
       "longitude": 79.86148949999999
+    },
+    {
+      "id": "ticketsministry-1378",
+      "source": "TicketsMinistry",
+      "name": "AURA LIVE IN CONCERT",
+      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
+      "venue": "Open Air Theatre Kurunegala",
+      "city": "Kurunegala",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.491157400000002,
+      "longitude": 80.36728060000002
     },
     {
       "id": "ticketsministry-1355",
@@ -731,6 +731,29 @@
       ],
       "latitude": 6.901133268661735,
       "longitude": 79.86998932406588
+    },
+    {
+      "id": "ticketsministry-1457",
+      "source": "TicketsMinistry",
+      "name": "ALMA",
+      "description": "<p>Where music meets soul. Join us this Boxing Day at KAYA Restaurant & Café for 15 hours of progressive music and tropical vibes. Featuring VEGAZ for the first time in Hiriketiya, alongside AYANTH and local talent. 26.12.2026// Kaya Batigama</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612091807-alma-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/61rMV8zwb5NIolIysnX10rmWL7DFDe5KqSFEsAMx.jpg",
+      "venue": "Kaya Batigama",
+      "city": "Dikwella",
+      "dateTime": "2026-12-26T10:00:00.000Z",
+      "originalDateStr": "Sat, Dec 26, 2026, 03:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 4000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/alma/6b1a504a6aa7b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 5.9618685940227465,
+      "longitude": 80.68330357498826
     },
     {
       "id": "ticketsministry-1408",
@@ -1010,29 +1033,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1358",
-      "source": "TicketsMinistry",
-      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "NYE"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1439",
       "source": "TicketsMinistry",
       "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
@@ -1054,6 +1054,29 @@
       ],
       "latitude": 6.933924093065978,
       "longitude": 79.8413408749966
+    },
+    {
+      "id": "ticketsministry-1358",
+      "source": "TicketsMinistry",
+      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
+      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "NYE"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "ticketsministry-1409",
@@ -1105,7 +1128,7 @@
       "id": "ticketsministry-1411",
       "source": "TicketsMinistry",
       "name": "BOOMTOWN WITH ISKOLE MAGE",
-      "description": "<p>Experience an unforgettable musical night! Organized by PPA CCK, \"Iskole Mage 2026\" proudly features the spectacular FM Derana BOOM TOWN concert. Enjoy an electrifying live performance by AVATAR on November 28th, from 8:00 PM onwards, at the Kuliyapitiya Technical College Ground. Secure your tickets today and join us for a premier evening of outstanding live entertainment!</p>",
+      "description": "<p>Experience an unforgettable musical night! Organized by PPA CCK, \"Iskole Mage 2026\" proudly features the spectacular FM Derana BOOM TOWN concert. Enjoy an electrifying live performance by AVATAR on January 02nd, from 8:00 PM onwards, at the Kuliyapitiya Technical College Ground. Secure your tickets today and join us for a premier evening of outstanding live entertainment!</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/O1fOrCqHQKPQIbpabujWSgws8TFPYpCden0JtCeF.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/ZkwPduobEGnTGcSphLNIr1DAgToihR0tXCjvi38w.jpg",
       "venue": "Technical Ground Kuliyapitiya",
@@ -1219,29 +1242,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1330",
-      "source": "TicketsMinistry",
-      "name": "SOBASARA LIVE IN CONCERT 2027",
-      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
-      "venue": "Holy Cross College Auditorium Gampaha",
-      "city": "Gampaha",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.088022577256503,
-      "longitude": 80.0026606708474
-    },
-    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -1263,6 +1263,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1330",
+      "source": "TicketsMinistry",
+      "name": "SOBASARA LIVE IN CONCERT 2027",
+      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
+      "venue": "Holy Cross College Auditorium Gampaha",
+      "city": "Gampaha",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.088022577256503,
+      "longitude": 80.0026606708474
     },
     {
       "id": "ticketsministry-1440",
@@ -1335,29 +1358,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1379,6 +1379,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1474,29 +1497,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1511,6 +1511,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1683,29 +1706,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1727,6 +1727,29 @@
       ],
       "latitude": 5.937981700000001,
       "longitude": 80.5734152
+    },
+    {
+      "id": "ticketsministry-1452",
+      "source": "TicketsMinistry",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1347",
