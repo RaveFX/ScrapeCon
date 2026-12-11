@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-10T07:20:37.337Z",
+  "lastSyncTime": "2026-12-11T01:05:04.030Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 12,
+    "OneTicket": 11,
     "TicketsMinistry": 69,
-    "Total": 81
+    "Total": 80
   },
   "concerts": [
     {
@@ -195,29 +195,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1326",
-      "source": "TicketsMinistry",
-      "name": "SANDAKAN WASSANAYA",
-      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 7500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1393",
       "source": "TicketsMinistry",
       "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
@@ -239,6 +216,29 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
+    },
+    {
+      "id": "ticketsministry-1326",
+      "source": "TicketsMinistry",
+      "name": "SANDAKAN WASSANAYA",
+      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2026-12-12T18:30:00.000Z",
+      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 7500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "oneticket-492",
@@ -277,7 +277,7 @@
       "originalDateStr": "Sun, Dec 13, 2026, 03:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 5000,
-      "maxPrice": 9000,
+      "maxPrice": 30000,
       "ticketLink": "https://www.ticketsministry.com/concerts/all-of-us/6accbc29ea54b",
       "status": "active",
       "tags": [
@@ -370,7 +370,7 @@
       "originalDateStr": "Sat, Dec 19, 2026, 03:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 4000,
-      "maxPrice": 112000,
+      "maxPrice": 126000,
       "ticketLink": "https://www.ticketsministry.com/concerts/blazing-abyss/6ac7895c772b1",
       "status": "active",
       "tags": [
@@ -825,30 +825,6 @@
       "longitude": 79.83286347500767
     },
     {
-      "id": "oneticket-465",
-      "source": "OneTicket",
-      "name": "Synergy Pulse",
-      "description": "Synergy Pulse happening at Waters Edge. Date & Time: Sun, Dec 27, 2026, 12:00 AM. Tickets start from 5000 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/80678186-786bb650-4ff7-45d4-bb63-9964b4992a99.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/15223320-ae66ec80-b339-4587-b30d-1cfe4d6bcf38.jpg",
-      "venue": "Waters Edge",
-      "city": "Waters Edge",
-      "dateTime": "2026-12-26T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 27, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 5000,
-      "ticketLink": "https://oneticket.lk/event/synergy-pulse",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.9055,
-      "longitude": 79.9114
-    },
-    {
       "id": "ticketsministry-1384",
       "source": "TicketsMinistry",
       "name": "SYNERGY PULSE",
@@ -1113,8 +1089,8 @@
       "dateTime": "2026-12-31T20:30:00.000Z",
       "originalDateStr": "Fri, Jan 1, 2027, 02:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 12000,
-      "maxPrice": 98000,
+      "minPrice": 35000,
+      "maxPrice": 120000,
       "ticketLink": "https://www.ticketsministry.com/concerts/exclusive-nye-yacht-party/6b07b502d706c",
       "status": "active",
       "tags": [
@@ -1231,7 +1207,7 @@
       "originalDateStr": "Sat, Jan 16, 2027, 11:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 5000,
-      "maxPrice": 5000,
+      "maxPrice": 6000,
       "ticketLink": "https://www.ticketsministry.com/concerts/the-chain/6b067c8ce7183",
       "status": "active",
       "tags": [
@@ -1240,29 +1216,6 @@
       ],
       "latitude": 7.857684999999999,
       "longitude": 80.70625
-    },
-    {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1330",
@@ -1286,6 +1239,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1358,29 +1334,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -1402,6 +1355,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -1497,29 +1473,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1534,6 +1487,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
