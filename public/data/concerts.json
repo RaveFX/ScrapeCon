@@ -1,36 +1,12 @@
 {
-  "lastSyncTime": "2026-12-11T01:05:04.030Z",
+  "lastSyncTime": "2026-12-11T17:38:22.417Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 11,
-    "TicketsMinistry": 69,
-    "Total": 80
+    "OneTicket": 10,
+    "TicketsMinistry": 71,
+    "Total": 81
   },
   "concerts": [
-    {
-      "id": "oneticket-428",
-      "source": "OneTicket",
-      "name": "Annites Breeze - Live with Marians",
-      "description": "Annites Breeze - Live with Marians happening at The Epitome Hotel. Date & Time: Sun, Dec 6, 2026, 12:30 AM. Tickets start from 6000 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/83487948-f54e8b62-02e7-498d-92c4-b4a2d268f4a4.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/59140498-88fb0719-661e-4352-8715-30fcc4e12c84.jpg",
-      "venue": "The Epitome Hotel",
-      "city": "The Epitome Hotel",
-      "dateTime": "2026-12-05T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 6, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://oneticket.lk/event/annites-breeze-live-with-marians",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.896825490196079,
-      "longitude": 79.87453333333333
-    },
     {
       "id": "ticketsministry-1392",
       "source": "TicketsMinistry",
@@ -79,29 +55,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1382",
-      "source": "TicketsMinistry",
-      "name": "ON EAGLES WINGS FEATURING BNS",
-      "description": "<p>Experience an unforgettable evening of music, harmony and celebration at On Eagle’s Wings, proudly presented by the Choristers of St. Anthony’s College, Kandy.</p><p>Featuring Sri Lanka’s iconic musical duo Bathiya & Santhush (BNS), this spectacular musical production brings together the talented choristers of St. Anthony’s College and invited school choirs from across Kandy for an extraordinary celebration of choral music and live entertainment.</p><p>Taking place at the Polgolla Mahinda Rajapaksa Auditorium (NICD), Kandy, this special event promises captivating performances, powerful harmonies and an unforgettable musical experience.</p><p>Join us for an inspiring celebration of musical talent, unity and passion. Get your tickets now and be part of On Eagle’s Wings!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/5iSzWitOR7uvWiDT7GVQeYtvEIiWp1jDWdoVaRz2.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/tqVHJt7SNqECCXlMYgTriIR9I2ngA128W8gceQ1W.jpg",
-      "venue": "NICD Auditorium Polgolla Kandy",
-      "city": "Polgolla",
-      "dateTime": "2026-12-11T19:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/on-eagles-wings-featuring-bns/6ae96ad295e61",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.32538739268285,
-      "longitude": 80.64616827419373
-    },
-    {
       "id": "ticketsministry-1317",
       "source": "TicketsMinistry",
       "name": "WAYO AT THE LAKE",
@@ -123,6 +76,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1382",
+      "source": "TicketsMinistry",
+      "name": "ON EAGLES WINGS FEATURING BNS",
+      "description": "<p>Experience an unforgettable evening of music, harmony and celebration at On Eagle’s Wings, proudly presented by the Choristers of St. Anthony’s College, Kandy.</p><p>Featuring Sri Lanka’s iconic musical duo Bathiya & Santhush (BNS), this spectacular musical production brings together the talented choristers of St. Anthony’s College and invited school choirs from across Kandy for an extraordinary celebration of choral music and live entertainment.</p><p>Taking place at the Polgolla Mahinda Rajapaksa Auditorium (NICD), Kandy, this special event promises captivating performances, powerful harmonies and an unforgettable musical experience.</p><p>Join us for an inspiring celebration of musical talent, unity and passion. Get your tickets now and be part of On Eagle’s Wings!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/5iSzWitOR7uvWiDT7GVQeYtvEIiWp1jDWdoVaRz2.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/tqVHJt7SNqECCXlMYgTriIR9I2ngA128W8gceQ1W.jpg",
+      "venue": "NICD Auditorium Polgolla Kandy",
+      "city": "Polgolla",
+      "dateTime": "2026-12-11T19:00:00.000Z",
+      "originalDateStr": "Sat, Dec 12, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/on-eagles-wings-featuring-bns/6ae96ad295e61",
+      "status": "sold-out",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.32538739268285,
+      "longitude": 80.64616827419373
     },
     {
       "id": "ticketsministry-1274",
@@ -271,8 +247,8 @@
       "description": "<p>They never thought we would ever find them.</p><p>But somehow, we found a way.</p><p>THE SIGNAL HAS BEEN DETECTED.</p><p>13.12.2026 // COLOMBO</p><p>ALL OF US</p><p>Where We Become One.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/G46T2avmjTor5jWvNSevMPTcM7JlUvQuiOcRhuyb.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/pd4pVBlhahMjXfxNyLCrPkkF2DYZ1x2l1nELnJ18.jpg",
-      "venue": "TBA",
-      "city": "Colombo 07",
+      "venue": "Nom Nom Thai",
+      "city": "Colombo 01",
       "dateTime": "2026-12-13T10:00:00.000Z",
       "originalDateStr": "Sun, Dec 13, 2026, 03:30 PM",
       "priceCurrency": "LKR",
@@ -284,8 +260,8 @@
         "Concert",
         "EDM"
       ],
-      "latitude": 7.857684999999999,
-      "longitude": 80.70625
+      "latitude": 6.931257,
+      "longitude": 79.8551343
     },
     {
       "id": "oneticket-485",
@@ -498,29 +474,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1414",
-      "source": "TicketsMinistry",
-      "name": "COLOMBO EXPRESS",
-      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
-      "venue": "Headquarters By W15",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9206978,
-      "longitude": 79.86148949999999
-    },
-    {
       "id": "ticketsministry-1378",
       "source": "TicketsMinistry",
       "name": "AURA LIVE IN CONCERT",
@@ -542,6 +495,29 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
+    },
+    {
+      "id": "ticketsministry-1414",
+      "source": "TicketsMinistry",
+      "name": "COLOMBO EXPRESS",
+      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1355",
@@ -615,30 +591,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1399",
-      "source": "TicketsMinistry",
-      "name": "SALLI - AALEY DADDY WITH NEWS",
-      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 45000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1351",
       "source": "TicketsMinistry",
       "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
@@ -661,6 +613,30 @@
       ],
       "latitude": 7.02161270833638,
       "longitude": 79.90873673105374
+    },
+    {
+      "id": "ticketsministry-1399",
+      "source": "TicketsMinistry",
+      "name": "SALLI - AALEY DADDY WITH NEWS",
+      "description": "<p>Get ready for an unforgettable live music experience filled with great performances, vibrant energy, and memorable moments. This event is open to everyone who loves live music and wants to spend quality time with family, friends, or loved ones. Whether you're looking to sing along to your favorite songs, discover talented artists, or simply enjoy a lively atmosphere, this event offers something for everyone.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/noiUUMW1GboWOfeYUcFVJd3crQpQyGxWFDdy4mGh.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iAE1mVWdUlfkpnU0YvRDagwNBYmspc8bwVgasV9G.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 45000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/salli-aaley-daddy-with-news/6af737423c20a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1456",
@@ -1218,29 +1194,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1330",
-      "source": "TicketsMinistry",
-      "name": "SOBASARA LIVE IN CONCERT 2027",
-      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
-      "venue": "Holy Cross College Auditorium Gampaha",
-      "city": "Gampaha",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.088022577256503,
-      "longitude": 80.0026606708474
-    },
-    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -1262,6 +1215,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1330",
+      "source": "TicketsMinistry",
+      "name": "SOBASARA LIVE IN CONCERT 2027",
+      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
+      "venue": "Holy Cross College Auditorium Gampaha",
+      "city": "Gampaha",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.088022577256503,
+      "longitude": 80.0026606708474
     },
     {
       "id": "ticketsministry-1440",
@@ -1334,29 +1310,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1378,6 +1331,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1540,6 +1516,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1458",
+      "source": "TicketsMinistry",
+      "name": "ROAD TO කාලවාසි",
+      "description": "<p>Road to Kaalawasi represents the journey from the present into the future — bringing together fresh perspectives, creative expression, raw energy, and the evolving sounds of Sri Lankan Urban Music and Hip-Hop culture.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/HVeng9ezNk7xTzccDWeWNDmQTgxU7aiMnBD4UTRE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/8fDVejzubLZz6HAv1TJXuhwVVqNx7h26djF1BhmZ.jpg",
+      "venue": "Bandarawela",
+      "city": "Bandarawela",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 40000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/road-to/6b1b8987efd81",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.836456499277848,
+      "longitude": 80.95378350269395
     },
     {
       "id": "ticketsministry-1446",
@@ -1864,6 +1863,29 @@
       ],
       "latitude": 6.9206978,
       "longitude": 79.86148949999999
+    },
+    {
+      "id": "ticketsministry-1459",
+      "source": "TicketsMinistry",
+      "name": "WAYO AT THE LAKE - ONCE MORE",
+      "description": "<p>After selling out a month in advance, WAYO AT THE LAKE returns ONCE MORE! Join us on 9th April 2027 at Cinnamon Lakeside AC Marquee for an unforgettable night of live music with WAYO and four surprise guest artists. Secure your tickets early and don't miss out!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111453-𝗪𝗔𝗬𝗢-𝗔𝗧-𝗧𝗛𝗘-𝗟𝗔𝗞𝗘-–-𝗢𝗡𝗖𝗘-𝗠𝗢𝗥𝗘-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/4pLBIH6FNKCqdaYDyNlCHnxNVQnp28489yvdgoW5.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-04-09T19:00:00.000Z",
+      "originalDateStr": "Sat, Apr 10, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/wayo-at-the-lake-once-more/6b1bc41482dc6",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     }
   ]
 }
