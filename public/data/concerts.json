@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-11T17:38:22.417Z",
+  "lastSyncTime": "2026-12-12T09:10:06.019Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 10,
-    "TicketsMinistry": 71,
-    "Total": 81
+    "OneTicket": 8,
+    "TicketsMinistry": 72,
+    "Total": 80
   },
   "concerts": [
     {
@@ -29,76 +29,6 @@
       ],
       "latitude": 6.9153352,
       "longitude": 79.95996699999999
-    },
-    {
-      "id": "oneticket-475",
-      "source": "OneTicket",
-      "name": "Madya Miyasiya",
-      "description": "Madya Miyasiya happening at Anuradhapura Bhikkhu Univercity Audirorium. Date & Time: Fri, Dec 11, 2026, 11:30 PM. Tickets start from 3000 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/28699219-0760cd7d-8109-4b9c-8f96-8544cf455b47.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/97047765-1d65d327-17f9-4e28-8855-273434ddb880.jpg",
-      "venue": "Anuradhapura Bhikkhu Univercity Audirorium",
-      "city": "Anuradhapura Bhikkhu Univercity Audirorium",
-      "dateTime": "2026-12-11T18:00:00.000Z",
-      "originalDateStr": "Fri, Dec 11, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 3000,
-      "ticketLink": "https://oneticket.lk/event/madya-miyasiya",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.944511764705883,
-      "longitude": 79.87453333333333
-    },
-    {
-      "id": "ticketsministry-1317",
-      "source": "TicketsMinistry",
-      "name": "WAYO AT THE LAKE",
-      "description": "<p>After 2 years, WAYO AT THE LAKE is back! A SPECIAL EDITION to relive the memories! After 2 years, WAYO AT THE LAKE is back! 🔥 A SPECIAL EDITION to relive the memories, sing your heart out and make new ones! 🎶✨ 📅 11th December 📍 Cinnamon Lakeside – AC Marquee</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/skXYCOLukfFmXZ8Zyea6BV1f1efYhiD2UWXrjnfF.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/mjNKRQckoTzoJFJDvPuB1k4tZIfCYDyXFW7KQLRE.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2026-12-11T19:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/wayo-at-the-lake/6afffcec4ad87",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
-      "id": "ticketsministry-1382",
-      "source": "TicketsMinistry",
-      "name": "ON EAGLES WINGS FEATURING BNS",
-      "description": "<p>Experience an unforgettable evening of music, harmony and celebration at On Eagle’s Wings, proudly presented by the Choristers of St. Anthony’s College, Kandy.</p><p>Featuring Sri Lanka’s iconic musical duo Bathiya & Santhush (BNS), this spectacular musical production brings together the talented choristers of St. Anthony’s College and invited school choirs from across Kandy for an extraordinary celebration of choral music and live entertainment.</p><p>Taking place at the Polgolla Mahinda Rajapaksa Auditorium (NICD), Kandy, this special event promises captivating performances, powerful harmonies and an unforgettable musical experience.</p><p>Join us for an inspiring celebration of musical talent, unity and passion. Get your tickets now and be part of On Eagle’s Wings!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/5iSzWitOR7uvWiDT7GVQeYtvEIiWp1jDWdoVaRz2.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/tqVHJt7SNqECCXlMYgTriIR9I2ngA128W8gceQ1W.jpg",
-      "venue": "NICD Auditorium Polgolla Kandy",
-      "city": "Polgolla",
-      "dateTime": "2026-12-11T19:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/on-eagles-wings-featuring-bns/6ae96ad295e61",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.32538739268285,
-      "longitude": 80.64616827419373
     },
     {
       "id": "ticketsministry-1274",
@@ -145,30 +75,6 @@
       ],
       "latitude": 6.7300084,
       "longitude": 79.941921
-    },
-    {
-      "id": "oneticket-466",
-      "source": "OneTicket",
-      "name": "Naada Chaya – Live in Concert",
-      "description": "Naada Chaya – Live in Concert happening at Municipal front yard. Date & Time: Sat, Dec 12, 2026, 11:30 PM. Tickets start from 2500 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/79837288-e0ccbe96-ea0b-404c-b080-7e75d31796be.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/61126307-f7966fd9-89be-49a7-8be9-e6e19d2ce51e.jpg",
-      "venue": "Municipal front yard",
-      "city": "Municipal front yard",
-      "dateTime": "2026-12-12T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 2500,
-      "ticketLink": "https://oneticket.lk/event/naadachaaya",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.9351,
-      "longitude": 79.87453333333333
     },
     {
       "id": "ticketsministry-1393",
@@ -474,29 +380,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1378",
-      "source": "TicketsMinistry",
-      "name": "AURA LIVE IN CONCERT",
-      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
-      "venue": "Open Air Theatre Kurunegala",
-      "city": "Kurunegala",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.491157400000002,
-      "longitude": 80.36728060000002
-    },
-    {
       "id": "ticketsministry-1414",
       "source": "TicketsMinistry",
       "name": "COLOMBO EXPRESS",
@@ -518,6 +401,29 @@
       ],
       "latitude": 6.9206978,
       "longitude": 79.86148949999999
+    },
+    {
+      "id": "ticketsministry-1378",
+      "source": "TicketsMinistry",
+      "name": "AURA LIVE IN CONCERT",
+      "description": "<p> \"AURA 26\" Live in concert</p><p>𝖡𝖾𝗅𝗂𝖾𝗏𝖾... 𝖴𝗇𝗅𝖾𝖺𝗌𝗁 𝗒𝗈𝗎𝗋 𝗌𝗍𝗋𝖾𝗇𝗀𝗍𝗁𝗌... 𝖥𝗋𝖾𝖾 𝗍𝗁𝖾 𝗈𝖻𝗌𝗍𝖺𝖼𝗅𝖾𝗌 𝗂𝗇 𝗒𝗈𝗎𝗋 𝗆𝗂𝗇𝖽... 𝖤𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾 𝖺 𝖿𝖾𝗐 𝗋𝖾𝗅𝖺𝗑𝗂𝗇𝗀 𝗁𝗈𝗎𝗋𝗌 𝖺𝗆𝗂𝖽𝗌𝗍 𝖺 𝖻𝗎𝗌𝗒 𝗌𝖼𝗁𝖾𝖽𝗎𝗅𝖾, 𝖻𝗅𝖾𝗇𝖽𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝗆𝗈𝗈𝖽𝗌 𝗈𝖿 𝗆𝗎𝗌𝗂𝖼... </p><p>🌀𝗞𝘂𝗿𝘂𝗻𝗲𝗴𝗮𝗹𝗮 𝗚𝗲𝘁 𝗿𝗲𝗮𝗱𝘆 𝗳𝗼𝗿 𝗗𝗲𝗰𝗲𝗺𝗯𝗲𝗿 𝟭𝟵𝘁𝗵.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8Rlqvm2nYeoM86V59kj6U3xDfhkOXX5c2o5btBXw.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/iNczG7PFkaveLbK0CEfZtbHTCbm9gP6TASxY77UH.jpg",
+      "venue": "Open Air Theatre Kurunegala",
+      "city": "Kurunegala",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aura-live-in-concert/6ae7099e43a17",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.491157400000002,
+      "longitude": 80.36728060000002
     },
     {
       "id": "ticketsministry-1355",
@@ -591,30 +497,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1351",
-      "source": "TicketsMinistry",
-      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
-      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
-      "venue": "Wave N' Lake Welisara",
-      "city": "Negombo",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 7.02161270833638,
-      "longitude": 79.90873673105374
-    },
-    {
       "id": "ticketsministry-1399",
       "source": "TicketsMinistry",
       "name": "SALLI - AALEY DADDY WITH NEWS",
@@ -637,6 +519,30 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1351",
+      "source": "TicketsMinistry",
+      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
+      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
+      "venue": "Wave N' Lake Welisara",
+      "city": "Negombo",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 7.02161270833638,
+      "longitude": 79.90873673105374
     },
     {
       "id": "ticketsministry-1456",
@@ -1123,6 +1029,29 @@
       "longitude": 80.5153909
     },
     {
+      "id": "ticketsministry-1463",
+      "source": "TicketsMinistry",
+      "name": "COOL BLAST - SEASON 05",
+      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
+      "venue": "Homagama Bus Stand Public Ground",
+      "city": "Homagama",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 900,
+      "maxPrice": 2500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.868172250426492,
+      "longitude": 79.96506105463605
+    },
+    {
       "id": "oneticket-452",
       "source": "OneTicket",
       "name": "Uduravee",
@@ -1194,29 +1123,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -1238,6 +1144,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1310,29 +1239,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -1354,6 +1260,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -1449,29 +1378,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1486,6 +1392,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1750,6 +1679,29 @@
       "longitude": 79.84425677499648
     },
     {
+      "id": "ticketsministry-1462",
+      "source": "TicketsMinistry",
+      "name": "HOLLE KURUNEGALA IT'S ALL ABOUT LOVE",
+      "description": "<p>❤️ HELLO – IT’S ALL ABOUT LOVE ❤️</p><p>Get ready for a magical celebration of love, music, and unforgettable moments!</p><p>HELLO EVENTS presents HELLO – IT’S ALL ABOUT LOVE, a special Valentine's Day experience bringing together great vibes, beautiful memories, and an atmosphere filled with passion and excitement.</p><p>Celebrate love, embrace the moment, and create memories that last forever. Whether you're coming with your special someone or your favourite people, get ready for a day to remember!</p><p>📅 Date: 14th February 2027⏰ Time: 11.00 AM – 11.00 PM📍 Location: Kurunegala (Venue To Be Announced)</p><p>❤️ One Day. Endless Memories. All About Love.</p><p>Organized by HELLO EVENTS.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/202612121130-holle-kurunegala---it's-all-about-love-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/202612121130-holle-kurunegala---it's-all-about-love-thumbnail.jpg",
+      "venue": "Kurunegala",
+      "city": "Kurunegala",
+      "dateTime": "2027-02-14T11:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/holle-kurunegala-its-all-about-love/6b1ce30d96f2f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.480618437897388,
+      "longitude": 80.31658034784374
+    },
+    {
       "id": "ticketsministry-1388",
       "source": "TicketsMinistry",
       "name": "PREMAWALOKA LOVE IN CONCERT",
@@ -1863,6 +1815,29 @@
       ],
       "latitude": 6.9206978,
       "longitude": 79.86148949999999
+    },
+    {
+      "id": "ticketsministry-1461",
+      "source": "TicketsMinistry",
+      "name": "SNEHAYE NAGARAYA – LEGEND EDITION 8.0",
+      "description": "<p>Join us for a spectacular musical experience featuring some of Sri Lanka’s most celebrated musical legends at Nico Polgolla Auditorium, Kandy, on 13th March 2027, starting at 7.30 PM onwards.</p><p>Get ready to enjoy beautiful melodies, outstanding performances, and an evening filled with nostalgia and musical magic.</p><p>Event Details:</p><ul><li><p>Event: SNEHAYE NAGARAYA – LEGEND EDITION 8.0</p></li><li><p>Date: 13th March 2027</p></li><li><p>Time: 7.30 PM onwards</p></li><li><p>Venue: Nico Polgolla Auditorium, Kandy</p></li></ul><p>Ticket Categories:</p><ul><li><p>Balcony – LKR 3000</p></li><li><p>ODC Free Seating – LKR 4000</p></li><li><p>ODC Silver – LKR 6000</p></li><li><p>ODC Gold – LKR 7500</p></li><li><p>ODC Platinum – LKR 10000</p></li><li><p>ODC VIP – LKR 12000</p></li></ul><p>For more information: 077 072 9716 / 071 145 0334</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/K0701il8N6EnU9sn0Hp6oR8IJiYZMsiEjOWnCRRn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cnt8waPBzkOd0K1PF0wvKUkW1ye3deqEdqDY91lm.jpg",
+      "venue": "NICD Auditorium Polgolla Kandy",
+      "city": "Polgolla",
+      "dateTime": "2027-03-13T19:30:00.000Z",
+      "originalDateStr": "Sun, Mar 14, 2027, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/snehaye-nagaraya-legend-edition-80/6b1cd3f2bffb0",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.32538739268285,
+      "longitude": 80.64616827419373
     },
     {
       "id": "ticketsministry-1459",
