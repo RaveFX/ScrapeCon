@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-13T15:31:23.517Z",
+  "lastSyncTime": "2026-12-14T06:04:07.484Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 72,
-    "Total": 79
+    "TicketsMinistry": 67,
+    "Total": 74
   },
   "concerts": [
     {
@@ -29,121 +29,6 @@
       ],
       "latitude": 6.9153352,
       "longitude": 79.95996699999999
-    },
-    {
-      "id": "ticketsministry-1274",
-      "source": "TicketsMinistry",
-      "name": "RISE UP",
-      "description": "<p>Remember the feeling. 12:12 is where memories are made and stories begin. ✨ </p><p>A brunch that everyone has been waiting for in downsouth  </p><p>After party will be held at Tuna Beach</p><p>See you at RISE UP 12.12</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Ar2STD6h4ULv81pQ6uTLlajCfyBXbMmXo1DLj4CO.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/2cW7FuuwN8ZKll8MxacONDei3VTXTSDCks9WYIA1.png",
-      "venue": "Down South, Sri Lanka",
-      "city": "Unawatuna",
-      "dateTime": "2026-12-12T10:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 03:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 8000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rise-up/22c0ea46-81ea-46cc-b4c0-34ec2702067d",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.01167794433715,
-      "longitude": 80.23375474611859
-    },
-    {
-      "id": "ticketsministry-1350",
-      "source": "TicketsMinistry",
-      "name": "COFFEE WITH SUNEERA BARNHOUSE EDITION",
-      "description": "<p>Coffee With Suneera Barnhouse Edition</p><p>Get ready to discover the person behind the voice, beyond the melodies, beyond the spotlight, with real stories, heartfelt conversation and moments you never seen before..</p><p></p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610191411-coffee-with-suneera-barnhouse-edition.-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/EkHGC6vzqH1iLRRHKjt2T30rZ94WemQEmQ8OTUdK.jpg",
-      "venue": "The Barnhouse",
-      "city": "Panadura",
-      "dateTime": "2026-12-12T16:00:00.000Z",
-      "originalDateStr": "Sat, Dec 12, 2026, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4800,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/coffee-with-suneera-barnhouse-edition/6ad5d800de32e",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.7300084,
-      "longitude": 79.941921
-    },
-    {
-      "id": "ticketsministry-1393",
-      "source": "TicketsMinistry",
-      "name": "COOL STEPS ROCKET DANCE CONCERT BY RAMOD",
-      "description": "<p>THE FUTURE IS CALLING. ARE YOU READY? One stage. Multiple generations. Incredible dancers. Explosive choreography. Futuristic performances. Experience the energy, feel the beats & witness a spectacular dance concert like never before! 🚀 ROCKET 2026 – MORE THAN A DANCE CONCERT. AN UNFORGETTABLE EXPERIENCE. **SECURE YOUR TICKETS NOW!**</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611101658-cool-steps-rocket-dance-concert-by-ramod-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vMww8ePktDpyxRIIzWtS3ehai6WLAirl6c6CkN1l.jpg",
-      "venue": "Musaeus College Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/cool-steps-rocket-dance-concert-by-ramod/6af300b7ef536",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Dance Concert"
-      ],
-      "latitude": 6.913580993085938,
-      "longitude": 79.86562587418905
-    },
-    {
-      "id": "ticketsministry-1326",
-      "source": "TicketsMinistry",
-      "name": "SANDAKAN WASSANAYA",
-      "description": "<p>🌙✨ SANDAKAN WASANAYA ✨🌙 </p><p>An enchanting evening of love, memories and timeless melodies… </p><p>Sandakan Wasanaya brings together some of Sri Lanka’s most cherished voices for a truly memorable musical experience. </p><p>Featuring: Chandana Liyanarachchi | Kasun Kalhara | Nirosha Virajini Music by Manoj Peiris and his orchestra.</p><p>Experience an evening filled with beautiful melodies, heartfelt lyrics and songs that have touched generations. </p><p>📅 Date: 12th December 2026</p><p> ⏰ Time: 6.30 PM </p><p>📍 Venue: Rabindranath Tagore Auditorium, University of Ruhuna, Matara </p><p>🎟️ Tickets: Rs. 3,000 – Rs. 7,500 </p><p>Organized by : J M L Sachinthani Peiris</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vaYrknX84lGo7mAiUJ5NtdfAUJ5aYBzIFPVnEpNc.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/j87PJen7AZm0qRF0zTY2E1mrilZ2soZgNuFUkoLy.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2026-12-12T18:30:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 7500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandakan-wassanaya/6ac244a34ef64",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
-      "id": "ticketsministry-1341",
-      "source": "TicketsMinistry",
-      "name": "ALL OF US",
-      "description": "<p>They never thought we would ever find them.</p><p>But somehow, we found a way.</p><p>THE SIGNAL HAS BEEN DETECTED.</p><p>13.12.2026 // COLOMBO</p><p>ALL OF US</p><p>Where We Become One.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/G46T2avmjTor5jWvNSevMPTcM7JlUvQuiOcRhuyb.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/pd4pVBlhahMjXfxNyLCrPkkF2DYZ1x2l1nELnJ18.jpg",
-      "venue": "Nom Nom Thai",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-13T07:00:00.000Z",
-      "originalDateStr": "Sun, Dec 13, 2026, 12:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 30000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/all-of-us/6accbc29ea54b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.931257,
-      "longitude": 79.8551343
     },
     {
       "id": "oneticket-485",
