@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-14T06:04:07.484Z",
+  "lastSyncTime": "2026-12-15T04:29:07.506Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 67,
-    "Total": 74
+    "TicketsMinistry": 69,
+    "Total": 76
   },
   "concerts": [
     {
@@ -29,30 +29,6 @@
       ],
       "latitude": 6.9153352,
       "longitude": 79.95996699999999
-    },
-    {
-      "id": "oneticket-485",
-      "source": "OneTicket",
-      "name": "News In The Hills",
-      "description": "News In The Hills happening at Earls Regency. Date & Time: Fri, Dec 18, 2026, 11:30 PM. Tickets start from 6500 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/59231279-6a9b10b8-54f8-420b-82e9-5e05778ec153.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/73524488-663ef3c3-2158-4e88-bb2d-6143692088a5.jpg",
-      "venue": "Earls Regency",
-      "city": "Earls Regency",
-      "dateTime": "2026-12-18T18:00:00.000Z",
-      "originalDateStr": "Fri, Dec 18, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6500,
-      "maxPrice": 6500,
-      "ticketLink": "https://oneticket.lk/event/news-in-the-hills",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Event",
-        "Indoor"
-      ],
-      "latitude": 6.954237254901961,
-      "longitude": 79.87453333333333
     },
     {
       "id": "ticketsministry-1402",
@@ -241,29 +217,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1414",
-      "source": "TicketsMinistry",
-      "name": "COLOMBO EXPRESS",
-      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
-      "venue": "Headquarters By W15",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9206978,
-      "longitude": 79.86148949999999
-    },
-    {
       "id": "ticketsministry-1378",
       "source": "TicketsMinistry",
       "name": "AURA LIVE IN CONCERT",
@@ -285,6 +238,29 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
+    },
+    {
+      "id": "ticketsministry-1414",
+      "source": "TicketsMinistry",
+      "name": "COLOMBO EXPRESS",
+      "description": "<p>COLOMBO EXPRESS </p><p>Colombo Express is a Kollywood × Bollywood DJ night by Mix Culture Entertainment, bringing Tamil and Hindi music together on one dance floor. From South Indian kuthu beats to Bollywood favourites, nostalgic film hits and contemporary remixes, the night celebrates the music and cinema that bring people together. </p><p>Six DJs take the stage—DJ RJ, DJ ARUN, DJ KAITY, DJ KEVIN, DJ BAASH and SL BRUH—each bringing their own style to the decks for a journey through both worlds of music. </p><p>Join us at Headquarters by W15, Colombo, on Saturday, 19 December 2026, from 7:00 PM until 5:00 AM the following morning.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611211329-colombo-express-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/zvYGUwfucHG3oxosWyIaZJs8VSw3J9yai7IYmv7A.png",
+      "venue": "Headquarters By W15",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/colombo-express/6b015055082e5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.9206978,
+      "longitude": 79.86148949999999
     },
     {
       "id": "ticketsministry-1355",
@@ -358,30 +334,6 @@
       "longitude": 79.8574268
     },
     {
-      "id": "ticketsministry-1351",
-      "source": "TicketsMinistry",
-      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
-      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
-      "venue": "Wave N' Lake Welisara",
-      "city": "Negombo",
-      "dateTime": "2026-12-22T19:00:00.000Z",
-      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert",
-        "Featured"
-      ],
-      "latitude": 7.02161270833638,
-      "longitude": 79.90873673105374
-    },
-    {
       "id": "ticketsministry-1399",
       "source": "TicketsMinistry",
       "name": "SALLI - AALEY DADDY WITH NEWS",
@@ -404,6 +356,30 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1351",
+      "source": "TicketsMinistry",
+      "name": "JINGLES AND HARMONY – CHRISTMAS MUSICAL GALA 2026",
+      "description": "<p>𝐉𝐈𝐍𝐆𝐋𝐄 & 𝐇𝐀𝐑𝐌𝐎𝐍𝐘 𝐖𝐈𝐓𝐇 𝐌𝐀𝐑𝐈𝐀𝐍𝐒 𝐚𝐭 𝐖𝐀𝐕𝐄 𝐍' 𝐋𝐀𝐊𝐄 , 𝐖𝐄𝐋𝐈𝐒𝐀𝐑𝐀</p><p>GET READY FOR THE BIGGEST CHRISTMAS MUSICAL NIGHT! </p><p>This Christmas, get ready for an unforgettable night filled with spectacular music, festive vibes, delicious food and endless entertainment! ❤️</p><p>🎙️ Featuring amazing performances by: </p><p>Rookantha Goonatillake </p><p>Nalin Perera</p><p>Sajith Perera</p><p>Falan Andrea</p><p>Keerthi </p><p>With the legendary MARIANS!</p><p>🎁 SPECIAL CHRISTMAS TREATS! </p><p>🥂 𝐅𝐑𝐄𝐄 𝐂𝐡𝐚𝐬𝐞𝐫𝐬 & 𝐁𝐢𝐭𝐞𝐬  </p><p>🍽️ 𝐆𝐫𝐚𝐧𝐝 𝐃𝐢𝐧𝐧𝐞𝐫 𝐁𝐮𝐟𝐟𝐞𝐭  </p><p>🎅 𝐒𝐚𝐧𝐭𝐚'𝐬 𝐒𝐩𝐞𝐜𝐢𝐚𝐥 𝐆𝐢𝐟𝐭𝐬 𝐀𝐧𝐝 𝐌𝐚𝐧𝐲 𝐌𝐨𝐫𝐞 𝐒𝐮𝐫𝐩𝐫𝐢𝐬𝐞𝐬!</p><p>𝐅𝐫𝐞𝐞 𝟏 𝐖𝐡𝐢𝐬𝐤𝐞𝐲 𝐁𝐨𝐭𝐭𝐥𝐞 𝐅𝐨𝐫 𝐂𝐮𝐬𝐭𝐨𝐦𝐞𝐫𝐬 𝐖𝐡𝐨 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞 𝟏𝟎 𝐕𝐢𝐩 𝐎𝐫 𝐕𝐕𝐈𝐏 𝐓𝐢𝐜𝐤𝐞𝐭𝐬 𝐀𝐭 𝐎𝐧𝐜𝐞 (𝟏𝟎 𝐏𝐚𝐜𝐤 - 𝐎𝐧𝐞 𝐓𝐢𝐦𝐞 𝐏𝐮𝐫𝐜𝐡𝐚𝐬𝐞  𝐎𝐧𝐥𝐲).</p><p>🍾 BYOB – Bring Your Own Bottle! </p><p>Free Photo Booth & 360</p><p>Date :- 22nd December 2026 (Pre Poya Day)</p><p>Venue :- Wave N' Lake, Navy Hall, Welisara</p><p>💃 Special performances by Angel Dance Team</p><p>🎧 DJ CANDI</p><p>🎤 Compere by Sandro Bandara</p><p>🎁 Don't miss this amazing opportunity to celebrate Christmas with your favourite artists and enjoy a magical musical experience!</p><p>📞 BOOK YOUR TICKETS NOW!</p><p>☎️ Chrishantha - 0777393718</p><p>☎️ Sudarshana - 0761199755</p><p>☎️ Madushani - 0778198959</p><p>🎟️ KOKO Payments Available!</p><p>❤️ Seats are limited, so reserve your tickets early!</p><p>Make this Christmas unforgettable with JINGLE & HARMONY!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/Krd3amBr9UmfLMgQEeICOAko1bGHVP1TeSPXhtoy.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/6Hdc0aWFOU7FC2nL2S9Bo44DmYRX664i8gzQcmQU.jpg",
+      "venue": "Wave N' Lake Welisara",
+      "city": "Negombo",
+      "dateTime": "2026-12-22T19:00:00.000Z",
+      "originalDateStr": "Wed, Dec 23, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/jingles-and-harmony-christmas-musical-gala-2026/6ad744b970e2f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert",
+        "Featured"
+      ],
+      "latitude": 7.02161270833638,
+      "longitude": 79.90873673105374
     },
     {
       "id": "ticketsministry-1456",
@@ -450,6 +426,29 @@
       ],
       "latitude": 8.006152992019866,
       "longitude": 80.9214522750073
+    },
+    {
+      "id": "ticketsministry-1475",
+      "source": "TicketsMinistry",
+      "name": "CHRISTMAS MAGIC 2026 POLONNARUWA",
+      "description": "<p>🎄 CHRISTMAS MAGIC 2026 on the 24th December 2026, 7 PM onwards at Hotel Mahanuge By Roy’s, Polonnaruwa</p><p>A Night to Remember Celebrate Christmas Eve in style at Hotel Mahanuge By Roy’s, Polonnaruwa! </p><p>Join local and international guests for an unforgettable night of delicious food, live entertainment, festive celebrations and magical memories. </p><p>EVENT HIGHLIGHTS </p><p>🍽️ International Grand Dinner Buffet | 🎸 Citizens Live Music Band | 🎧 DJ Teddy </p><p>🌍 Special International Guest DJ Couple | 🪩 All-Night DJ Entertainment | 🎤 Karaoke Night Experience | 🧠 Jingle & Quiz | 🎆 Spectacular Fireworks</p><p>🏊 Complimentary Swimming Pool Access | 🎠 Kids’ Play Area | 🍹 Bar Experience </p><p>TICKETS PRICED AS BELOW;</p><p>Adults – LKR 5,000 & Kids (6–12 years) – LKR 2,500 </p><p>YOUR CHRISTMAS AWAY FROM HOME. </p><p>With a Family from Around the World. Bring your family and friends, meet new people and experience the magic of Christmas with Roy’s. </p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/hlbVJM4t3CCsE4ljfmfIsHflLLw95NuGQ3co4CSf.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/bPz3JQoyTtc5r4ttO4Bnvlzy8wZM1nwneeizS8B7.png",
+      "venue": "Hotel Mahanuge By Roy's - Polonnaruwa",
+      "city": "Polonnaruwa",
+      "dateTime": "2026-12-24T19:00:00.000Z",
+      "originalDateStr": "Fri, Dec 25, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/christmas-magic-2026-polonnaruwa/6b202acd566a3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Christmas Eve 2026"
+      ],
+      "latitude": 7.9580457272541505,
+      "longitude": 80.99663532698419
     },
     {
       "id": "ticketsministry-1298",
@@ -752,29 +751,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1358",
-      "source": "TicketsMinistry",
-      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "NYE"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1439",
       "source": "TicketsMinistry",
       "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
@@ -796,6 +772,29 @@
       ],
       "latitude": 6.933924093065978,
       "longitude": 79.8413408749966
+    },
+    {
+      "id": "ticketsministry-1358",
+      "source": "TicketsMinistry",
+      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
+      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "NYE"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "ticketsministry-1409",
@@ -961,6 +960,30 @@
       "longitude": 79.8519
     },
     {
+      "id": "oneticket-485",
+      "source": "OneTicket",
+      "name": "News In The Hills",
+      "description": "News In The Hills happening at Earls Regency. Date & Time: Mon, Jan 11, 2027, 12:30 AM. Tickets start from 6500 LKR.",
+      "bannerUrl": "https://storage.googleapis.com/oneticket/35834939-dbbc873f-3324-4708-a61f-4d93e15022bc.jpg",
+      "posterUrl": "https://storage.googleapis.com/oneticket/89272364-da4c88c8-d5be-4ef7-9ba5-625fe9b45385.jpg",
+      "venue": "Earls Regency",
+      "city": "Earls Regency",
+      "dateTime": "2027-01-10T19:00:00.000Z",
+      "originalDateStr": "Mon, Jan 11, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6500,
+      "maxPrice": 6500,
+      "ticketLink": "https://oneticket.lk/event/news-in-the-hills",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Event",
+        "Indoor"
+      ],
+      "latitude": 6.954237254901961,
+      "longitude": 79.87453333333333
+    },
+    {
       "id": "ticketsministry-1432",
       "source": "TicketsMinistry",
       "name": "THE CHAIN",
@@ -984,29 +1007,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -1028,6 +1028,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1239,29 +1262,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1276,6 +1276,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1538,6 +1561,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1460",
+      "source": "TicketsMinistry",
+      "name": "VALENTINES LOVE BALL",
+      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
+      "venue": "Grandeeza Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.182460707392528,
+      "longitude": 79.86020890635984
     },
     {
       "id": "ticketsministry-1462",
