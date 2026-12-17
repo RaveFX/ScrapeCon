@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-17T04:40:45.868Z",
+  "lastSyncTime": "2026-12-17T12:22:46.638Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -7,29 +7,6 @@
     "Total": 76
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1392",
-      "source": "TicketsMinistry",
-      "name": "DREADORA 26",
-      "description": "<p>DREADORA’26 – The Biggest University Halloween Experience! Get ready for an unforgettable Halloween celebration at CINEC Campus! </p><p>DREADORA’26 brings together thrilling Halloween vibes, spectacular decorations, exciting attractions, and non-stop entertainment. </p><p>As night falls, get ready for an electrifying EDM Party featuring renowned DJ artists Iman Cader, ARIXX, and DJ Mass, bringing you an extraordinary night of music, energy, and unforgettable memories. </p><p>The evening kicks off with an exciting Halloween Costume Pageant, presented in collaboration with Model With Ruki, celebrating creativity, style, and Halloween spirit. Experience the ultimate Halloween atmosphere where creativity, entertainment, and excitement come together. Don't miss Sri Lanka's biggest university Halloween experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/6gdnS24JgEgPhtNxtCeuRiXYlMdMqmF3xf3ct4Mm.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/jMh1U9WmB2aVWfDHK40fU84seVWi3X4hOtcYAs4P.jpg",
-      "venue": "CINEC Campus Car Park",
-      "city": "Malabe",
-      "dateTime": "2026-12-10T15:30:00.000Z",
-      "originalDateStr": "Thu, Dec 10, 2026, 09:00 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/dreadora-26/6af2fe5e9880c",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.9153352,
-      "longitude": 79.95996699999999
-    },
     {
       "id": "ticketsministry-1402",
       "source": "TicketsMinistry",
@@ -863,6 +840,29 @@
       ],
       "latitude": 7.465291992546237,
       "longitude": 80.02386807500172
+    },
+    {
+      "id": "ticketsministry-1477",
+      "source": "TicketsMinistry",
+      "name": "SANAKELI SIRIYAI LOWE",
+      "description": "<p>**SÄNAKELI SIRIYAI LOWE** Get ready for an unforgettable musical experience at **Sänakeli Siriyai Lowe!** 🎶 Experience an exciting night filled with live music, amazing performances, vibrant entertainment, and unforgettable moments. Bringing people together through the power of music, this event promises a lively atmosphere where you can enjoy your favourite songs, dance, celebrate, and create beautiful memories. Whether you're a music lover, a fan of live performances, or simply looking for a fantastic night out with friends and family, this event is for you! **Come and be part of the celebration. Feel the music, enjoy the energy, and make memories that last forever!**</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/hyKNUBAuYztsvwFAC84YHowvI9wWdksJV9NMoTFe.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/1ae7V0VHs73TmprTbiTUQQIwNc3paoxlLnDwlEBL.jpg",
+      "venue": "Sha Restaurant",
+      "city": "Kochchikade",
+      "dateTime": "2027-01-08T19:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sanakeli-siriyai-lowe/6b236695823a9",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.268777999999996,
+      "longitude": 79.8599793793457
     },
     {
       "id": "ticketsministry-1463",
