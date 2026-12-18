@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-18T17:22:53.173Z",
+  "lastSyncTime": "2026-12-18T21:35:52.654Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -91,7 +91,7 @@
       "minPrice": 6500,
       "maxPrice": 55000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sea-you-in-mirissa/6ae8011a36a2b",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "EDM"
@@ -865,29 +865,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1463",
-      "source": "TicketsMinistry",
-      "name": "COOL BLAST - SEASON 05",
-      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
-      "venue": "Homagama Bus Stand Public Ground",
-      "city": "Homagama",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1200,
-      "maxPrice": 2500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.868172250426492,
-      "longitude": 79.96506105463605
-    },
-    {
       "id": "ticketsministry-1400",
       "source": "TicketsMinistry",
       "name": "RUM JUNGLE",
@@ -909,6 +886,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1463",
+      "source": "TicketsMinistry",
+      "name": "COOL BLAST - SEASON 05",
+      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
+      "venue": "Homagama Bus Stand Public Ground",
+      "city": "Homagama",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1200,
+      "maxPrice": 2500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.868172250426492,
+      "longitude": 79.96506105463605
     },
     {
       "id": "oneticket-452",
@@ -1539,29 +1539,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1442",
-      "source": "TicketsMinistry",
-      "name": "AMARANEEYA SWARA MATARA",
-      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
       "name": "SITHATA HUSMAK",
@@ -1585,27 +1562,27 @@
       "longitude": 80.08676767499455
     },
     {
-      "id": "ticketsministry-1460",
+      "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
-      "name": "VALENTINES LOVE BALL",
-      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
-      "venue": "Grandeeza Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "AMARANEEYA SWARA MATARA",
+      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
       "status": "active",
       "tags": [
         "Concert",
         "Indoor Musical Concert"
       ],
-      "latitude": 7.182460707392528,
-      "longitude": 79.86020890635984
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "ticketsministry-1347",
@@ -1629,6 +1606,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1460",
+      "source": "TicketsMinistry",
+      "name": "VALENTINES LOVE BALL",
+      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
+      "venue": "Grandeeza Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.182460707392528,
+      "longitude": 79.86020890635984
     },
     {
       "id": "ticketsministry-1462",
