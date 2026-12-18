@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-18T10:23:54.011Z",
+  "lastSyncTime": "2026-12-18T17:22:53.173Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 70,
-    "Total": 77
+    "TicketsMinistry": 73,
+    "Total": 80
   },
   "concerts": [
     {
@@ -123,29 +123,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1353",
-      "source": "TicketsMinistry",
-      "name": "RHYTHM OF LANKA",
-      "description": "<p>Rhythm of Lanka 2026 is a unique international cultural celebration that brings Sri Lankans from around the world together to experience the beauty of our heritage, traditions, music and dance. The event promises spectacular cultural performances, traditional entertainment, fun activities and unforgettable experiences for the whole family. Designed especially for Sri Lankan children and families living overseas, as well as local audiences, Rhythm of Lanka creates a special opportunity to reconnect with Sri Lankan roots and celebrate our cultural identity. *What makes it truly special* is the opportunity to unite Sri Lankan communities from different countries on one stage, celebrating our shared heritage, talent and the spirit of Sri Lanka.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ATyCQ74GW7r15t6nSw0UWfC6wu00eIrz5n7l9Ywr.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/C1158GVibWJVvcwRdT78WGXjkEXwPAeYSGkd9rvJ.jpg",
-      "venue": "Nelum Pokuna Mahinda Rajapaksha Theatre",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-19T18:19:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 11:49 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.910803193088671,
-      "longitude": 79.8608717749964
-    },
-    {
       "id": "ticketsministry-1322",
       "source": "TicketsMinistry",
       "name": "WAREN HEEN SARE",
@@ -160,7 +137,7 @@
       "minPrice": 2000,
       "maxPrice": 8000,
       "ticketLink": "https://www.ticketsministry.com/concerts/waren-heen-sare/6abdfa6fb2222",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Indoor Musical Concert",
@@ -214,6 +191,29 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
+    },
+    {
+      "id": "ticketsministry-1353",
+      "source": "TicketsMinistry",
+      "name": "RHYTHM OF LANKA",
+      "description": "<p>Rhythm of Lanka 2026 is a unique international cultural celebration that brings Sri Lankans from around the world together to experience the beauty of our heritage, traditions, music and dance. The event promises spectacular cultural performances, traditional entertainment, fun activities and unforgettable experiences for the whole family. Designed especially for Sri Lankan children and families living overseas, as well as local audiences, Rhythm of Lanka creates a special opportunity to reconnect with Sri Lankan roots and celebrate our cultural identity. *What makes it truly special* is the opportunity to unite Sri Lankan communities from different countries on one stage, celebrating our shared heritage, talent and the spirit of Sri Lanka.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ATyCQ74GW7r15t6nSw0UWfC6wu00eIrz5n7l9Ywr.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/C1158GVibWJVvcwRdT78WGXjkEXwPAeYSGkd9rvJ.jpg",
+      "venue": "Nelum Pokuna Mahinda Rajapaksha Theatre",
+      "city": "Colombo 07",
+      "dateTime": "2026-12-19T19:00:00.000Z",
+      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 20000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.910803193088671,
+      "longitude": 79.8608717749964
     },
     {
       "id": "ticketsministry-1292",
@@ -381,29 +381,6 @@
       "longitude": 79.8326206750007
     },
     {
-      "id": "ticketsministry-1365",
-      "source": "TicketsMinistry",
-      "name": "RHYTHM OF CHRISTMAS",
-      "description": "<p>Rhythm of Christmas – Agbo Hotel Celebrate the magic of Christmas Eve at Agbo Hotel with Rhythm of Christmas, a festive evening filled with live music, delicious food, and joyful Christmas vibes. Enjoy an unforgettable night with family and friends, featuring live musical entertainment and a Christmas dinner buffet included in the ticket price. Guests can also enjoy bite-corner stalls, with a BYOB policy for hard liquor. Join us for a memorable Christmas celebration filled with music, food, and festive cheer! Children below 6 years of age can attend free of charge.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/bbJdJxpjtaG80HhW0OeXLx1ZTCskIFDRkH2vBOmd.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/EaAUxK91nPNY2LMgzHTsX8b7WeGoEiqEhyVU2cxq.jpg",
-      "venue": "Agbo Hotel",
-      "city": "Giritale",
-      "dateTime": "2026-12-24T19:00:00.000Z",
-      "originalDateStr": "Fri, Dec 25, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-christmas/6ae1a755e2670",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 8.006152992019866,
-      "longitude": 80.9214522750073
-    },
-    {
       "id": "ticketsministry-1475",
       "source": "TicketsMinistry",
       "name": "CHRISTMAS MAGIC 2026 POLONNARUWA",
@@ -425,6 +402,29 @@
       ],
       "latitude": 7.9580457272541505,
       "longitude": 80.99663532698419
+    },
+    {
+      "id": "ticketsministry-1365",
+      "source": "TicketsMinistry",
+      "name": "RHYTHM OF CHRISTMAS",
+      "description": "<p>Rhythm of Christmas – Agbo Hotel Celebrate the magic of Christmas Eve at Agbo Hotel with Rhythm of Christmas, a festive evening filled with live music, delicious food, and joyful Christmas vibes. Enjoy an unforgettable night with family and friends, featuring live musical entertainment and a Christmas dinner buffet included in the ticket price. Guests can also enjoy bite-corner stalls, with a BYOB policy for hard liquor. Join us for a memorable Christmas celebration filled with music, food, and festive cheer! Children below 6 years of age can attend free of charge.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/bbJdJxpjtaG80HhW0OeXLx1ZTCskIFDRkH2vBOmd.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/EaAUxK91nPNY2LMgzHTsX8b7WeGoEiqEhyVU2cxq.jpg",
+      "venue": "Agbo Hotel",
+      "city": "Giritale",
+      "dateTime": "2026-12-24T19:00:00.000Z",
+      "originalDateStr": "Fri, Dec 25, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-christmas/6ae1a755e2670",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 8.006152992019866,
+      "longitude": 80.9214522750073
     },
     {
       "id": "ticketsministry-1298",
@@ -727,29 +727,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1439",
-      "source": "TicketsMinistry",
-      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
-      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
-      "venue": "Hospital Street Colombo 01",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 19500,
-      "maxPrice": 19500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.933924093065978,
-      "longitude": 79.8413408749966
-    },
-    {
       "id": "ticketsministry-1358",
       "source": "TicketsMinistry",
       "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
@@ -771,6 +748,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1439",
+      "source": "TicketsMinistry",
+      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
+      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
+      "venue": "Hospital Street Colombo 01",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 19500,
+      "maxPrice": 19500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.933924093065978,
+      "longitude": 79.8413408749966
     },
     {
       "id": "ticketsministry-1409",
@@ -865,29 +865,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1400",
-      "source": "TicketsMinistry",
-      "name": "RUM JUNGLE",
-      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 7000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1463",
       "source": "TicketsMinistry",
       "name": "COOL BLAST - SEASON 05",
@@ -909,6 +886,29 @@
       ],
       "latitude": 6.868172250426492,
       "longitude": 79.96506105463605
+    },
+    {
+      "id": "ticketsministry-1400",
+      "source": "TicketsMinistry",
+      "name": "RUM JUNGLE",
+      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 7000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "oneticket-452",
@@ -1122,29 +1122,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -1166,6 +1143,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1284,29 +1284,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1321,6 +1298,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1351,6 +1351,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1483",
+      "source": "TicketsMinistry",
+      "name": "LOVE LAND – VALENTINE FESTIVAL",
+      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181445-𝗟𝗢𝗩𝗘-𝗟𝗔𝗡𝗗-–-𝗩𝗔𝗟𝗘𝗡𝗧𝗜𝗡𝗘-𝗙𝗘𝗦𝗧𝗜𝗩𝗔𝗟-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Z944N8n9OaRu5ZmMAqnbdfJj1OtJ6097103827lF.png",
+      "venue": "Air Force Ground Colombo",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9282072999999995,
+      "longitude": 79.8482454
     },
     {
       "id": "ticketsministry-1458",
@@ -1516,29 +1539,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1562,27 +1562,27 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1347",
+      "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
       "status": "active",
       "tags": [
         "Concert",
         "Outdoor Musical Concert"
       ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1460",
@@ -1606,6 +1606,29 @@
       ],
       "latitude": 7.182460707392528,
       "longitude": 79.86020890635984
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1462",
@@ -1724,6 +1747,29 @@
       "longitude": 80.40448719999999
     },
     {
+      "id": "ticketsministry-1479",
+      "source": "TicketsMinistry",
+      "name": "ENTERTONE",
+      "description": "<p>ENTERTONE – THREE TONES. ONE WORLD. ENTERTONE is a premium live music experience presented and produced by Premium Events, bringing together NEWS, WAYO and BNS for one unforgettable night of music and entertainment. Celebrating three distinctive musical styles under one roof, ENTERTONE takes audiences on a journey through diverse sounds, iconic hits and electrifying performances. Each artist brings their own unique energy to the stage, creating an atmosphere filled with music, excitement and unforgettable moments. Set at the elegant Taj Samudra AC Marquee, ENTERTONE promises a spectacular night where different musical worlds come together. Three Tones. One World. One Unforgettable Night.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612180344-entertone-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ZHRgp3LRGw3yxM3dUDESKkzkNOr7OhcC7waORzq3.png",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-03-12T19:30:00.000Z",
+      "originalDateStr": "Sat, Mar 13, 2027, 01:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 60000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/entertone/6b24b7b2d457a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
+    },
+    {
       "id": "ticketsministry-1451",
       "source": "TicketsMinistry",
       "name": "PUTAAPU GANG",
@@ -1768,6 +1814,29 @@
       ],
       "latitude": 7.32538739268285,
       "longitude": 80.64616827419373
+    },
+    {
+      "id": "ticketsministry-1478",
+      "source": "TicketsMinistry",
+      "name": "YUGANTHAYA CHAPTER 05",
+      "description": "<p>Get ready for an unforgettable musical experience with some of Sri Lanka’s finest artists!</p><p>Featuring the legendary Rookantha Gunathilaka, Dhanith Sri, Kasun, and BNS, bringing you an extraordinary night filled with amazing music, entertainment, and unforgettable memories.</p><p>With Music by Sugath Hettiarachchi and Compere Sumiran, get ready for an incredible musical journey!</p><p>📅 Date: 28th March 2027⏰ Time: 7.00 PM onwards📍 Venue: Musaeus College Auditorium, Colombo 07</p><p>🎟️ Ticket Prices:</p><ul><li><p>Balcony – LKR 4,000</p></li><li><p>Bronze – LKR 6,500</p></li><li><p>Silver – LKR 8,000</p></li><li><p>Gold – LKR 10,000</p></li><li><p>Platinum – LKR 15,000</p></li></ul><p>Don't miss this spectacular night of music and entertainment!</p><p>📞 For More Information: 071 2 616 616</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/202612180915-yuganthaya-chapter-05-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/202612180915-yuganthaya-chapter-05-thumbnail.jpg",
+      "venue": "Musaeus College Auditorium",
+      "city": "Colombo 07",
+      "dateTime": "2027-03-28T19:00:00.000Z",
+      "originalDateStr": "Mon, Mar 29, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/yuganthaya-chapter-05/6b24ac82e0fb1",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.913580993085938,
+      "longitude": 79.86562587418905
     },
     {
       "id": "ticketsministry-1459",
