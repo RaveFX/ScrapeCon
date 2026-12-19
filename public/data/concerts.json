@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-19T07:27:58.606Z",
+  "lastSyncTime": "2026-12-19T13:51:14.713Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -114,7 +114,7 @@
       "minPrice": 5000,
       "maxPrice": 20000,
       "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Indoor Musical Concert"
@@ -982,29 +982,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -1026,6 +1003,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1260,29 +1260,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1297,6 +1274,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1515,29 +1515,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1561,27 +1538,27 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1460",
+      "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
-      "name": "VALENTINES LOVE BALL",
-      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
-      "venue": "Grandeeza Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
       "status": "active",
       "tags": [
         "Concert",
-        "Indoor Musical Concert"
+        "Outdoor Musical Concert"
       ],
-      "latitude": 7.182460707392528,
-      "longitude": 79.86020890635984
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1347",
@@ -1605,6 +1582,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1460",
+      "source": "TicketsMinistry",
+      "name": "VALENTINES LOVE BALL",
+      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
+      "venue": "Grandeeza Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.182460707392528,
+      "longitude": 79.86020890635984
     },
     {
       "id": "ticketsministry-1462",
