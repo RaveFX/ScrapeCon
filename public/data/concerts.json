@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-19T13:51:14.713Z",
+  "lastSyncTime": "2026-12-19T18:05:52.895Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -229,7 +229,7 @@
       "minPrice": 5000,
       "maxPrice": 60000,
       "ticketLink": "https://www.ticketsministry.com/concerts/2forty2-padura/6ad8a234d59eb",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Outdoor Musical Concert",
@@ -253,11 +253,10 @@
       "minPrice": 4000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/yuganthaya-chapter-04/6ae1d8f97b806",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
-        "Indoor Musical Concert",
-        "Featured"
+        "Indoor Musical Concert"
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
@@ -420,8 +419,7 @@
       "status": "active",
       "tags": [
         "Concert",
-        "Indoor Musical Concert",
-        "Featured"
+        "Indoor Musical Concert"
       ],
       "latitude": 6.901133268661735,
       "longitude": 79.86998932406588
@@ -1260,29 +1258,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1357",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5500,
-      "maxPrice": 9000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1370",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - TWO DAY ACCESS",
@@ -1297,6 +1272,29 @@
       "minPrice": 10000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1357",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - FRIDAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5500,
+      "maxPrice": 9000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
       "status": "active",
       "tags": [
         "Concert",
@@ -1329,29 +1327,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1483",
-      "source": "TicketsMinistry",
-      "name": "LOVE LAND – VALENTINE FESTIVAL",
-      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181445-𝗟𝗢𝗩𝗘-𝗟𝗔𝗡𝗗-–-𝗩𝗔𝗟𝗘𝗡𝗧𝗜𝗡𝗘-𝗙𝗘𝗦𝗧𝗜𝗩𝗔𝗟-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/Z944N8n9OaRu5ZmMAqnbdfJj1OtJ6097103827lF.png",
-      "venue": "Air Force Ground Colombo",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9282072999999995,
-      "longitude": 79.8482454
-    },
-    {
       "id": "ticketsministry-1458",
       "source": "TicketsMinistry",
       "name": "ROAD TO කාලවාසි",
@@ -1373,6 +1348,29 @@
       ],
       "latitude": 6.836456499277848,
       "longitude": 80.95378350269395
+    },
+    {
+      "id": "ticketsministry-1483",
+      "source": "TicketsMinistry",
+      "name": "LOVE LAND – VALENTINE FESTIVAL",
+      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181445-𝗟𝗢𝗩𝗘-𝗟𝗔𝗡𝗗-–-𝗩𝗔𝗟𝗘𝗡𝗧𝗜𝗡𝗘-𝗙𝗘𝗦𝗧𝗜𝗩𝗔𝗟-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Z944N8n9OaRu5ZmMAqnbdfJj1OtJ6097103827lF.png",
+      "venue": "Air Force Ground Colombo",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9282072999999995,
+      "longitude": 79.8482454
     },
     {
       "id": "ticketsministry-1446",
@@ -1515,29 +1513,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1442",
-      "source": "TicketsMinistry",
-      "name": "AMARANEEYA SWARA MATARA",
-      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
       "name": "SITHATA HUSMAK",
@@ -1561,27 +1536,27 @@
       "longitude": 80.08676767499455
     },
     {
-      "id": "ticketsministry-1347",
+      "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "AMARANEEYA SWARA MATARA",
+      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
       "status": "active",
       "tags": [
         "Concert",
-        "Outdoor Musical Concert"
+        "Indoor Musical Concert"
       ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "ticketsministry-1460",
@@ -1605,6 +1580,29 @@
       ],
       "latitude": 7.182460707392528,
       "longitude": 79.86020890635984
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1462",
