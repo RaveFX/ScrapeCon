@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-19T01:00:25.901Z",
+  "lastSyncTime": "2026-12-19T07:27:58.606Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 73,
-    "Total": 80
+    "TicketsMinistry": 72,
+    "Total": 79
   },
   "concerts": [
     {
@@ -29,29 +29,6 @@
       ],
       "latitude": 6.961586299999999,
       "longitude": 79.92074199999999
-    },
-    {
-      "id": "ticketsministry-1374",
-      "source": "TicketsMinistry",
-      "name": "SANKRANTHI",
-      "description": "<p>\"SANKRANTHI\" Where Music Meets Emotions & Memories. </p><p>Reserve your seats now for an unforgettable evening at st. joseph's college primary auditorium, Kegalle 7:00 PM onwards.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/Qf2uTy3Zdx5R2GU8kcKWmU0NcFsrdfsZIuSTb0S9.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/Hc0rUbPt9CW26xy7PF2b9IgFE2paa1zFij6RFcA4.png",
-      "venue": "St Joseph's Convent - Primary Auditorium, Kegalle",
-      "city": "Kegalle",
-      "dateTime": "2026-12-18T19:00:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sankranthi/6ae3661c306c5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.2497361,
-      "longitude": 80.3361518
     },
     {
       "id": "ticketsministry-1333",
@@ -123,6 +100,29 @@
       "longitude": 79.87453333333333
     },
     {
+      "id": "ticketsministry-1353",
+      "source": "TicketsMinistry",
+      "name": "RHYTHM OF LANKA",
+      "description": "<p>Rhythm of Lanka 2026 is a unique international cultural celebration that brings Sri Lankans from around the world together to experience the beauty of our heritage, traditions, music and dance. The event promises spectacular cultural performances, traditional entertainment, fun activities and unforgettable experiences for the whole family. Designed especially for Sri Lankan children and families living overseas, as well as local audiences, Rhythm of Lanka creates a special opportunity to reconnect with Sri Lankan roots and celebrate our cultural identity. *What makes it truly special* is the opportunity to unite Sri Lankan communities from different countries on one stage, celebrating our shared heritage, talent and the spirit of Sri Lanka.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ATyCQ74GW7r15t6nSw0UWfC6wu00eIrz5n7l9Ywr.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/C1158GVibWJVvcwRdT78WGXjkEXwPAeYSGkd9rvJ.jpg",
+      "venue": "Nelum Pokuna Mahinda Rajapaksha Theatre",
+      "city": "Colombo 07",
+      "dateTime": "2026-12-19T18:19:00.000Z",
+      "originalDateStr": "Sat, Dec 19, 2026, 11:49 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 20000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.910803193088671,
+      "longitude": 79.8608717749964
+    },
+    {
       "id": "ticketsministry-1322",
       "source": "TicketsMinistry",
       "name": "WAREN HEEN SARE",
@@ -140,8 +140,7 @@
       "status": "sold-out",
       "tags": [
         "Concert",
-        "Indoor Musical Concert",
-        "Featured"
+        "Indoor Musical Concert"
       ],
       "latitude": 7.213788892791915,
       "longitude": 79.83978457419244
@@ -191,29 +190,6 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
-    },
-    {
-      "id": "ticketsministry-1353",
-      "source": "TicketsMinistry",
-      "name": "RHYTHM OF LANKA",
-      "description": "<p>Rhythm of Lanka 2026 is a unique international cultural celebration that brings Sri Lankans from around the world together to experience the beauty of our heritage, traditions, music and dance. The event promises spectacular cultural performances, traditional entertainment, fun activities and unforgettable experiences for the whole family. Designed especially for Sri Lankan children and families living overseas, as well as local audiences, Rhythm of Lanka creates a special opportunity to reconnect with Sri Lankan roots and celebrate our cultural identity. *What makes it truly special* is the opportunity to unite Sri Lankan communities from different countries on one stage, celebrating our shared heritage, talent and the spirit of Sri Lanka.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ATyCQ74GW7r15t6nSw0UWfC6wu00eIrz5n7l9Ywr.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/C1158GVibWJVvcwRdT78WGXjkEXwPAeYSGkd9rvJ.jpg",
-      "venue": "Nelum Pokuna Mahinda Rajapaksha Theatre",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.910803193088671,
-      "longitude": 79.8608717749964
     },
     {
       "id": "ticketsministry-1292",
@@ -1122,29 +1098,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -1166,6 +1119,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -1217,7 +1193,7 @@
       "id": "ticketsministry-1480",
       "source": "TicketsMinistry",
       "name": "THE SAIKO SHOW NEGOMBO",
-      "description": "<p>The Saiko Show is a revolutionary live musical experience fusing iconic Hit music of Gayan Perera (DADDY GAYYA), extraordinary showmanship, cutting-edge technology, immersive theatrics followed up with an afterparty, redefining Sri Lanka’s live entertainment culture.</p>",
+      "description": "<p>Witness the 𝗗𝗔𝗗𝗗𝗬 of Daddy, Gayan Perera, live as he brings together his iconic hits, extraordinary showmanship, cutting-edge technology and immersive theatrics in a revolutionary musical extravaganza, culminating in an electrifying after-party.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181306-the-saiko-show-negombo-listing-banner.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/V4JdLfPlSYKlPJf83W0Ycn1OmmhwFlRPZ0SLYQ1V.jpg",
       "venue": "Mobile Indoor Arena Kadolkale Grounds",
@@ -1585,29 +1561,6 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1347",
-      "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1460",
       "source": "TicketsMinistry",
       "name": "VALENTINES LOVE BALL",
@@ -1629,6 +1582,29 @@
       ],
       "latitude": 7.182460707392528,
       "longitude": 79.86020890635984
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1462",
