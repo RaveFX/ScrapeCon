@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-19T18:05:52.895Z",
+  "lastSyncTime": "2026-12-19T22:45:55.158Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 7,
-    "TicketsMinistry": 72,
-    "Total": 79
+    "OneTicket": 6,
+    "TicketsMinistry": 68,
+    "Total": 74
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1402",
-      "source": "TicketsMinistry",
-      "name": "KELANI VIBES",
-      "description": "<p>Kelani Vibes event in kelaniya ground. Best event to kelaniya after awhile. </p><p>Get your gets now and pay through KoKo and Credit Card Installment Payments As well  </p><p>Hurry up and grab your tickets. </p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/kOpjCGT3U6tS9Mgws9uxyr2n9a6sUdaqOvrVpRRK.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/FgsZzMhsiIfZTIiMtzrBnj4Ea6XoSt9jOuqFHHuD.png",
-      "venue": "Fortuna Football Ground - Kelaniya",
-      "city": "Kelaniya",
-      "dateTime": "2026-12-18T18:00:00.000Z",
-      "originalDateStr": "Fri, Dec 18, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/kelani-vibes/6afa8c138cfdd",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.961586299999999,
-      "longitude": 79.92074199999999
-    },
     {
       "id": "ticketsministry-1333",
       "source": "TicketsMinistry",
@@ -52,98 +29,6 @@
       ],
       "latitude": 5.9406868,
       "longitude": 80.4924722
-    },
-    {
-      "id": "ticketsministry-1380",
-      "source": "TicketsMinistry",
-      "name": "SEA YOU IN MIRISSA",
-      "description": "<p>SEA YOU IN MIRISSA FESTIVAL  X  HONEY ISLAND YACHT PARTY IX  </p><p>Mirissa is a popular coastal destination offering a variety of tourism experiences, including whale watching, scuba diving, surfing, beach parties, and yacht excursions. With its beautiful coastline and vibrant beach culture, it provides an ideal setting for developing a unique yacht party and entertainment festival. </p><p>SEA YOU IN MIRISSA FESTIVAL  X  HONEY ISLAND YACHT PARTY IX  aims to bring together yacht parties, DJ performances, music, beachside entertainment, and ocean adventures, attracting local and international visitors. </p><p>The initiative aims to promote Mirissa as a vibrant yacht party and entertainment destination, while supporting tourism development, local hospitality businesses, and Sri Lanka's growing marine leisure industry. </p><p>Our Vision Is To make Mirissa a recognized destination for yacht parties, entertainment, and unforgettable ocean experiences.</p><p>Below are the special VIP Packages:VIP - Couple Package: LKR 30,000</p><ul><li><p>Tickets × 2</p></li><li><p>Jet Ski Ride - 15 Min for 2 Pax</p></li><li><p>Water Bottles × 2</p></li><li><p>Side Dishes × 2</p></li><li><p>Soft Drinks × 2</p></li><li><p>Soda x 1</p></li><li><p>BYOB (Bring Your Own Bottles)</p></li></ul><p></p><p>VIP - Group Package: LKR 55,000</p><ul><li><p>Tickets × 4</p></li><li><p>Jet Ski Ride - 20 Min for 4 Pax</p></li><li><p>Water Bottles × 4</p></li><li><p>Side Dishes × 4</p></li><li><p>Soft Drinks × 4</p></li><li><p>Soda x 2</p></li><li><p>BYOB (Bring Your Own Bottles)</p></li></ul>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/qYU1FBspQDJIz7Q9Oxaa4blru5b85tPuk19DwH72.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/pBQ2gh3CRHfW1qnhuL701J2LjCCsBwix8g3lluWw.png",
-      "venue": "Mirissa Fisheries Harbor",
-      "city": "Mirissa",
-      "dateTime": "2026-12-19T14:00:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 07:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6500,
-      "maxPrice": 55000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sea-you-in-mirissa/6ae8011a36a2b",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 5.948156000000001,
-      "longitude": 80.4502143
-    },
-    {
-      "id": "oneticket-458",
-      "source": "OneTicket",
-      "name": "Fiona - Christmas Edition",
-      "description": "Fiona - Christmas Edition happening at Free Trade Zone Ground. Date & Time: Sat, Dec 19, 2026, 11:30 PM. Tickets start from 3000 LKR.",
-      "bannerUrl": "https://storage.googleapis.com/oneticket/26020080-758d4dfc-8f31-45dd-b486-fb71fe27ab5a.jpg",
-      "posterUrl": "https://storage.googleapis.com/oneticket/32012553-8fd21b31-04f5-4b66-9001-eeaac544e05b.jpg",
-      "venue": "Free Trade Zone Ground",
-      "city": "Free Trade Zone Ground",
-      "dateTime": "2026-12-19T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 3000,
-      "ticketLink": "https://oneticket.lk/event/fiona-christmas-edition",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor"
-      ],
-      "latitude": 6.926001960784314,
-      "longitude": 79.87453333333333
-    },
-    {
-      "id": "ticketsministry-1353",
-      "source": "TicketsMinistry",
-      "name": "RHYTHM OF LANKA",
-      "description": "<p>Rhythm of Lanka 2026 is a unique international cultural celebration that brings Sri Lankans from around the world together to experience the beauty of our heritage, traditions, music and dance. The event promises spectacular cultural performances, traditional entertainment, fun activities and unforgettable experiences for the whole family. Designed especially for Sri Lankan children and families living overseas, as well as local audiences, Rhythm of Lanka creates a special opportunity to reconnect with Sri Lankan roots and celebrate our cultural identity. *What makes it truly special* is the opportunity to unite Sri Lankan communities from different countries on one stage, celebrating our shared heritage, talent and the spirit of Sri Lanka.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ATyCQ74GW7r15t6nSw0UWfC6wu00eIrz5n7l9Ywr.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/C1158GVibWJVvcwRdT78WGXjkEXwPAeYSGkd9rvJ.jpg",
-      "venue": "Nelum Pokuna Mahinda Rajapaksha Theatre",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-19T18:19:00.000Z",
-      "originalDateStr": "Sat, Dec 19, 2026, 11:49 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rhythm-of-lanka/6ad85f7bee1a3",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.910803193088671,
-      "longitude": 79.8608717749964
-    },
-    {
-      "id": "ticketsministry-1322",
-      "source": "TicketsMinistry",
-      "name": "WAREN HEEN SARE",
-      "description": "<p>🎶දරුවොත් එක්ක ඇවිත් බලන්න... ✨</p><p> “වරෙන් හීන් සැරේ” – Where Legacy Meets the Future✨ </p><p>ගුරුදෙවි සුනිල් සාන්තයන්ගේ අමරණීය සංගීත උරුමය, නව පරපුරේ දක්ෂ තරුණ තරුණියන්ගේ හඬින් .....🎼💫 </p><p>අතීතයේ සුන්දර මතකයන් සහ අනාගතයේ බලාපොරොත්තු එකට බැඳෙන මේ සුන්දර සැදෑව මග හැරගන්න නම් එපා! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610011002-waren-heen-sare-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aGaxd4d7y9Bh9kx8tCQDuuv4msCPsOy4Wbf1POTc.jpg",
-      "venue": "Ave Maria Convent Auditorium Negombo",
-      "city": "Negombo",
-      "dateTime": "2026-12-19T18:45:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:15 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 8000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/waren-heen-sare/6abdfa6fb2222",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.213788892791915,
-      "longitude": 79.83978457419244
     },
     {
       "id": "ticketsministry-1414",
@@ -190,29 +75,6 @@
       ],
       "latitude": 7.491157400000002,
       "longitude": 80.36728060000002
-    },
-    {
-      "id": "ticketsministry-1292",
-      "source": "TicketsMinistry",
-      "name": "CHANDRAYAMAYA",
-      "description": "<p>Chandrayamaya is an enchanting evening of timeless Sinhala music, bringing together some of Sri Lanka’s most beloved voices on one prestigious stage. Featuring the legendary Sunil Edirisinghe, the charismatic Keerthi Pasquel, the soulful Athula Adhikari, and the ever-popular Athma Liyanage. The concert promises an unforgettable journey through generations of cherished melodies and memories. With musical direction by Manoj Peiris and music by Three-Thaal, hosted by the renowned Manuranga Wijesekera, Chandrayamaya will take place on December 19 at 7.00 PM at the Musaeus College Auditorium Colombo.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/F9A7wlDszQMByqdvEHBy3AOQkBM3pjsc5m8OQLnB.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/TKwp8y7rh0gJ6KNQDX6k30u0Z5JdpKHlOOMKPb4m.jpg",
-      "venue": "Musaeus College Auditorium",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-19T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 20, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 12500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/chandrayamaya/6aaa265d21d96",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.913580993085938,
-      "longitude": 79.86562587418905
     },
     {
       "id": "ticketsministry-1355",
@@ -701,29 +563,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1358",
-      "source": "TicketsMinistry",
-      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "NYE"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1439",
       "source": "TicketsMinistry",
       "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
@@ -745,6 +584,29 @@
       ],
       "latitude": 6.933924093065978,
       "longitude": 79.8413408749966
+    },
+    {
+      "id": "ticketsministry-1358",
+      "source": "TicketsMinistry",
+      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
+      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "NYE"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "ticketsministry-1409",
@@ -1327,29 +1189,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1458",
-      "source": "TicketsMinistry",
-      "name": "ROAD TO කාලවාසි",
-      "description": "<p>Road to Kaalawasi represents the journey from the present into the future — bringing together fresh perspectives, creative expression, raw energy, and the evolving sounds of Sri Lankan Urban Music and Hip-Hop culture.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/HVeng9ezNk7xTzccDWeWNDmQTgxU7aiMnBD4UTRE.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/8fDVejzubLZz6HAv1TJXuhwVVqNx7h26djF1BhmZ.jpg",
-      "venue": "Bandarawela",
-      "city": "Bandarawela",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 40000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/road-to/6b1b8987efd81",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.836456499277848,
-      "longitude": 80.95378350269395
-    },
-    {
       "id": "ticketsministry-1483",
       "source": "TicketsMinistry",
       "name": "LOVE LAND – VALENTINE FESTIVAL",
@@ -1371,6 +1210,29 @@
       ],
       "latitude": 6.9282072999999995,
       "longitude": 79.8482454
+    },
+    {
+      "id": "ticketsministry-1458",
+      "source": "TicketsMinistry",
+      "name": "ROAD TO කාලවාසි",
+      "description": "<p>Road to Kaalawasi represents the journey from the present into the future — bringing together fresh perspectives, creative expression, raw energy, and the evolving sounds of Sri Lankan Urban Music and Hip-Hop culture.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/HVeng9ezNk7xTzccDWeWNDmQTgxU7aiMnBD4UTRE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/8fDVejzubLZz6HAv1TJXuhwVVqNx7h26djF1BhmZ.jpg",
+      "venue": "Bandarawela",
+      "city": "Bandarawela",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 40000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/road-to/6b1b8987efd81",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.836456499277848,
+      "longitude": 80.95378350269395
     },
     {
       "id": "ticketsministry-1446",
@@ -1466,6 +1328,29 @@
       "longitude": 80.22428457498906
     },
     {
+      "id": "ticketsministry-1485",
+      "source": "TicketsMinistry",
+      "name": "THAWA DAWASAK HAMUWEE",
+      "description": "<p>Mark your calendars for an unforgettable evening of timeless melodies, nostalgia, and soulful music as three of Sri Lanka’s most beloved musical icons grace the stage together!  Legendary Sunil Edirisinghe, Enchanting Abhisheka Wimalaweera, Evergreen Keerthi Pasquel live in concert on Sunday, 7th February 2027, starting from 7:00 PM at the Ave Maria College Auditorium, Negombo.Experience their iconic hits brought to life with magnificent orchestral arrangements under the master music direction of Manoj Peiris. From deeply moving classical masterpieces to romantic acoustic rhythms and contemporary favorites.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/202612200042-thawa-dawasak-hamuwee-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/202612200042-thawa-dawasak-hamuwee-thumbnail.jpg",
+      "venue": "Ave Maria Convent Auditorium Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-07T19:00:00.000Z",
+      "originalDateStr": "Mon, Feb 8, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/thawa-dawasak-hamuwee/6b26d70ec85a3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.213788892791915,
+      "longitude": 79.83978457419244
+    },
+    {
       "id": "ticketsministry-1354",
       "source": "TicketsMinistry",
       "name": "CAMELLIA FESTIVAL EDITION",
@@ -1513,29 +1398,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1559,27 +1421,27 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1460",
+      "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
-      "name": "VALENTINES LOVE BALL",
-      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
-      "venue": "Grandeeza Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
       "status": "active",
       "tags": [
         "Concert",
-        "Indoor Musical Concert"
+        "Outdoor Musical Concert"
       ],
-      "latitude": 7.182460707392528,
-      "longitude": 79.86020890635984
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1347",
@@ -1603,6 +1465,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1460",
+      "source": "TicketsMinistry",
+      "name": "VALENTINES LOVE BALL",
+      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
+      "venue": "Grandeeza Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.182460707392528,
+      "longitude": 79.86020890635984
     },
     {
       "id": "ticketsministry-1462",
