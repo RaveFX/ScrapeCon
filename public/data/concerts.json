@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-20T09:54:58.463Z",
+  "lastSyncTime": "2026-12-20T15:32:33.028Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 6,
@@ -22,7 +22,7 @@
       "minPrice": 4000,
       "maxPrice": 15000,
       "ticketLink": "https://www.ticketsministry.com/concerts/yuganthaya-chapter-04/6ae1d8f97b806",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "Indoor Musical Concert"
@@ -470,29 +470,6 @@
       "longitude": 80.780947
     },
     {
-      "id": "ticketsministry-1358",
-      "source": "TicketsMinistry",
-      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "NYE"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1439",
       "source": "TicketsMinistry",
       "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
@@ -514,6 +491,29 @@
       ],
       "latitude": 6.933924093065978,
       "longitude": 79.8413408749966
+    },
+    {
+      "id": "ticketsministry-1358",
+      "source": "TicketsMinistry",
+      "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
+      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "NYE"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "ticketsministry-1409",
@@ -631,29 +631,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1463",
-      "source": "TicketsMinistry",
-      "name": "COOL BLAST - SEASON 05",
-      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
-      "venue": "Homagama Bus Stand Public Ground",
-      "city": "Homagama",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1200,
-      "maxPrice": 2500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.868172250426492,
-      "longitude": 79.96506105463605
-    },
-    {
       "id": "ticketsministry-1400",
       "source": "TicketsMinistry",
       "name": "RUM JUNGLE",
@@ -675,6 +652,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1463",
+      "source": "TicketsMinistry",
+      "name": "COOL BLAST - SEASON 05",
+      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
+      "venue": "Homagama Bus Stand Public Ground",
+      "city": "Homagama",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1200,
+      "maxPrice": 2500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.868172250426492,
+      "longitude": 79.96506105463605
     },
     {
       "id": "oneticket-452",
@@ -772,29 +772,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -816,6 +793,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -1050,29 +1050,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1370",
-      "source": "TicketsMinistry",
-      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
-      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-29T13:00:00.000Z",
-      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 10000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1357",
       "source": "TicketsMinistry",
       "name": "SOLA FESTIVAL - FRIDAY ACCESS",
@@ -1087,6 +1064,29 @@
       "minPrice": 5500,
       "maxPrice": 9000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-friday-access/6adda66075315",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Music Festival"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1370",
+      "source": "TicketsMinistry",
+      "name": "SOLA FESTIVAL - TWO DAY ACCESS",
+      "description": "<p>SOLA Festival is back for its third edition!</p><p>Set in the beachfront garden of The Doctor’s House, on the south coast of Sri Lanka, expect two days full of music, creativity and connection. Bringing together Sri Lankan and international DJs, artists, makers and people from around the world, SOLA is a celebration of music, culture and community. Experience three stages of global electronic music, workshops, performances, art, delicious food, a creative market - and a lot of dancing! SOLA is also more than a music festival. It's a space to explore how festivals can give back and create value beyond the event itself, through circular production, local employment, traditional craft and community-led initiatives. 29–30 January 2027. </p><p>Two days, three stages, one amazing place. It's time to dance!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202610250238-sola-festival-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/DsYDTfcHhRqAqLumILntUAJOa9HyCAt7yd7RpB0M.png",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-29T13:00:00.000Z",
+      "originalDateStr": "Fri, Jan 29, 2027, 06:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 10000,
+      "maxPrice": 15000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sola-festival-two-day-access/6ae1f0f13cb18",
       "status": "active",
       "tags": [
         "Concert",
@@ -1119,29 +1119,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1483",
-      "source": "TicketsMinistry",
-      "name": "LOVE LAND – VALENTINE FESTIVAL",
-      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181445-𝗟𝗢𝗩𝗘-𝗟𝗔𝗡𝗗-–-𝗩𝗔𝗟𝗘𝗡𝗧𝗜𝗡𝗘-𝗙𝗘𝗦𝗧𝗜𝗩𝗔𝗟-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/Z944N8n9OaRu5ZmMAqnbdfJj1OtJ6097103827lF.png",
-      "venue": "Air Force Ground Colombo",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9282072999999995,
-      "longitude": 79.8482454
-    },
-    {
       "id": "ticketsministry-1458",
       "source": "TicketsMinistry",
       "name": "ROAD TO කාලවාසි",
@@ -1163,6 +1140,29 @@
       ],
       "latitude": 6.836456499277848,
       "longitude": 80.95378350269395
+    },
+    {
+      "id": "ticketsministry-1483",
+      "source": "TicketsMinistry",
+      "name": "LOVE LAND – VALENTINE FESTIVAL",
+      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612181445-𝗟𝗢𝗩𝗘-𝗟𝗔𝗡𝗗-–-𝗩𝗔𝗟𝗘𝗡𝗧𝗜𝗡𝗘-𝗙𝗘𝗦𝗧𝗜𝗩𝗔𝗟-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Z944N8n9OaRu5ZmMAqnbdfJj1OtJ6097103827lF.png",
+      "venue": "Air Force Ground Colombo",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9282072999999995,
+      "longitude": 79.8482454
     },
     {
       "id": "ticketsministry-1446",
