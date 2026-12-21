@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-21T03:58:28.818Z",
+  "lastSyncTime": "2026-12-21T11:39:17.084Z",
   "counts": {
     "MyTickets": 0,
-    "OneTicket": 6,
+    "OneTicket": 7,
     "TicketsMinistry": 66,
-    "Total": 72
+    "Total": 73
   },
   "concerts": [
     {
@@ -474,8 +474,8 @@
       "source": "TicketsMinistry",
       "name": "NYE HAKUNA MATATA",
       "description": "<p>NEW YEAR’S EVE 2027 – SUNSET TO SUNRISE Celebrate the biggest night of the year at Hakuna Matata Ahangama! Amazing DJs, live percussion, fireworks and special cocktail offers. PRE-SALE TICKETS OUT NOW! 31st December | Hakuna Matata Ahangama Let's welcome 2027 in paradise!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/yBP6omQmqgfAx1bwTO725ogTIMstBYnIMkmYBIS2.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/6dgh5hxulTbyz0pQynnBsie7zu2Q46MABLaPiNRX.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/mHOOVzkqocEyJewxk0ILlbWgPHfBHvQqyjhP7tcW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/K3Nylpnv8nljQOADYCMJ8iHZji1hwcSgQbECdHNf.jpg",
       "venue": "Hakuna Matata Ahangama",
       "city": "Ahangama",
       "dateTime": "2026-12-31T17:00:00.000Z",
@@ -1258,6 +1258,30 @@
       "longitude": 79.84425677499648
     },
     {
+      "id": "oneticket-494",
+      "source": "OneTicket",
+      "name": "ප්‍රාර්ථනාවක් Valentine's Edition",
+      "description": "ප්‍රාර්ථනාවක් Valentine's Edition happening at Kurunegala Welagedara Open Air Theater Outdoor. Date & Time: Sun, Feb 7, 2027, 12:30 AM. Tickets start from 3000 LKR.",
+      "bannerUrl": "https://storage.googleapis.com/oneticket/11491195-73450054-deb9-42f6-bb96-545e9d192783.jpg",
+      "posterUrl": "https://storage.googleapis.com/oneticket/39627558-b8c313bb-dcc2-4201-8486-e41911f73557.jpg",
+      "venue": "Kurunegala Welagedara Open Air Theater Outdoor",
+      "city": "Kurunegala Welagedara Open Air Theater Outdoor",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 3000,
+      "ticketLink": "https://oneticket.lk/event/පරරථනවක-valentines-edition",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Event",
+        "Indoor"
+      ],
+      "latitude": 6.9636490196078435,
+      "longitude": 79.87453333333333
+    },
+    {
       "id": "ticketsministry-1412",
       "source": "TicketsMinistry",
       "name": "SANDHARA",
@@ -1563,7 +1587,7 @@
       "id": "ticketsministry-1479",
       "source": "TicketsMinistry",
       "name": "ENTERTONE",
-      "description": "<p>ENTERTONE – THREE TONES. ONE WORLD. ENTERTONE is a premium live music experience presented and produced by Premium Events, bringing together NEWS, WAYO and BNS for one unforgettable night of music and entertainment. Celebrating three distinctive musical styles under one roof, ENTERTONE takes audiences on a journey through diverse sounds, iconic hits and electrifying performances. Each artist brings their own unique energy to the stage, creating an atmosphere filled with music, excitement and unforgettable moments. Set at the elegant Taj Samudra AC Marquee, ENTERTONE promises a spectacular night where different musical worlds come together. Three Tones. One World. One Unforgettable Night.</p>",
+      "description": "<p>NTERTONE – THREE TONES. ONE WORLD. ENTERTONE is a premium live music experience presented and produced by Premium Events, bringing together NEWS, WAYO and JAYA SRI for one unforgettable night of music and entertainment. Celebrating three distinctive musical styles under one roof, ENTERTONE takes audiences on a journey through diverse sounds, iconic hits and electrifying performances. Each artist brings their own unique energy to the stage, creating an atmosphere filled with music, excitement and unforgettable moments. Set at the elegant Taj Samudra AC Marquee, ENTERTONE promises a spectacular night where different musical worlds come together. Three Tones. One World. One Unforgettable Night.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612180344-entertone-listing-banner.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/ZHRgp3LRGw3yxM3dUDESKkzkNOr7OhcC7waORzq3.png",
       "venue": "Taj Samudra Colombo",
