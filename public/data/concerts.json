@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-23T00:09:39.459Z",
+  "lastSyncTime": "2026-12-23T08:19:55.299Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 65,
-    "Total": 72
+    "TicketsMinistry": 66,
+    "Total": 73
   },
   "concerts": [
     {
@@ -402,7 +402,7 @@
       "id": "ticketsministry-1358",
       "source": "TicketsMinistry",
       "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>NEW YEAR'S EVE AT THE DOCTOR'S HOUSE The stars are aligning... ✨ The universe is getting ready for something big, and so are we. </p><p>This New Year's Eve, we're turning The Doctor's House into a sparkling universe of stars, zodiac signs and a little cosmic magic. Expect a grand finale to 2026 and an even more fabulous beginning to 2027. </p><p>Picture yourself walking into a starry night, with a little bit of the unexpected around every corner. Tarot cards predicting your future, a moon you actually can climb, sparkles following your steps and perhaps a few surprises written in the stars. We're bringing together a fantastic lineup of DJ artists to keep you dancing all the way into the new year. Young souls, old souls, dancing queens and occasional dancers - there's room for everyone on our dance floor. </p><p>The lineup will be revealed as we get closer, so keep your eyes on the stars (and our Instagram). Beyond the music, expect games, activities, beautiful decorations, delicious food, great drinks and enough fun to make you forget what planet you're on. Come dressed for the stars, bring your favourite people and leave whatever you don't want to carry into 2027 behind. </p><p>Last year we sold out completely, and tickets went FAST. </p><p>So if you want to start 2027 with us, make sure to secure your spot early! See you on the other side of midnight 🌙 31 DECEMBER 2026 The Doctor's House, Madiha, Sri Lanka</p>",
+      "description": "<p>:New Year's Eve at The Upstairs — Rooftop Dinner & Party Package</p><p>Celebrate New Year's Eve above the crowd at The Upstairs, our rooftop restaurant and bar.</p><p>Book your table for the night and enjoy:</p><p>•⁠  ⁠Three-course set dinner from our New Year's Eve menu</p><p>•⁠  ⁠A welcome drink on arrival</p><p>•⁠  ⁠Your table for the whole night</p><p>•⁠  ⁠Entry to the New Year's Eve party</p><p>Menu options: Choose from seafood, meat or vegetarian. Please note we do not offer a vegan option.</p><p>Price: LKR 25,000 per person, including dinner, your welcome drink, your table and party entry.</p><p>Tables: Very limited availability. Tables seat 2, 3, 4, 6 or 8 guests.</p><p>Book now — once the tables are gone, they're gone.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
       "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
       "venue": "The Doctor's House",
@@ -411,7 +411,7 @@
       "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 6000,
-      "maxPrice": 12000,
+      "maxPrice": 200000,
       "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
       "status": "active",
       "tags": [
@@ -537,29 +537,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1400",
-      "source": "TicketsMinistry",
-      "name": "RUM JUNGLE",
-      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 7000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1463",
       "source": "TicketsMinistry",
       "name": "COOL BLAST - SEASON 05",
@@ -581,6 +558,29 @@
       ],
       "latitude": 6.868172250426492,
       "longitude": 79.96506105463605
+    },
+    {
+      "id": "ticketsministry-1400",
+      "source": "TicketsMinistry",
+      "name": "RUM JUNGLE",
+      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 7000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "oneticket-452",
@@ -678,29 +678,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -722,6 +699,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -794,29 +794,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -838,6 +815,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1163,6 +1163,29 @@
       ],
       "latitude": 6.9636490196078435,
       "longitude": 79.87453333333333
+    },
+    {
+      "id": "ticketsministry-1488",
+      "source": "TicketsMinistry",
+      "name": "ADITHA RK UNFILTERED",
+      "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
+      "venue": "Cinnamon Grand Colombo",
+      "city": "Colombo 04",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 38000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Conert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1487",
