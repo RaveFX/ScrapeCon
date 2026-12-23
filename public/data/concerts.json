@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-23T08:19:55.299Z",
+  "lastSyncTime": "2026-12-23T17:00:33.364Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 66,
-    "Total": 73
+    "TicketsMinistry": 67,
+    "Total": 74
   },
   "concerts": [
     {
@@ -402,8 +402,8 @@
       "id": "ticketsministry-1358",
       "source": "TicketsMinistry",
       "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
-      "description": "<p>:New Year's Eve at The Upstairs — Rooftop Dinner & Party Package</p><p>Celebrate New Year's Eve above the crowd at The Upstairs, our rooftop restaurant and bar.</p><p>Book your table for the night and enjoy:</p><p>•⁠  ⁠Three-course set dinner from our New Year's Eve menu</p><p>•⁠  ⁠A welcome drink on arrival</p><p>•⁠  ⁠Your table for the whole night</p><p>•⁠  ⁠Entry to the New Year's Eve party</p><p>Menu options: Choose from seafood, meat or vegetarian. Please note we do not offer a vegan option.</p><p>Price: LKR 25,000 per person, including dinner, your welcome drink, your table and party entry.</p><p>Tables: Very limited availability. Tables seat 2, 3, 4, 6 or 8 guests.</p><p>Book now — once the tables are gone, they're gone.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/aUQe4V1kCJDg3XWwNcVfog6MTk6VzJL1jN9KrJFl.png",
+      "description": "<p>New Year's Eve at The Upstairs — Rooftop Dinner & Party Package</p><p>Celebrate New Year's Eve above the crowd at The Upstairs, our rooftop restaurant and bar.</p><p>Book your table for the night and enjoy:</p><p>•⁠  ⁠Three-course set dinner from our New Year's Eve menu</p><p>•⁠  ⁠A welcome drink on arrival</p><p>•⁠  ⁠Your table for the whole night</p><p>•⁠  ⁠Entry to the New Year's Eve party</p><p>Menu options: Choose from seafood, meat or vegetarian. Please note we do not offer a vegan option.</p><p>Price: LKR 25,000 per person, including dinner, your welcome drink, your table and party entry.</p><p>Tables: Very limited availability. Tables seat 2, 3, 4, 6 or 8 guests.</p><p>Book now — once the tables are gone, they're gone.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/C32THWskEK2GmmNTz5F39f3pYgoelRGKBQNpPG1z.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/kQXShVBjX61vqAX2xMC0CEcHTWjmETzrIuD2bRlh.png",
       "venue": "The Doctor's House",
       "city": "Matara",
@@ -667,7 +667,7 @@
       "originalDateStr": "Sat, Jan 16, 2027, 11:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 5000,
-      "maxPrice": 6000,
+      "maxPrice": 12000,
       "ticketLink": "https://www.ticketsministry.com/concerts/the-chain/6b067c8ce7183",
       "status": "active",
       "tags": [
@@ -1171,44 +1171,21 @@
       "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
-      "venue": "Cinnamon Grand Colombo",
-      "city": "Colombo 04",
+      "venue": "Colombo",
+      "city": "Colombo 01",
       "dateTime": "2027-02-06T19:00:00.000Z",
       "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
       "priceCurrency": "LKR",
       "minPrice": 3500,
-      "maxPrice": 38000,
+      "maxPrice": 36000,
       "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
       "status": "active",
       "tags": [
         "Concert",
         "Outdoor Musical Conert"
       ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
-      "id": "ticketsministry-1487",
-      "source": "TicketsMinistry",
-      "name": "MATHAKA",
-      "description": "<p>**(අ) මතක – AMATHAKA** is a nostalgic live concert by Yellow Beatz featuring Beatz Acoustic, celebrating timeless music and cherished memories across generations. Bringing beloved classics and contemporary favourites to life through captivating vocal harmonies and live musical arrangements, AMATHAKA promises an unforgettable evening where music reconnects us with our memories. *මතක අමතක වෙන්න කලින් එන්න!*</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vjYvI7LFo9asZ8nyz3bc2reUezJbfRRrBtWcIqiI.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/gHF5dnzLEn2tHva3lio7M1GA7kf0SvFP0BosFuhE.jpg",
-      "venue": "Sahas Uyana - Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1800,
-      "maxPrice": 4500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/mathaka/6b2a19aeb4671",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.291580013729532,
-      "longitude": 80.63412811129967
+      "latitude": 6.921836877837569,
+      "longitude": 79.81500565289788
     },
     {
       "id": "ticketsministry-1412",
@@ -1232,6 +1209,29 @@
       ],
       "latitude": 6.067957793918125,
       "longitude": 80.22428457498906
+    },
+    {
+      "id": "ticketsministry-1487",
+      "source": "TicketsMinistry",
+      "name": "MATHAKA",
+      "description": "<p>**(අ) මතක – AMATHAKA** is a nostalgic live concert by Yellow Beatz featuring Beatz Acoustic, celebrating timeless music and cherished memories across generations. Bringing beloved classics and contemporary favourites to life through captivating vocal harmonies and live musical arrangements, AMATHAKA promises an unforgettable evening where music reconnects us with our memories. *මතක අමතක වෙන්න කලින් එන්න!*</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/vjYvI7LFo9asZ8nyz3bc2reUezJbfRRrBtWcIqiI.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/gHF5dnzLEn2tHva3lio7M1GA7kf0SvFP0BosFuhE.jpg",
+      "venue": "Sahas Uyana - Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 1800,
+      "maxPrice": 4500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/mathaka/6b2a19aeb4671",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.291580013729532,
+      "longitude": 80.63412811129967
     },
     {
       "id": "ticketsministry-1485",
@@ -1374,29 +1374,6 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1460",
-      "source": "TicketsMinistry",
-      "name": "VALENTINES LOVE BALL",
-      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
-      "venue": "Grandeeza Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.182460707392528,
-      "longitude": 79.86020890635984
-    },
-    {
       "id": "ticketsministry-1347",
       "source": "TicketsMinistry",
       "name": "LEGENDS OF LOVE",
@@ -1418,6 +1395,29 @@
       ],
       "latitude": 6.92257739307712,
       "longitude": 79.84425677499648
+    },
+    {
+      "id": "ticketsministry-1460",
+      "source": "TicketsMinistry",
+      "name": "VALENTINES LOVE BALL",
+      "description": "<p>Get ready for an unforgettable evening of music, love, and entertainment at Valentine’s Love Ball, featuring the legendary Hector Dias and Jaya Sri, bringing you an incredible musical experience.</p><p>Enjoy a spectacular live performance by Hector Dias with D Major, along with Grandeza Negombo, for a night filled with timeless melodies, energetic performances, and romantic vibes.</p><p>📅 Date: 13th February⏰ Time: 7.00 PM📍 Venue: Grandeza, Negombo🎟️ Ticket Price: LKR 6,000🍾 BYOB – Bring Your Own Bottle</p><p>Celebrate Valentine's season with great music, amazing company, and unforgettable memories!</p><p>📞 For Tickets & Reservations:</p><ul><li><p>Nelum: 070 631 6216</p></li><li><p>Akhil: 070 139 7216</p></li><li><p>Kaveesha: 070 389 1615</p></li></ul><p>🎫 Tickets available via Tickets Ministry.</p><p>Don't miss out on this special night. Gather your friends and be part of the celebration! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612111450-valentines-love-ball-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/2sIZMoLp8WEUjutXl6010aHq8rCA8rTIW2hKoF6p.jpg",
+      "venue": "Grandeeza Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/valentines-love-ball/6b1bdb7ce8c4b",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.182460707392528,
+      "longitude": 79.86020890635984
     },
     {
       "id": "ticketsministry-1462",
@@ -1534,6 +1534,29 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
+    },
+    {
+      "id": "ticketsministry-1491",
+      "source": "TicketsMinistry",
+      "name": "THE FRIENDS ONLY CAPITAL 2 RISE OF THE KNIGHTS",
+      "description": "<p>300 SOULS. ONE KINGDOM. ONE NIGHT. ⚔️ THE FRIENDS ONLY CAPTURE II: RISE OF THE KNIGHTS 📅 27 FEBRUARY 2027 📍 DOWNSOUTH Limited access. No ordinary gathering. Only 300 souls will enter. For more information: 074 273 0205</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/opDvQfBS2a2iVfHZc5DcrYmHHpItAKMFNhBfSiRt.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Ro7qEfDRoPacrylzAWo4469HUa2PsEjxZLiyulcl.png",
+      "venue": "Ahangama",
+      "city": "Ahangama",
+      "dateTime": "2027-02-27T11:00:00.000Z",
+      "originalDateStr": "Sat, Feb 27, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 2000,
+      "maxPrice": 2000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-friends-only-capital-2-rise-of-the-knights/6b2bc7fc8afde",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 5.992498661998892,
+      "longitude": 80.31641539372814
     },
     {
       "id": "ticketsministry-1433",
