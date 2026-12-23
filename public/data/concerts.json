@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-23T17:00:33.364Z",
+  "lastSyncTime": "2026-12-23T22:34:25.314Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -7,29 +7,6 @@
     "Total": 74
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1475",
-      "source": "TicketsMinistry",
-      "name": "CHRISTMAS MAGIC 2026 POLONNARUWA",
-      "description": "<p>🎄 CHRISTMAS MAGIC 2026 on the 24th December 2026, 7 PM onwards at Hotel Mahanuge By Roy’s, Polonnaruwa</p><p>A Night to Remember Celebrate Christmas Eve in style at Hotel Mahanuge By Roy’s, Polonnaruwa! </p><p>Join local and international guests for an unforgettable night of delicious food, live entertainment, festive celebrations and magical memories. </p><p>EVENT HIGHLIGHTS </p><p>🍽️ International Grand Dinner Buffet | 🎸 Citizens Live Music Band | 🎧 DJ Teddy </p><p>🌍 Special International Guest DJ Couple | 🪩 All-Night DJ Entertainment | 🎤 Karaoke Night Experience | 🧠 Jingle & Quiz | 🎆 Spectacular Fireworks</p><p>🏊 Complimentary Swimming Pool Access | 🎠 Kids’ Play Area | 🍹 Bar Experience </p><p>TICKETS PRICED AS BELOW;</p><p>Adults – LKR 5,000 & Kids (6–12 years) – LKR 2,500 </p><p>YOUR CHRISTMAS AWAY FROM HOME. </p><p>With a Family from Around the World. Bring your family and friends, meet new people and experience the magic of Christmas with Roy’s. </p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/hlbVJM4t3CCsE4ljfmfIsHflLLw95NuGQ3co4CSf.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/bPz3JQoyTtc5r4ttO4Bnvlzy8wZM1nwneeizS8B7.png",
-      "venue": "Hotel Mahanuge By Roy's - Polonnaruwa",
-      "city": "Polonnaruwa",
-      "dateTime": "2026-12-24T19:00:00.000Z",
-      "originalDateStr": "Fri, Dec 25, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/christmas-magic-2026-polonnaruwa/6b202acd566a3",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Christmas Eve 2026"
-      ],
-      "latitude": 7.9580457272541505,
-      "longitude": 80.99663532698419
-    },
     {
       "id": "ticketsministry-1365",
       "source": "TicketsMinistry",
@@ -52,6 +29,29 @@
       ],
       "latitude": 8.006152992019866,
       "longitude": 80.9214522750073
+    },
+    {
+      "id": "ticketsministry-1475",
+      "source": "TicketsMinistry",
+      "name": "CHRISTMAS MAGIC 2026 POLONNARUWA",
+      "description": "<p>🎄 CHRISTMAS MAGIC 2026 on the 24th December 2026, 7 PM onwards at Hotel Mahanuge By Roy’s, Polonnaruwa</p><p>A Night to Remember Celebrate Christmas Eve in style at Hotel Mahanuge By Roy’s, Polonnaruwa! </p><p>Join local and international guests for an unforgettable night of delicious food, live entertainment, festive celebrations and magical memories. </p><p>EVENT HIGHLIGHTS </p><p>🍽️ International Grand Dinner Buffet | 🎸 Citizens Live Music Band | 🎧 DJ Teddy </p><p>🌍 Special International Guest DJ Couple | 🪩 All-Night DJ Entertainment | 🎤 Karaoke Night Experience | 🧠 Jingle & Quiz | 🎆 Spectacular Fireworks</p><p>🏊 Complimentary Swimming Pool Access | 🎠 Kids’ Play Area | 🍹 Bar Experience </p><p>TICKETS PRICED AS BELOW;</p><p>Adults – LKR 5,000 & Kids (6–12 years) – LKR 2,500 </p><p>YOUR CHRISTMAS AWAY FROM HOME. </p><p>With a Family from Around the World. Bring your family and friends, meet new people and experience the magic of Christmas with Roy’s. </p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/hlbVJM4t3CCsE4ljfmfIsHflLLw95NuGQ3co4CSf.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/bPz3JQoyTtc5r4ttO4Bnvlzy8wZM1nwneeizS8B7.png",
+      "venue": "Hotel Mahanuge By Roy's - Polonnaruwa",
+      "city": "Polonnaruwa",
+      "dateTime": "2026-12-24T19:00:00.000Z",
+      "originalDateStr": "Fri, Dec 25, 2026, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/christmas-magic-2026-polonnaruwa/6b202acd566a3",
+      "status": "sold-out",
+      "tags": [
+        "Concert",
+        "Christmas Eve 2026"
+      ],
+      "latitude": 7.9580457272541505,
+      "longitude": 80.99663532698419
     },
     {
       "id": "ticketsministry-1298",
@@ -537,29 +537,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1463",
-      "source": "TicketsMinistry",
-      "name": "COOL BLAST - SEASON 05",
-      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
-      "venue": "Homagama Bus Stand Public Ground",
-      "city": "Homagama",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1200,
-      "maxPrice": 2500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.868172250426492,
-      "longitude": 79.96506105463605
-    },
-    {
       "id": "ticketsministry-1400",
       "source": "TicketsMinistry",
       "name": "RUM JUNGLE",
@@ -581,6 +558,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1463",
+      "source": "TicketsMinistry",
+      "name": "COOL BLAST - SEASON 05",
+      "description": "<p>Proudly presented by JS Entertainment Company, an unforgettable outdoor beat band musical experience, building on the success of its previous four seasons. Headlined by Sri Lanka’s renowned Flashback band, the line-up of popular 10 artists and is hosted by compere Mr. Chandana Palihawadana. With a mega stage featuring vibrant LED walls, a powerful line array sound system, breathtaking fireworks, and performances by Shine Arrows dance team.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612121116-cool-blast---season-05-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/cIspp8Vm6e0TKKB2ZPcymWCXZjF6SmAKjGgmm1ux.jpg",
+      "venue": "Homagama Bus Stand Public Ground",
+      "city": "Homagama",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1200,
+      "maxPrice": 2500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/cool-blast-season-05/6b1ce425abdf4",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.868172250426492,
+      "longitude": 79.96506105463605
     },
     {
       "id": "oneticket-452",
@@ -678,29 +678,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1330",
-      "source": "TicketsMinistry",
-      "name": "SOBASARA LIVE IN CONCERT 2027",
-      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
-      "venue": "Holy Cross College Auditorium Gampaha",
-      "city": "Gampaha",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.088022577256503,
-      "longitude": 80.0026606708474
-    },
-    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -722,6 +699,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1330",
+      "source": "TicketsMinistry",
+      "name": "SOBASARA LIVE IN CONCERT 2027",
+      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
+      "venue": "Holy Cross College Auditorium Gampaha",
+      "city": "Gampaha",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.088022577256503,
+      "longitude": 80.0026606708474
     },
     {
       "id": "ticketsministry-1440",
@@ -794,29 +794,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -838,6 +815,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -1165,29 +1165,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1488",
-      "source": "TicketsMinistry",
-      "name": "ADITHA RK UNFILTERED",
-      "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
-      "venue": "Colombo",
-      "city": "Colombo 01",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 36000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Conert"
-      ],
-      "latitude": 6.921836877837569,
-      "longitude": 79.81500565289788
-    },
-    {
       "id": "ticketsministry-1412",
       "source": "TicketsMinistry",
       "name": "SANDHARA",
@@ -1232,6 +1209,29 @@
       ],
       "latitude": 7.291580013729532,
       "longitude": 80.63412811129967
+    },
+    {
+      "id": "ticketsministry-1488",
+      "source": "TicketsMinistry",
+      "name": "ADITHA RK UNFILTERED",
+      "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
+      "venue": "Colombo",
+      "city": "Colombo 01",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 36000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Conert"
+      ],
+      "latitude": 6.921836877837569,
+      "longitude": 79.81500565289788
     },
     {
       "id": "ticketsministry-1485",
@@ -1374,29 +1374,6 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1347",
-      "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1460",
       "source": "TicketsMinistry",
       "name": "VALENTINES LOVE BALL",
@@ -1418,6 +1395,29 @@
       ],
       "latitude": 7.182460707392528,
       "longitude": 79.86020890635984
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1462",
