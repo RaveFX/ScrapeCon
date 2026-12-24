@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-24T04:54:14.523Z",
+  "lastSyncTime": "2026-12-24T13:14:34.745Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 67,
-    "Total": 74
+    "TicketsMinistry": 68,
+    "Total": 75
   },
   "concerts": [
     {
@@ -1188,29 +1188,6 @@
       "longitude": 80.22428457498906
     },
     {
-      "id": "ticketsministry-1487",
-      "source": "TicketsMinistry",
-      "name": "MATHAKA",
-      "description": "<p>**(අ) මතක – AMATHAKA** is a nostalgic live concert by Yellow Beatz featuring Beatz Acoustic, celebrating timeless music and cherished memories across generations. Bringing beloved classics and contemporary favourites to life through captivating vocal harmonies and live musical arrangements, AMATHAKA promises an unforgettable evening where music reconnects us with our memories. *මතක අමතක වෙන්න කලින් එන්න!*</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vjYvI7LFo9asZ8nyz3bc2reUezJbfRRrBtWcIqiI.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/gHF5dnzLEn2tHva3lio7M1GA7kf0SvFP0BosFuhE.jpg",
-      "venue": "Sahas Uyana - Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 1800,
-      "maxPrice": 4500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/mathaka/6b2a19aeb4671",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 7.291580013729532,
-      "longitude": 80.63412811129967
-    },
-    {
       "id": "ticketsministry-1488",
       "source": "TicketsMinistry",
       "name": "ADITHA RK UNFILTERED",
@@ -1232,6 +1209,29 @@
       ],
       "latitude": 6.921836877837569,
       "longitude": 79.81500565289788
+    },
+    {
+      "id": "ticketsministry-1487",
+      "source": "TicketsMinistry",
+      "name": "MATHAKA",
+      "description": "<p>**(අ) මතක – AMATHAKA** is a nostalgic live concert by Yellow Beatz featuring Beatz Acoustic, celebrating timeless music and cherished memories across generations. Bringing beloved classics and contemporary favourites to life through captivating vocal harmonies and live musical arrangements, AMATHAKA promises an unforgettable evening where music reconnects us with our memories. *මතක අමතක වෙන්න කලින් එන්න!*</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/vjYvI7LFo9asZ8nyz3bc2reUezJbfRRrBtWcIqiI.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/gHF5dnzLEn2tHva3lio7M1GA7kf0SvFP0BosFuhE.jpg",
+      "venue": "Sahas Uyana - Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 1800,
+      "maxPrice": 4500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/mathaka/6b2a19aeb4671",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 7.291580013729532,
+      "longitude": 80.63412811129967
     },
     {
       "id": "ticketsministry-1485",
@@ -1397,6 +1397,29 @@
       "longitude": 79.86020890635984
     },
     {
+      "id": "ticketsministry-1492",
+      "source": "TicketsMinistry",
+      "name": "RAJINATA ANDA LIVE ON STAGE (VALENTINE'S EDITION)",
+      "description": "<p>Rajinata Anda Live on Stage – Valentine’s Edition is a spectacular celebration of love, music and unforgettable memories. Get ready for a magical evening filled with captivating performances, beautiful melodies and the unique energy of a live musical experience.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/eLOgBCigXLUz2DxGm3bDr8hNKPlpaQ6KN0eivcZF.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/prV6g2U6uwU7gyMVND3OlDluwQDP8e00KRIAcxKy.jpg",
+      "venue": "Avenra Gardens Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rajinata-anda-live-on-stage-valentines-edition/6b2cfdfeed09d",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.21757919278823,
+      "longitude": 79.85283377499933
+    },
+    {
       "id": "ticketsministry-1347",
       "source": "TicketsMinistry",
       "name": "LEGENDS OF LOVE",
@@ -1538,7 +1561,7 @@
     {
       "id": "ticketsministry-1491",
       "source": "TicketsMinistry",
-      "name": "THE FRIENDS ONLY CAPITAL 2 RISE OF THE KNIGHTS",
+      "name": "THE FRIENDS ONLY CAPTURE",
       "description": "<p>300 SOULS. ONE KINGDOM. ONE NIGHT. ⚔️ THE FRIENDS ONLY CAPTURE II: RISE OF THE KNIGHTS 📅 27 FEBRUARY 2027 📍 DOWNSOUTH Limited access. No ordinary gathering. Only 300 souls will enter. For more information: 074 273 0205</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/9hvwv8qrVq0pSFDGuI0C37Kd3uCNIX9LT7Axw0u6.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/IMEy3FeZ8Lem3655MrGTszA2Sjys7ZNBzQ70CZEO.jpg",
@@ -1549,7 +1572,7 @@
       "priceCurrency": "LKR",
       "minPrice": 2000,
       "maxPrice": 2000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-friends-only-capital-2-rise-of-the-knights/6b2bc7fc8afde",
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-friends-only-capture/6b2bc7fc8afde",
       "status": "active",
       "tags": [
         "Concert",
@@ -1668,7 +1691,8 @@
       "status": "active",
       "tags": [
         "Concert",
-        "Indoor Musical Concert"
+        "Indoor Musical Concert",
+        "Featured"
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
