@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-26T04:37:55.918Z",
+  "lastSyncTime": "2026-12-26T12:26:38.569Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 66,
-    "Total": 73
+    "TicketsMinistry": 65,
+    "Total": 72
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1298",
-      "source": "TicketsMinistry",
-      "name": "SUMIHIRI MATHAKAYAN LEGENDS UNPLUGGED",
-      "description": "<p>SUMIHIRI MATHAKAYAN LEGENDS UNPLUGGED Once In a Lifetime Concert ! </p><p>LOCK YOUR SEATS NOW FOR AN EVENING OF UNFORGETTABLE MEMORIES AT BMICH FROM 07.00 PM ONWARDS. </p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/PVed71FoVD0xTqYh7Wcjl1PTdzSXfyK10ZuSVfK1.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/JTmCrhMOOLqSCM5Z4R1FyFrO4KFmN78xfZN4rcvP.jpg",
-      "venue": "BMICH",
-      "city": "Colombo 07",
-      "dateTime": "2026-12-25T18:00:00.000Z",
-      "originalDateStr": "Fri, Dec 25, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 15000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sumihiri-mathakayan-legends-unplugged/6ab245df3b15c",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.901133268661735,
-      "longitude": 79.86998932406588
-    },
     {
       "id": "ticketsministry-1457",
       "source": "TicketsMinistry",
@@ -480,7 +457,7 @@
       "originalDateStr": "Sat, Jan 9, 2027, 12:30 AM",
       "priceCurrency": "LKR",
       "minPrice": 1500,
-      "maxPrice": 10000,
+      "maxPrice": 80000,
       "ticketLink": "https://www.ticketsministry.com/concerts/sanakeli-siriyai-lowe/6b236695823a9",
       "status": "active",
       "tags": [
@@ -979,29 +956,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1483",
-      "source": "TicketsMinistry",
-      "name": "LOVE LAND – VALENTINE FESTIVAL",
-      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/P2BziTeG13ueWviZc4y6Pdi2JZBTPYVDX9Wjp1ii.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/dcfatu2XK83cvpfsIBPSg0qfPe3cLIMrE64c1Vs6.jpg",
-      "venue": "Air Force Ground Colombo",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9282072999999995,
-      "longitude": 79.8482454
-    },
-    {
       "id": "ticketsministry-1458",
       "source": "TicketsMinistry",
       "name": "ROAD TO කාලවාසි",
@@ -1023,6 +977,29 @@
       ],
       "latitude": 6.836456499277848,
       "longitude": 80.95378350269395
+    },
+    {
+      "id": "ticketsministry-1483",
+      "source": "TicketsMinistry",
+      "name": "LOVE LAND – VALENTINE FESTIVAL",
+      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/P2BziTeG13ueWviZc4y6Pdi2JZBTPYVDX9Wjp1ii.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/dcfatu2XK83cvpfsIBPSg0qfPe3cLIMrE64c1Vs6.jpg",
+      "venue": "Air Force Ground Colombo",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9282072999999995,
+      "longitude": 79.8482454
     },
     {
       "id": "ticketsministry-1446",
@@ -1282,29 +1259,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1328,27 +1282,27 @@
       "longitude": 80.5734152
     },
     {
-      "id": "ticketsministry-1347",
+      "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
       "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
       "status": "active",
       "tags": [
         "Concert",
         "Outdoor Musical Concert"
       ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1460",
@@ -1372,6 +1326,29 @@
       ],
       "latitude": 7.182460707392528,
       "longitude": 79.86020890635984
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1492",
