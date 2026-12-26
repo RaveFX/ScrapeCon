@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-26T12:26:38.569Z",
+  "lastSyncTime": "2026-12-26T18:38:06.320Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -45,7 +45,7 @@
       "minPrice": 5000,
       "maxPrice": 6000,
       "ticketLink": "https://www.ticketsministry.com/concerts/gridlock-events-pres-shinkai/6affd62d4e0d4",
-      "status": "active",
+      "status": "sold-out",
       "tags": [
         "Concert",
         "EDM"
@@ -725,29 +725,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -769,6 +746,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -956,29 +956,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1458",
-      "source": "TicketsMinistry",
-      "name": "ROAD TO කාලවාසි",
-      "description": "<p>Road to Kaalawasi represents the journey from the present into the future — bringing together fresh perspectives, creative expression, raw energy, and the evolving sounds of Sri Lankan Urban Music and Hip-Hop culture.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/HVeng9ezNk7xTzccDWeWNDmQTgxU7aiMnBD4UTRE.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/8fDVejzubLZz6HAv1TJXuhwVVqNx7h26djF1BhmZ.jpg",
-      "venue": "Bandarawela",
-      "city": "Bandarawela",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 40000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/road-to/6b1b8987efd81",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.836456499277848,
-      "longitude": 80.95378350269395
-    },
-    {
       "id": "ticketsministry-1483",
       "source": "TicketsMinistry",
       "name": "LOVE LAND – VALENTINE FESTIVAL",
@@ -1000,6 +977,29 @@
       ],
       "latitude": 6.9282072999999995,
       "longitude": 79.8482454
+    },
+    {
+      "id": "ticketsministry-1458",
+      "source": "TicketsMinistry",
+      "name": "ROAD TO කාලවාසි",
+      "description": "<p>Road to Kaalawasi represents the journey from the present into the future — bringing together fresh perspectives, creative expression, raw energy, and the evolving sounds of Sri Lankan Urban Music and Hip-Hop culture.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/HVeng9ezNk7xTzccDWeWNDmQTgxU7aiMnBD4UTRE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/8fDVejzubLZz6HAv1TJXuhwVVqNx7h26djF1BhmZ.jpg",
+      "venue": "Bandarawela",
+      "city": "Bandarawela",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 40000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/road-to/6b1b8987efd81",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.836456499277848,
+      "longitude": 80.95378350269395
     },
     {
       "id": "ticketsministry-1446",
@@ -1096,6 +1096,29 @@
       "longitude": 79.87453333333333
     },
     {
+      "id": "ticketsministry-1412",
+      "source": "TicketsMinistry",
+      "name": "SANDHARA",
+      "description": "<p>Sandhara 2027 is an annual fundraising musical event organised by the 47th Batch, together with the Self-Help Fund of the Faculty of Medicine, University of Ruhuna. Established in 1992, the Self-Help Fund aims to provide monthly scholarships for financially disadvantaged medical students and emergency financial assistance to those facing significant personal and family hardships, helping them continue their medical education without financial barriers.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611190022-සංධාරා-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/54iEZRblUYSyEc8Y1XhdAUjOsgbywDOV9AmStSVs.jpg",
+      "venue": "Karapitiya Medical Faculty Auditorium Galle",
+      "city": "Galle",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sandhara/6aff2dadb225f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.067957793918125,
+      "longitude": 80.22428457498906
+    },
+    {
       "id": "ticketsministry-1488",
       "source": "TicketsMinistry",
       "name": "ADITHA RK UNFILTERED",
@@ -1140,29 +1163,6 @@
       ],
       "latitude": 7.291580013729532,
       "longitude": 80.63412811129967
-    },
-    {
-      "id": "ticketsministry-1412",
-      "source": "TicketsMinistry",
-      "name": "SANDHARA",
-      "description": "<p>Sandhara 2027 is an annual fundraising musical event organised by the 47th Batch, together with the Self-Help Fund of the Faculty of Medicine, University of Ruhuna. Established in 1992, the Self-Help Fund aims to provide monthly scholarships for financially disadvantaged medical students and emergency financial assistance to those facing significant personal and family hardships, helping them continue their medical education without financial barriers.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611190022-සංධාරා-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/54iEZRblUYSyEc8Y1XhdAUjOsgbywDOV9AmStSVs.jpg",
-      "venue": "Karapitiya Medical Faculty Auditorium Galle",
-      "city": "Galle",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandhara/6aff2dadb225f",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.067957793918125,
-      "longitude": 80.22428457498906
     },
     {
       "id": "ticketsministry-1485",
@@ -1259,29 +1259,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1442",
-      "source": "TicketsMinistry",
-      "name": "AMARANEEYA SWARA MATARA",
-      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
-      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
-      "city": "Matara",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 5.937981700000001,
-      "longitude": 80.5734152
-    },
-    {
       "id": "ticketsministry-1452",
       "source": "TicketsMinistry",
       "name": "SITHATA HUSMAK",
@@ -1303,6 +1280,29 @@
       ],
       "latitude": 6.7149244932810515,
       "longitude": 80.08676767499455
+    },
+    {
+      "id": "ticketsministry-1442",
+      "source": "TicketsMinistry",
+      "name": "AMARANEEYA SWARA MATARA",
+      "description": "<p>Get ready for a beautiful evening filled with timeless melodies, unforgettable performances, and the magic of Sri Lankan music!</p><p>B Plus Entertainment & Ceylonese Entertainment proudly present AMARANEEYA SWARA MATARA, a special musical experience featuring talented and celebrated artists who will take you on a memorable musical journey.</p><p>Join us on 13th February 2027 at the Rabindranath Tagore Auditorium and enjoy an evening of music, memories, and entertainment.</p><p>Event Details:</p><p>📅 Date: 13th February 2027</p><p>⏰ Time: 6:30 PM onwards</p><p>📍 Venue: Rabindranath Tagore Auditorium</p><p>Ticket Categories:</p><p>* General – LKR 4,000</p><p>* Silver – LKR 5,000</p><p>* Gold – LKR 6,000</p><p>* Platinum – LKR 7,500</p><p>* VIP – LKR 10,000</p><p>Don’t miss this special musical evening. Book your tickets now and be part of an unforgettable experience!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/dvyI0Pn5GhTCLeG7ohfUTKotPSmDpYXJSDJAnqPn.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ipGmV7ot7m5OSeM2VHxwikb9Ww3s2w2KtRhYOjEH.jpg",
+      "venue": "Matara - Rabindranath Tagore Memorial Auditorium",
+      "city": "Matara",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/amaraneeya-swara-matara/6b0d36ea42ccd",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 5.937981700000001,
+      "longitude": 80.5734152
     },
     {
       "id": "ticketsministry-1460",
@@ -1328,29 +1328,6 @@
       "longitude": 79.86020890635984
     },
     {
-      "id": "ticketsministry-1347",
-      "source": "TicketsMinistry",
-      "name": "LEGENDS OF LOVE",
-      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 75000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
-    },
-    {
       "id": "ticketsministry-1492",
       "source": "TicketsMinistry",
       "name": "RAJINATA ANDA LIVE ON STAGE (VALENTINE'S EDITION)",
@@ -1372,6 +1349,29 @@
       ],
       "latitude": 7.21757919278823,
       "longitude": 79.85283377499933
+    },
+    {
+      "id": "ticketsministry-1347",
+      "source": "TicketsMinistry",
+      "name": "LEGENDS OF LOVE",
+      "description": "<p>A concert that fills you with love, a special evening taking you into a night filled with music, love and pure entertainment. Bring your friends or bring your other half. A night to live, love & enjoy.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/gazkhbheeQUfuU8UeFaOmzqDpZPEL5yUtJPNw9eJ.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/ikVZWy1Our8diLbuX71UIBgGAns4Fr5z4V32OR7H.jpg",
+      "venue": "Taj Samudra Colombo",
+      "city": "Colombo 03",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 75000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/legends-of-love/6ad1ac9a87876",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.92257739307712,
+      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1462",
