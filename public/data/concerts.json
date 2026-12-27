@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-27T04:21:40.734Z",
+  "lastSyncTime": "2026-12-27T12:40:36.836Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 65,
-    "Total": 72
+    "TicketsMinistry": 63,
+    "Total": 70
   },
   "concerts": [
     {
@@ -54,29 +54,6 @@
       "longitude": 80.51337047498804
     },
     {
-      "id": "ticketsministry-1335",
-      "source": "TicketsMinistry",
-      "name": "PUB LONDON NUWARA ELIYA - 26TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/T4sscXne4EVi0yr2KMjcrAfPfr2AEN46HiKswq9U.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/FuP8pyAMNQBTAHPCZJtdcqM1peohfwIZmqtFeVHK.png",
-      "venue": "Nuwara Eliya",
-      "city": "Nuwara Eliya",
-      "dateTime": "2026-12-26T16:00:00.000Z",
-      "originalDateStr": "Sat, Dec 26, 2026, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 30000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-26th-december/6acc6cf7a03b0",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9513662,
-      "longitude": 80.780947
-    },
-    {
       "id": "ticketsministry-1441",
       "source": "TicketsMinistry",
       "name": "WANNAMA GRAND BLAST",
@@ -121,29 +98,6 @@
       ],
       "latitude": 6.905563358876491,
       "longitude": 79.91147419910696
-    },
-    {
-      "id": "ticketsministry-1398",
-      "source": "TicketsMinistry",
-      "name": "THE LAST SATURDAY 2026 AT TAJ",
-      "description": "<p>Get ready for an unforgettable night of music, entertainment, and celebration at The Last Saturday at Taj – 2026!</p><p>Join us on 26th December 2026 at the prestigious Taj Samudra Colombo – A/C Marquee for an extraordinary musical experience featuring some of Sri Lanka’s most celebrated artists.</p><p>Experience incredible live performances by BNS, Jaya Sri, and Rookantha, bringing you an evening filled with amazing music, energy, and entertainment. The night will be hosted by Compere Naveen Hasaranga, with music by Lunu Dehi.</p><p>Gather your friends, enjoy the vibrant atmosphere, and celebrate the final Saturday of 2026 in style!</p><p>Event Details:</p><ul><li><p>Date: 26th December 2026</p></li><li><p>Time: 7:30 PM onwards</p></li><li><p>Venue: Taj Samudra Colombo – A/C Marquee</p></li><li><p>Artists: BNS | Jaya Sri | Rookantha</p></li><li><p>Compere: Naveen Hasaranga</p></li><li><p>Music: Lunu Dehi</p></li></ul><p>Ticket Prices:</p><ul><li><p>Gold – LKR 6,000</p></li><li><p>VIP – LKR 8,000</p></li><li><p>Gold (8 Pax Package) – LKR 45,000</p></li><li><p>VIP (8 Pax Package) – LKR 60,000</p></li></ul><p>Don't miss the ultimate musical celebration to end 2026 on a high note. Secure your tickets now and be part of an unforgettable night at Taj!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/PdoENUpaf0QaG9bDf4OJh4YRW4zT0HZK1ocuQIFI.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/pK2F4d8AtYb6Hv3Q8tk0Ps1Tl21RYrDwLp7bHz5u.jpg",
-      "venue": "Taj Samudra Colombo",
-      "city": "Colombo 03",
-      "dateTime": "2026-12-26T19:30:00.000Z",
-      "originalDateStr": "Sun, Dec 27, 2026, 01:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-last-saturday-2026-at-taj/6af71f7f912ea",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.92257739307712,
-      "longitude": 79.84425677499648
     },
     {
       "id": "ticketsministry-1450",
@@ -342,7 +296,7 @@
       "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 6000,
-      "maxPrice": 200000,
+      "maxPrice": 12000,
       "ticketLink": "https://www.ticketsministry.com/concerts/new-years-eve-at-the-doctors-house/6ae04a00bf14a",
       "status": "active",
       "tags": [
