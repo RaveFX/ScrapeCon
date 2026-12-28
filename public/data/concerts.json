@@ -1,150 +1,12 @@
 {
-  "lastSyncTime": "2026-12-28T04:49:11.471Z",
+  "lastSyncTime": "2026-12-28T15:35:56.388Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 63,
-    "Total": 70
+    "TicketsMinistry": 59,
+    "Total": 66
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1457",
-      "source": "TicketsMinistry",
-      "name": "ALMA",
-      "description": "<p>Where music meets soul. Join us this Boxing Day at KAYA Restaurant & Café for 15 hours of progressive music and tropical vibes. Featuring VEGAZ for the first time in Hiriketiya, alongside AYANTH and local talent. 26.12.2026// Kaya Batigama</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612091807-alma-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/61rMV8zwb5NIolIysnX10rmWL7DFDe5KqSFEsAMx.jpg",
-      "venue": "Kaya Batigama",
-      "city": "Dikwella",
-      "dateTime": "2026-12-26T10:00:00.000Z",
-      "originalDateStr": "Sat, Dec 26, 2026, 03:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 4000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/alma/6b1a504a6aa7b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 5.9618685940227465,
-      "longitude": 80.68330357498826
-    },
-    {
-      "id": "ticketsministry-1408",
-      "source": "TicketsMinistry",
-      "name": "GRIDLOCK EVENTS PRES. SHINKAI 深海",
-      "description": "<p>Get ready to experience an extraordinary celebration of music, energy, and unforgettable moments! 🌌🔥</p><p>SHINKAI brings you a unique atmosphere where music meets magic, creating an experience like no other.</p><p>Join us on 26th December 2026 at the Southern Coast for an unforgettable event filled with incredible vibes and memories that will last forever.</p><p>✨ One Night. One Experience. Endless Memories.</p><p>SHINKAI – Enter the Experience!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/yia3AmO76Qg9C3tbODxD5yvCUSG2zHJn22VZDs9K.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/LNFZbomEJ5bFvTJmT5ETxjPBabATr7SKSw4mK7cT.jpg",
-      "venue": "Shima Guni Beach Club",
-      "city": "Matara",
-      "dateTime": "2026-12-26T15:00:00.000Z",
-      "originalDateStr": "Sat, Dec 26, 2026, 08:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/gridlock-events-pres-shinkai/6affd62d4e0d4",
-      "status": "sold-out",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 5.936691194047839,
-      "longitude": 80.51337047498804
-    },
-    {
-      "id": "ticketsministry-1441",
-      "source": "TicketsMinistry",
-      "name": "WANNAMA GRAND BLAST",
-      "description": "<p>THE NEXT Event Management presents WANNAMA 2026 GRAND BLAST — a live concert night featuring INFINITY, special DJ performer TAFARI and the artists featured on the official event banner. Saturday, 26 December 2026 · 6:00 PM / Shakthi Ground, Puttalam. Explore the official artwork, compare ticket zones and save the date before you go.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/6LY0hw7oeY5EpDYO89mvDjB6cEJWm6wiq6SExW2e.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/VeB7UUpJMH7OpGwkSQJEoQgoDJJYkTEImVsBzeSL.jpg",
-      "venue": "SHAKTHI GROUND PUTTALAM",
-      "city": "Puttalam",
-      "dateTime": "2026-12-26T18:00:00.000Z",
-      "originalDateStr": "Sat, Dec 26, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1500,
-      "maxPrice": 35000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/wannama-grand-blast/6b0d11a935126",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 8.022209192004214,
-      "longitude": 79.83286347500767
-    },
-    {
-      "id": "ticketsministry-1384",
-      "source": "TicketsMinistry",
-      "name": "SYNERGY PULSE",
-      "description": "<p>Get ready for SYNERGY PULSE, the ultimate year-end celebration where music, energy and unforgettable moments come together! This 26th December, join us at Waters Edge, Colombo, for an electrifying night featuring some of Sri Lanka’s favourite artists, incredible live performances and an atmosphere filled with pure excitement. Bring your friends, bring your family, and get ready to sing, dance and celebrate. Let’s leave behind the ordinary and make the final Saturday of 2026 a night to remember! One Last Saturday. One Last Party. One Night to Remember.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611041535-synergy-pulse-listing-banner.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/1FQjIJo7L4EhSoDzRwAUnJfEzr9f3RwhKTtxmp8o.jpg",
-      "venue": "Waters Edge Outdoor",
-      "city": "Battaramulla",
-      "dateTime": "2026-12-26T19:00:00.000Z",
-      "originalDateStr": "Sun, Dec 27, 2026, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 60000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/synergy-pulse/6aeb17fcae577",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.905563358876491,
-      "longitude": 79.91147419910696
-    },
-    {
-      "id": "ticketsministry-1450",
-      "source": "TicketsMinistry",
-      "name": "YAGARAVA 2026",
-      "description": "<p>Join us for YAGARAVA 2026 — a high-energy DJ night and food festival with live percussion, games, fireworks, vehicle show, photo booth and food stalls. Dec 27, Space Park, Homagama. Presale tickets from LKR 1,000. Doors open 2 PM</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612021959-yagarava-2026-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/iKKYbXptbzif7DnWEMzSLtJs7BgJacqhwmsoEmm4.jpg",
-      "venue": "Space Park Ground Homagama",
-      "city": "Homagama",
-      "dateTime": "2026-12-27T14:00:00.000Z",
-      "originalDateStr": "Sun, Dec 27, 2026, 07:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 25000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/yagarava-2026/6b123ff838374",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Music Festival"
-      ],
-      "latitude": 6.842623,
-      "longitude": 79.9998124
-    },
-    {
-      "id": "ticketsministry-1336",
-      "source": "TicketsMinistry",
-      "name": "PUB LONDON NUWARA ELIYA 27TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/PiipLUBb3ajm6dHlEWJosNoH2uFbkjOGrYz2qhtZ.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/yTQqVln6Sk4HbZSvQSVA8i8hSReZBCuF8tg6rjjW.png",
-      "venue": "Nuwara Eliya",
-      "city": "Nuwara Eliya",
-      "dateTime": "2026-12-27T16:00:00.000Z",
-      "originalDateStr": "Sun, Dec 27, 2026, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-27th-december/6acc71d2cb17b",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9513662,
-      "longitude": 80.780947
-    },
     {
       "id": "ticketsministry-1337",
       "source": "TicketsMinistry",
@@ -261,29 +123,6 @@
       "longitude": 80.3748655
     },
     {
-      "id": "ticketsministry-1439",
-      "source": "TicketsMinistry",
-      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
-      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
-      "venue": "Hospital Street Colombo 01",
-      "city": "Colombo 01",
-      "dateTime": "2026-12-31T18:00:00.000Z",
-      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 19500,
-      "maxPrice": 19500,
-      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.933924093065978,
-      "longitude": 79.8413408749966
-    },
-    {
       "id": "ticketsministry-1358",
       "source": "TicketsMinistry",
       "name": "NEW YEARS EVE AT THE DOCTOR’S HOUSE",
@@ -305,6 +144,29 @@
       ],
       "latitude": 5.936925500000001,
       "longitude": 80.5153909
+    },
+    {
+      "id": "ticketsministry-1439",
+      "source": "TicketsMinistry",
+      "name": "31ST NIGHT ON THE COBBLESTONES BY FAIRWAY COLOMBO",
+      "description": "<p>31st Night on the Cobblestones by Fairway Colombo! Enjoy a spectacular evening of unlimited foreign premium liquor & beer, unlimited dinner and bites, unlimited live music & DJ and followed by breakfast the next morning. Celebrate the New Year with a night to remember! ❤️</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/cvCJvJwXIypSHzmP6EqRS0shRqtqFdROUmA2bjKX.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/L4yPxur6xsDbV7vOXd3JbXJchJq3cEpJRpb9KCAT.jpg",
+      "venue": "Hospital Street Colombo 01",
+      "city": "Colombo 01",
+      "dateTime": "2026-12-31T18:00:00.000Z",
+      "originalDateStr": "Thu, Dec 31, 2026, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 19500,
+      "maxPrice": 19500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/31st-night-on-the-cobblestones-by-fairway-colombo/6b0838341aa94",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.933924093065978,
+      "longitude": 79.8413408749966
     },
     {
       "id": "ticketsministry-1409",
@@ -416,7 +278,8 @@
       "status": "active",
       "tags": [
         "Concert",
-        "Outdoor Musical Concert"
+        "Outdoor Musical Concert",
+        "Featured"
       ],
       "latitude": 7.268777999999996,
       "longitude": 79.8599793793457
@@ -590,8 +453,8 @@
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
       "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/SgwAfLtaSU22BCujeigsNNGkl5oT1NCuIYxuQQ4I.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YFh363TUEyrjt6k7VbWtCnjPiC0iJ03L5VnNrVJk.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/AxMN9esNMyzfjWd7aeeSZGdldizamg6zr2BQtm3W.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Gkp1PfEZNiKTlojqMEEWtI6iEXT4O4CuVS5xsilo.jpg",
       "venue": "Cinnamon Lakeside - Imperial Court",
       "city": "Colombo 02",
       "dateTime": "2027-01-16T18:30:00.000Z",
@@ -1050,29 +913,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1412",
-      "source": "TicketsMinistry",
-      "name": "SANDHARA",
-      "description": "<p>Sandhara 2027 is an annual fundraising musical event organised by the 47th Batch, together with the Self-Help Fund of the Faculty of Medicine, University of Ruhuna. Established in 1992, the Self-Help Fund aims to provide monthly scholarships for financially disadvantaged medical students and emergency financial assistance to those facing significant personal and family hardships, helping them continue their medical education without financial barriers.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611190022-සංධාරා-listing-banner.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/54iEZRblUYSyEc8Y1XhdAUjOsgbywDOV9AmStSVs.jpg",
-      "venue": "Karapitiya Medical Faculty Auditorium Galle",
-      "city": "Galle",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sandhara/6aff2dadb225f",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.067957793918125,
-      "longitude": 80.22428457498906
-    },
-    {
       "id": "ticketsministry-1488",
       "source": "TicketsMinistry",
       "name": "ADITHA RK UNFILTERED",
@@ -1100,8 +940,8 @@
       "source": "TicketsMinistry",
       "name": "MATHAKA",
       "description": "<p>**(අ) මතක – AMATHAKA** is a nostalgic live concert by Yellow Beatz featuring Beatz Acoustic, celebrating timeless music and cherished memories across generations. Bringing beloved classics and contemporary favourites to life through captivating vocal harmonies and live musical arrangements, AMATHAKA promises an unforgettable evening where music reconnects us with our memories. *මතක අමතක වෙන්න කලින් එන්න!*</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/vjYvI7LFo9asZ8nyz3bc2reUezJbfRRrBtWcIqiI.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/gHF5dnzLEn2tHva3lio7M1GA7kf0SvFP0BosFuhE.jpg",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/Fe3rUNjTB7C6sn0zsbwdlcxKQedIjRxDFafBDrG3.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/M3BRkDm4401N5CeLFnlQ8fCbw8y6QsKKBDpT0Qlh.jpg",
       "venue": "Sahas Uyana - Kandy",
       "city": "Kandy",
       "dateTime": "2027-02-06T19:00:00.000Z",
@@ -1117,6 +957,29 @@
       ],
       "latitude": 7.291580013729532,
       "longitude": 80.63412811129967
+    },
+    {
+      "id": "ticketsministry-1412",
+      "source": "TicketsMinistry",
+      "name": "SANDHARA",
+      "description": "<p>Sandhara 2027 is an annual fundraising musical event organised by the 47th Batch, together with the Self-Help Fund of the Faculty of Medicine, University of Ruhuna. Established in 1992, the Self-Help Fund aims to provide monthly scholarships for financially disadvantaged medical students and emergency financial assistance to those facing significant personal and family hardships, helping them continue their medical education without financial barriers.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202611190022-සංධාරා-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/54iEZRblUYSyEc8Y1XhdAUjOsgbywDOV9AmStSVs.jpg",
+      "venue": "Karapitiya Medical Faculty Auditorium Galle",
+      "city": "Galle",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sandhara/6aff2dadb225f",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.067957793918125,
+      "longitude": 80.22428457498906
     },
     {
       "id": "ticketsministry-1485",
@@ -1282,29 +1145,6 @@
       "longitude": 79.86020890635984
     },
     {
-      "id": "ticketsministry-1492",
-      "source": "TicketsMinistry",
-      "name": "RAJINATA ANDA LIVE ON STAGE (VALENTINE'S EDITION)",
-      "description": "<p>Rajinata Anda Live on Stage – Valentine’s Edition is a spectacular celebration of love, music and unforgettable memories. Get ready for a magical evening filled with captivating performances, beautiful melodies and the unique energy of a live musical experience.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/eLOgBCigXLUz2DxGm3bDr8hNKPlpaQ6KN0eivcZF.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/prV6g2U6uwU7gyMVND3OlDluwQDP8e00KRIAcxKy.jpg",
-      "venue": "Avenra Gardens Hotel Negombo",
-      "city": "Negombo",
-      "dateTime": "2027-02-13T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rajinata-anda-live-on-stage-valentines-edition/6b2cfdfeed09d",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.21757919278823,
-      "longitude": 79.85283377499933
-    },
-    {
       "id": "ticketsministry-1347",
       "source": "TicketsMinistry",
       "name": "LEGENDS OF LOVE",
@@ -1328,6 +1168,29 @@
       "longitude": 79.84425677499648
     },
     {
+      "id": "ticketsministry-1492",
+      "source": "TicketsMinistry",
+      "name": "RAJINATA ANDA LIVE ON STAGE (VALENTINE'S EDITION)",
+      "description": "<p>Rajinata Anda Live on Stage – Valentine’s Edition is a spectacular celebration of love, music and unforgettable memories. Get ready for a magical evening filled with captivating performances, beautiful melodies and the unique energy of a live musical experience.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/eLOgBCigXLUz2DxGm3bDr8hNKPlpaQ6KN0eivcZF.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/prV6g2U6uwU7gyMVND3OlDluwQDP8e00KRIAcxKy.jpg",
+      "venue": "Avenra Gardens Hotel Negombo",
+      "city": "Negombo",
+      "dateTime": "2027-02-13T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rajinata-anda-live-on-stage-valentines-edition/6b2cfdfeed09d",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.21757919278823,
+      "longitude": 79.85283377499933
+    },
+    {
       "id": "ticketsministry-1462",
       "source": "TicketsMinistry",
       "name": "HELLO KURUNEGALA IT'S ALL ABOUT LOVE",
@@ -1349,6 +1212,29 @@
       ],
       "latitude": 7.480618437897388,
       "longitude": 80.31658034784374
+    },
+    {
+      "id": "ticketsministry-1494",
+      "source": "TicketsMinistry",
+      "name": "SYMPHONY OF LOVE",
+      "description": "<p>Celebrate love this Valentine's Day with an enchanting evening of timeless melodies and heartfelt musical performances. ආදරණීය සංධ්වනිය – Symphony of Love brings together some of Sri Lanka’s most beloved artists for a memorable night filled with romance, nostalgia, and musical harmony.</p><p>Experience the magic of live music as legendary voices and contemporary talent come together to create a beautiful symphony of love. Whether you are celebrating with your loved one, family, or friends, this special evening promises an unforgettable musical experience.</p><h3>Featuring</h3><ul><li><p>T.M. Jayaratne</p></li><li><p>Suneera Sumanga</p></li><li><p>Rohana Siriwardena</p></li><li><p>Sandya Bulathsinhala</p></li><li><p>Nimal Gunasekara</p></li><li><p>Maya Damayanthi</p></li></ul><h3>Event Details</h3><ul><li><p>Date: Sunday, 14th February 2027</p></li><li><p>Time: 7.00 PM</p></li><li><p>Venue: BMICH, Colombo</p></li><li><p>Ticket Prices: LKR 2,500 | 3,500 | 6,500 | 10,000</p></li></ul><p>Let the melodies speak the language of love and make this Valentine's Day truly unforgettable.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/g9QeUudIqmzbIwh0L9866E28RhuLnWhF66c9WVae.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/flxGOMxJmxOPeyyx1lueG2NEM060UHWG1XPVwjlW.jpg",
+      "venue": "BMICH",
+      "city": "Colombo 07",
+      "dateTime": "2027-02-14T19:00:00.000Z",
+      "originalDateStr": "Mon, Feb 15, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/symphony-of-love/6b32532f618e3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.901133268661735,
+      "longitude": 79.86998932406588
     },
     {
       "id": "ticketsministry-1388",
@@ -1488,6 +1374,29 @@
       ],
       "latitude": 7.507550900000001,
       "longitude": 80.40448719999999
+    },
+    {
+      "id": "ticketsministry-1495",
+      "source": "TicketsMinistry",
+      "name": "MATHAKA HATHAK",
+      "description": "<p>Raja TV Media Network proudly presents මතක හතක් – Live in Concert, a spectacular musical celebration bringing together some of Sri Lanka’s most cherished voices for an unforgettable evening of timeless melodies.</p><p>Embark on a nostalgic musical journey filled with beautiful songs, heartfelt emotions, and memories that transcend generations. Experience the magic of live music as renowned artists come together to celebrate the rich heritage of Sri Lankan music through an exceptional concert experience.</p><p>Let the melodies take you back to unforgettable moments and create new memories to cherish forever.</p><h3>Ticket Categories</h3><ul><li><p>LKR 3,000</p></li><li><p>LKR 5,000</p></li><li><p>LKR 7,500</p></li><li><p>LKR 10,000</p></li></ul><p>Join us for an extraordinary evening where music, memories, and emotions come together in perfect harmony.</p><p>Book your tickets now and be part of this unforgettable musical journey!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612281748-මතක-හතක්-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/TYYYdbo4rYQpDulvkUAgKdnazeCwL7Uv1wRv33sq.jpg",
+      "venue": "NICD Auditorium Polgolla Kandy",
+      "city": "Polgolla",
+      "dateTime": "2027-03-06T18:00:00.000Z",
+      "originalDateStr": "Sat, Mar 6, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/mathaka-hathak/6b3254ff8585a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.32538739268285,
+      "longitude": 80.64616827419373
     },
     {
       "id": "ticketsministry-1479",
