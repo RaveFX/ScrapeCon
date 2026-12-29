@@ -1,10 +1,10 @@
 {
-  "lastSyncTime": "2026-12-29T09:05:52.956Z",
+  "lastSyncTime": "2026-12-29T17:42:42.759Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 58,
-    "Total": 65
+    "TicketsMinistry": 60,
+    "Total": 67
   },
   "concerts": [
     {
@@ -20,7 +20,7 @@
       "originalDateStr": "Tue, Dec 29, 2026, 09:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 20000,
+      "maxPrice": 25000,
       "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-29th-december/6acc725dbdbcf",
       "status": "active",
       "tags": [
@@ -43,7 +43,7 @@
       "originalDateStr": "Wed, Dec 30, 2026, 09:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 20000,
+      "maxPrice": 25000,
       "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-30th-december/6acc729c56892",
       "status": "active",
       "tags": [
@@ -380,6 +380,29 @@
       "longitude": 79.87453333333333
     },
     {
+      "id": "ticketsministry-1496",
+      "source": "TicketsMinistry",
+      "name": "EUPHORIA DJ NIGHT",
+      "description": "<p>Get Ready for the Ultimate DJ Night in Colombo. EUPHORIA brings you a high-energy party experience with DJ Dilruk and DJ Black Ja live on deck, playing back-to-back sets to keep you dancing all night long. Limited tickets available. Book early and feel the beat !</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612291514-euphoria-dj-night-listing-banner.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/P0N4NbeezcJ9Gs5shzj098Xi0FJhGJykv2S4FXs4.jpg",
+      "venue": "Jaan Bollywood Lounge",
+      "city": "Bambalapitiya",
+      "dateTime": "2027-01-15T21:00:00.000Z",
+      "originalDateStr": "Sat, Jan 16, 2027, 02:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 3500,
+      "ticketLink": "https://www.ticketsministry.com/concerts/euphoria-dj-night/6b3384b31e28e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "DJ"
+      ],
+      "latitude": 6.893005593106231,
+      "longitude": 79.85088487499593
+    },
+    {
       "id": "ticketsministry-1432",
       "source": "TicketsMinistry",
       "name": "THE CHAIN",
@@ -403,29 +426,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1383",
-      "source": "TicketsMinistry",
-      "name": "THE CLUB MEMBERS",
-      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/AxMN9esNMyzfjWd7aeeSZGdldizamg6zr2BQtm3W.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/Gkp1PfEZNiKTlojqMEEWtI6iEXT4O4CuVS5xsilo.jpg",
-      "venue": "Cinnamon Lakeside - Imperial Court",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 62000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.929170393070663,
-      "longitude": 79.8467212749966
-    },
-    {
       "id": "ticketsministry-1330",
       "source": "TicketsMinistry",
       "name": "SOBASARA LIVE IN CONCERT 2027",
@@ -447,6 +447,29 @@
       ],
       "latitude": 7.088022577256503,
       "longitude": 80.0026606708474
+    },
+    {
+      "id": "ticketsministry-1383",
+      "source": "TicketsMinistry",
+      "name": "THE CLUB MEMBERS",
+      "description": "<p>The Club Members, created by DIPI Entertainment, is an exclusive live acoustic experience bringing exceptional artists and a distinguished audience together in an intimate, elegant setting. Celebrating timeless music, genuine connections, and quality over quantity, it brings generations together through the power of live music. \"The ClubMembers\"Where music becomes a feeling, and every evening becomes a memory.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/AxMN9esNMyzfjWd7aeeSZGdldizamg6zr2BQtm3W.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/Gkp1PfEZNiKTlojqMEEWtI6iEXT4O4CuVS5xsilo.jpg",
+      "venue": "Cinnamon Lakeside - Imperial Court",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 62000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-club-members/6ae9e83285556",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.929170393070663,
+      "longitude": 79.8467212749966
     },
     {
       "id": "ticketsministry-1440",
@@ -519,29 +542,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1417",
-      "source": "TicketsMinistry",
-      "name": "THE SUBCULTURE",
-      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
-      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
-      "venue": "Chef Master Pub",
-      "city": "Avissawella",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 4000,
-      "maxPrice": 6000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 6.950902500000001,
-      "longitude": 80.2014267
-    },
-    {
       "id": "ticketsministry-1395",
       "source": "TicketsMinistry",
       "name": "HELLO KANDY – SECOND CALL",
@@ -563,6 +563,29 @@
       ],
       "latitude": 7.2945434344322715,
       "longitude": 80.58458160381763
+    },
+    {
+      "id": "ticketsministry-1417",
+      "source": "TicketsMinistry",
+      "name": "THE SUBCULTURE",
+      "description": "<p>THE SUBCULTURE </p><p>A new rave experience on the 23rd January 2027 from 11:00 AM onwards at the Chef Master Pub, Avissawella.</p><p>Featuring: ALPHA21 with a 3 Hour Exclusive Set |  ALCHEMYST | SHANIL ALOX | AVIZH | YASH SL | BLACK KALZ | CHERRYBEAR | DON </p><p>Grab your passes now!!</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/VUHj2Vxpoe3oFu1WrsCXJYzOIrFn1MmFxqhKaBIW.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/aBA1FXshvG6JIEslq1VAfPicISVRIrLmS7jiLsuC.png",
+      "venue": "Chef Master Pub",
+      "city": "Avissawella",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 4000,
+      "maxPrice": 6000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-subculture/6b03d0f79e7b5",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 6.950902500000001,
+      "longitude": 80.2014267
     },
     {
       "id": "ticketsministry-1416",
@@ -750,29 +773,6 @@
       "longitude": 80.5153909
     },
     {
-      "id": "ticketsministry-1483",
-      "source": "TicketsMinistry",
-      "name": "LOVE LAND – VALENTINE FESTIVAL",
-      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/P2BziTeG13ueWviZc4y6Pdi2JZBTPYVDX9Wjp1ii.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/dcfatu2XK83cvpfsIBPSg0qfPe3cLIMrE64c1Vs6.jpg",
-      "venue": "Air Force Ground Colombo",
-      "city": "Colombo 02",
-      "dateTime": "2027-01-30T16:00:00.000Z",
-      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9282072999999995,
-      "longitude": 79.8482454
-    },
-    {
       "id": "ticketsministry-1458",
       "source": "TicketsMinistry",
       "name": "ROAD TO කාලවාසි",
@@ -794,6 +794,29 @@
       ],
       "latitude": 6.836456499277848,
       "longitude": 80.95378350269395
+    },
+    {
+      "id": "ticketsministry-1483",
+      "source": "TicketsMinistry",
+      "name": "LOVE LAND – VALENTINE FESTIVAL",
+      "description": "<p>LOVE LAND – VALENTINE FESTIVAL is a new festival experience in Sri Lanka, bringing together music, love, creativity, exciting activities and stunning visuals. Featuring two unique experiences, 𝗦𝗨𝗡𝗦𝗘𝗧 𝗟𝗢𝗩𝗘 and 𝗠𝗜𝗗𝗡𝗜𝗚𝗛𝗧 𝗟𝗢𝗩𝗘 , the festival is designed for couples, friends and music lovers to connect, celebrate and create unforgettable memories. Presented by Lion Roars Productions.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/P2BziTeG13ueWviZc4y6Pdi2JZBTPYVDX9Wjp1ii.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/dcfatu2XK83cvpfsIBPSg0qfPe3cLIMrE64c1Vs6.jpg",
+      "venue": "Air Force Ground Colombo",
+      "city": "Colombo 02",
+      "dateTime": "2027-01-30T16:00:00.000Z",
+      "originalDateStr": "Sat, Jan 30, 2027, 09:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/love-land-valentine-festival/6b2534e373dcc",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.9282072999999995,
+      "longitude": 79.8482454
     },
     {
       "id": "ticketsministry-1446",
@@ -890,29 +913,6 @@
       "longitude": 79.87453333333333
     },
     {
-      "id": "ticketsministry-1488",
-      "source": "TicketsMinistry",
-      "name": "ADITHA RK UNFILTERED",
-      "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
-      "venue": "Colombo",
-      "city": "Colombo 01",
-      "dateTime": "2027-02-06T19:00:00.000Z",
-      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3500,
-      "maxPrice": 36000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Conert"
-      ],
-      "latitude": 6.921836877837569,
-      "longitude": 79.81500565289788
-    },
-    {
       "id": "ticketsministry-1487",
       "source": "TicketsMinistry",
       "name": "MATHAKA",
@@ -934,6 +934,29 @@
       ],
       "latitude": 7.291580013729532,
       "longitude": 80.63412811129967
+    },
+    {
+      "id": "ticketsministry-1488",
+      "source": "TicketsMinistry",
+      "name": "ADITHA RK UNFILTERED",
+      "description": "<p>This Valentine’s Day, experience Adithya RK Unfiltered, a premium musical evening that brings the artist closer to his audience through personal interactions, storytelling and music. Featuring a dynamic blend of his independent releases and popular film tracks, the Colombo edition introduces a more elevated, high-energy setting while preserving the intimate connection that defines Unfiltered. Designed for Tamil music lovers and those seeking a distinctive Valentine’s Day experience, the evening promises an engaging live performance, meaningful audience moments and an unforgettable celebration of music.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/FsJx1ypX6vUZhCQJj6arMJ0AFvrfzW2wrSRLgmyE.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/RRmFiqxulMTdbI6eU2Z928gGPzg54YObpCNrDyB3.jpg",
+      "venue": "Colombo",
+      "city": "Colombo 01",
+      "dateTime": "2027-02-06T19:00:00.000Z",
+      "originalDateStr": "Sun, Feb 7, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3500,
+      "maxPrice": 36000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/aditha-rk-unfiltered/6b2a32455a26e",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Conert"
+      ],
+      "latitude": 6.921836877837569,
+      "longitude": 79.81500565289788
     },
     {
       "id": "ticketsministry-1412",
@@ -1053,29 +1076,6 @@
       "longitude": 79.8519
     },
     {
-      "id": "ticketsministry-1452",
-      "source": "TicketsMinistry",
-      "name": "SITHATA HUSMAK",
-      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
-      "venue": "Horana Water Farm Katuhena",
-      "city": "Horana",
-      "dateTime": "2027-02-13T18:30:00.000Z",
-      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2000,
-      "maxPrice": 5000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.7149244932810515,
-      "longitude": 80.08676767499455
-    },
-    {
       "id": "ticketsministry-1442",
       "source": "TicketsMinistry",
       "name": "AMARANEEYA SWARA MATARA",
@@ -1097,6 +1097,29 @@
       ],
       "latitude": 5.937981700000001,
       "longitude": 80.5734152
+    },
+    {
+      "id": "ticketsministry-1452",
+      "source": "TicketsMinistry",
+      "name": "SITHATA HUSMAK",
+      "description": "<p>SITHATA HUSMAK – A Musical Experience Like No Other ❤️🌿 Escape the busy city life and immerse yourself in a beautiful evening filled with love, nature, and music. Sithata Husmak is not just another musical event. It’s a unique experience where beautiful melodies meet the peaceful beauty of nature, creating unforgettable memories with the people you love. Join us for an extraordinary evening surrounded by nature, featuring amazing live musical performances, a relaxing atmosphere, and beautiful moments to cherish forever. 📍 Venue: Water Farm, Katuhena, Horana 📅 Date: February 13 🎟️ Ticket Categories: LKR 5,000 | LKR 3,000 | LKR 2,000 Come, feel the music, embrace nature, and create memories that stay in your heart. Organized by Lumin Events.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/ntEl0yzSfxxnkhUj28HgfupaH1WBN6g0nR5WqcqU.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/YGcqSP6svOwHfRhWsb2kTB8ANGpZjaByUGysNfWQ.jpg",
+      "venue": "Horana Water Farm Katuhena",
+      "city": "Horana",
+      "dateTime": "2027-02-13T18:30:00.000Z",
+      "originalDateStr": "Sun, Feb 14, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2000,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sithata-husmak/6b13fc8d45802",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.7149244932810515,
+      "longitude": 80.08676767499455
     },
     {
       "id": "ticketsministry-1460",
@@ -1309,7 +1332,7 @@
     {
       "id": "ticketsministry-1491",
       "source": "TicketsMinistry",
-      "name": "THE FRIENDS ONLY CAPTURE",
+      "name": "THE FRIENDS ONLY CAPTURE 2",
       "description": "<p>300 SOULS. ONE KINGDOM. ONE NIGHT. ⚔️ THE FRIENDS ONLY CAPTURE II: RISE OF THE KNIGHTS 📅 27 FEBRUARY 2027 📍 DOWNSOUTH Limited access. No ordinary gathering. Only 300 souls will enter. For more information: 074 273 0205</p>",
       "bannerUrl": "https://cdn.ticketsministry.com/events/9hvwv8qrVq0pSFDGuI0C37Kd3uCNIX9LT7Axw0u6.jpg",
       "posterUrl": "https://cdn.ticketsministry.com/events/IMEy3FeZ8Lem3655MrGTszA2Sjys7ZNBzQ70CZEO.jpg",
@@ -1320,7 +1343,7 @@
       "priceCurrency": "LKR",
       "minPrice": 2000,
       "maxPrice": 2000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/the-friends-only-capture/6b2bc7fc8afde",
+      "ticketLink": "https://www.ticketsministry.com/concerts/the-friends-only-capture-2/6b2bc7fc8afde",
       "status": "active",
       "tags": [
         "Concert",
@@ -1351,6 +1374,29 @@
       ],
       "latitude": 7.507550900000001,
       "longitude": 80.40448719999999
+    },
+    {
+      "id": "ticketsministry-1497",
+      "source": "TicketsMinistry",
+      "name": "SAPTHA 2027",
+      "description": "<p>SAPTHA 2027 is a musical initiative organised by the Fashion Design Students’ Society (FDSS) of the University of Moratuwa. Designed for university students, academics, staff members, alumni and music enthusiasts, it brings people together to enjoy live music, relax and experience an evening of entertainment and fun.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/listings/202612281700-saptha-2027-listing-banner.png",
+      "posterUrl": "https://cdn.ticketsministry.com/events/rBJxWTWEmpq7glsSAWYsaVDsw4ivNkjLmyE2qfqk.jpg",
+      "venue": "Lagaan University of Moratuwa.",
+      "city": "Moratuwa",
+      "dateTime": "2027-03-04T17:30:00.000Z",
+      "originalDateStr": "Thu, Mar 4, 2027, 11:00 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 1500,
+      "maxPrice": 5000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/saptha-2027/6b3384b967d2a",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 6.796820148300174,
+      "longitude": 79.89944188858541
     },
     {
       "id": "ticketsministry-1495",
