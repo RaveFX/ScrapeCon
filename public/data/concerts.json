@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-29T00:26:58.391Z",
+  "lastSyncTime": "2026-12-29T09:05:52.956Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 59,
-    "Total": 66
+    "TicketsMinistry": 58,
+    "Total": 65
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1337",
-      "source": "TicketsMinistry",
-      "name": "PUB LONDON NUWARA ELIYA 28TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/XFKUzpOrAEnzAYEbQGdTSETI9raHjNs82JdiID7x.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/oa5SjC67my6pN2QusjaKzro5kCeVhijwqQwIC4fH.png",
-      "venue": "Nuwara Eliya",
-      "city": "Nuwara Eliya",
-      "dateTime": "2026-12-28T16:00:00.000Z",
-      "originalDateStr": "Mon, Dec 28, 2026, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 20000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-28th-december/6acc721d192ef",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9513662,
-      "longitude": 80.780947
-    },
     {
       "id": "ticketsministry-1338",
       "source": "TicketsMinistry",
@@ -285,29 +262,6 @@
       "longitude": 79.8599793793457
     },
     {
-      "id": "ticketsministry-1400",
-      "source": "TicketsMinistry",
-      "name": "RUM JUNGLE",
-      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
-      "venue": "The Doctor's House",
-      "city": "Matara",
-      "dateTime": "2027-01-09T18:00:00.000Z",
-      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 5000,
-      "maxPrice": 7000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 5.936925500000001,
-      "longitude": 80.5153909
-    },
-    {
       "id": "ticketsministry-1463",
       "source": "TicketsMinistry",
       "name": "COOL BLAST - SEASON 05",
@@ -329,6 +283,29 @@
       ],
       "latitude": 6.868172250426492,
       "longitude": 79.96506105463605
+    },
+    {
+      "id": "ticketsministry-1400",
+      "source": "TicketsMinistry",
+      "name": "RUM JUNGLE",
+      "description": "<p>Rum Jungle are coming to Sri Lanka — for the first time. </p><p>The Australian indie four-piece make their Sri Lankan debut at The Doctor's House on Saturday 9 January 2027, on their January Asia tour — and this is a night worth clearing your calendar for. They arrive off the back of second album Marginalia, which debuted at #2 on the ARIA Albums Chart, and a year of touring across Australia, North America, the UK and Europe. </p><p>Returning to Asia with new music and plenty of familiar favourites — after shows in Singapore, Bali and Tokyo — Rum Jungle are ready to reconnect with old fans and win over new ones. Raw alternative rock, jangling indie guitars and emotionally charged songwriting: music that sits somewhere between euphoria and uncertainty. </p><p>Add festival sets at Austin City Limits, Shaky Knees, Spilt Milk, Japan's CUEW Showcase and the Singapore F1 Grand Prix, and you have a band at the top of their rise. </p><p>One night. Sri Lanka's premier live music venue. First time, no second chances. </p><p>Tickets are on sale online now — book early, this will sell out fast.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/uTJz7O3RorL84ZoxyLJPJZMbqv4Z0Mvu2wJ6FyTv.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/eRxzQQ3JTYoFPxA6qani56jCxj6KJshBjEflRDeU.jpg",
+      "venue": "The Doctor's House",
+      "city": "Matara",
+      "dateTime": "2027-01-09T18:00:00.000Z",
+      "originalDateStr": "Sat, Jan 9, 2027, 11:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 5000,
+      "maxPrice": 7000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/rum-jungle/6af75b8d156b0",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Outdoor Musical Concert"
+      ],
+      "latitude": 5.936925500000001,
+      "longitude": 80.5153909
     },
     {
       "id": "oneticket-452",
@@ -426,29 +403,6 @@
       "longitude": 80.70625
     },
     {
-      "id": "ticketsministry-1330",
-      "source": "TicketsMinistry",
-      "name": "SOBASARA LIVE IN CONCERT 2027",
-      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
-      "venue": "Holy Cross College Auditorium Gampaha",
-      "city": "Gampaha",
-      "dateTime": "2027-01-16T18:30:00.000Z",
-      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 3000,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 7.088022577256503,
-      "longitude": 80.0026606708474
-    },
-    {
       "id": "ticketsministry-1383",
       "source": "TicketsMinistry",
       "name": "THE CLUB MEMBERS",
@@ -470,6 +424,29 @@
       ],
       "latitude": 6.929170393070663,
       "longitude": 79.8467212749966
+    },
+    {
+      "id": "ticketsministry-1330",
+      "source": "TicketsMinistry",
+      "name": "SOBASARA LIVE IN CONCERT 2027",
+      "description": "<p>Sri Lankan classical music programme. Organized by NALANDA LEGENDS 97. Details regarding the concert are provided below. Concert Name - සොබාසර 2027  Concert Date - 2027 January 16th Concert </p><p>Venue - Holycross Auditorium, Gampaha  </p><p>Artists - Sunil Edirisinghe | Karunarathne Diulgane | Suneera Sumanga | Anjalee Herath </p><p>Music band - දස්සන සමීර ප්‍රමුඛ ත්‍රෛයිලෝ </p><p>Compere - Nalin Herath </p><p>Tickets price 10,000/=, 7,500/=, 5,000/=, 3,000/=</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/TcO1n4VY8tH47u4xgL52ObKgRH2waBipHE3Dc0jj.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/vXyaDSLvRrzl2e0jpGfpGgyDiCWTrYBUjsUFV6eu.jpg",
+      "venue": "Holy Cross College Auditorium Gampaha",
+      "city": "Gampaha",
+      "dateTime": "2027-01-16T18:30:00.000Z",
+      "originalDateStr": "Sun, Jan 17, 2027, 12:00 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 3000,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/sobasara-live-in-concert-2027/6ac4fe6c6ee12",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 7.088022577256503,
+      "longitude": 80.0026606708474
     },
     {
       "id": "ticketsministry-1440",
@@ -542,29 +519,6 @@
       "longitude": 79.86562587418905
     },
     {
-      "id": "ticketsministry-1395",
-      "source": "TicketsMinistry",
-      "name": "HELLO KANDY – SECOND CALL",
-      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
-      "venue": "Kandy",
-      "city": "Kandy",
-      "dateTime": "2027-01-23T11:00:00.000Z",
-      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 6000,
-      "maxPrice": 12000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "EDM"
-      ],
-      "latitude": 7.2945434344322715,
-      "longitude": 80.58458160381763
-    },
-    {
       "id": "ticketsministry-1417",
       "source": "TicketsMinistry",
       "name": "THE SUBCULTURE",
@@ -586,6 +540,29 @@
       ],
       "latitude": 6.950902500000001,
       "longitude": 80.2014267
+    },
+    {
+      "id": "ticketsministry-1395",
+      "source": "TicketsMinistry",
+      "name": "HELLO KANDY – SECOND CALL",
+      "description": "<p>On Saturday, 23 January 2027, HELLO KANDY – SECOND CALL brings electronic music and Kandyan heritage together in Sri Lanka’s hill capital. Inspired by Kandyan folklore, The Enchanted Call tells the story of a mysterious guardian whose invitation leads back to Kandy. Bring your crew and join us on the dance floor.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/8mrKVSRm1JvB3UJeLnNbiBm3bDBO243fnxyt40wW.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/BtO5MR2hXpt6nkDtVLjIE0tnVbRCMmjgJ6QOxpXy.jpg",
+      "venue": "Kandy",
+      "city": "Kandy",
+      "dateTime": "2027-01-23T11:00:00.000Z",
+      "originalDateStr": "Sat, Jan 23, 2027, 04:30 PM",
+      "priceCurrency": "LKR",
+      "minPrice": 6000,
+      "maxPrice": 12000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/hello-kandy-second-call/6af3e7fca3e03",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "EDM"
+      ],
+      "latitude": 7.2945434344322715,
+      "longitude": 80.58458160381763
     },
     {
       "id": "ticketsministry-1416",
@@ -1214,29 +1191,6 @@
       "longitude": 80.31658034784374
     },
     {
-      "id": "ticketsministry-1494",
-      "source": "TicketsMinistry",
-      "name": "SYMPHONY OF LOVE",
-      "description": "<p>Celebrate love this Valentine's Day with an enchanting evening of timeless melodies and heartfelt musical performances. ආදරණීය සංධ්වනිය – Symphony of Love brings together some of Sri Lanka’s most beloved artists for a memorable night filled with romance, nostalgia, and musical harmony.</p><p>Experience the magic of live music as legendary voices and contemporary talent come together to create a beautiful symphony of love. Whether you are celebrating with your loved one, family, or friends, this special evening promises an unforgettable musical experience.</p><h3>Featuring</h3><ul><li><p>T.M. Jayaratne</p></li><li><p>Suneera Sumanga</p></li><li><p>Rohana Siriwardena</p></li><li><p>Sandya Bulathsinhala</p></li><li><p>Nimal Gunasekara</p></li><li><p>Maya Damayanthi</p></li></ul><h3>Event Details</h3><ul><li><p>Date: Sunday, 14th February 2027</p></li><li><p>Time: 7.00 PM</p></li><li><p>Venue: BMICH, Colombo</p></li><li><p>Ticket Prices: LKR 2,500 | 3,500 | 6,500 | 10,000</p></li></ul><p>Let the melodies speak the language of love and make this Valentine's Day truly unforgettable.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/g9QeUudIqmzbIwh0L9866E28RhuLnWhF66c9WVae.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/flxGOMxJmxOPeyyx1lueG2NEM060UHWG1XPVwjlW.jpg",
-      "venue": "BMICH",
-      "city": "Colombo 07",
-      "dateTime": "2027-02-14T19:00:00.000Z",
-      "originalDateStr": "Mon, Feb 15, 2027, 12:30 AM",
-      "priceCurrency": "LKR",
-      "minPrice": 2500,
-      "maxPrice": 10000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/symphony-of-love/6b32532f618e3",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Indoor Musical Concert"
-      ],
-      "latitude": 6.901133268661735,
-      "longitude": 79.86998932406588
-    },
-    {
       "id": "ticketsministry-1388",
       "source": "TicketsMinistry",
       "name": "PREMAWALOKA LOVE IN CONCERT",
@@ -1258,6 +1212,29 @@
       ],
       "latitude": 6.913580993085938,
       "longitude": 79.86562587418905
+    },
+    {
+      "id": "ticketsministry-1494",
+      "source": "TicketsMinistry",
+      "name": "SYMPHONY OF LOVE",
+      "description": "<p>Celebrate love this Valentine's Day with an enchanting evening of timeless melodies and heartfelt musical performances. ආදරණීය සංධ්වනිය – Symphony of Love brings together some of Sri Lanka’s most beloved artists for a memorable night filled with romance, nostalgia, and musical harmony.</p><p>Experience the magic of live music as legendary voices and contemporary talent come together to create a beautiful symphony of love. Whether you are celebrating with your loved one, family, or friends, this special evening promises an unforgettable musical experience.</p><h3>Featuring</h3><ul><li><p>T.M. Jayaratne</p></li><li><p>Suneera Sumanga</p></li><li><p>Rohana Siriwardena</p></li><li><p>Sandya Bulathsinhala</p></li><li><p>Nimal Gunasekara</p></li><li><p>Maya Damayanthi</p></li></ul><h3>Event Details</h3><ul><li><p>Date: Sunday, 14th February 2027</p></li><li><p>Time: 7.00 PM</p></li><li><p>Venue: BMICH, Colombo</p></li><li><p>Ticket Prices: LKR 2,500 | 3,500 | 6,500 | 10,000</p></li></ul><p>Let the melodies speak the language of love and make this Valentine's Day truly unforgettable.</p>",
+      "bannerUrl": "https://cdn.ticketsministry.com/events/g9QeUudIqmzbIwh0L9866E28RhuLnWhF66c9WVae.jpg",
+      "posterUrl": "https://cdn.ticketsministry.com/events/flxGOMxJmxOPeyyx1lueG2NEM060UHWG1XPVwjlW.jpg",
+      "venue": "BMICH",
+      "city": "Colombo 07",
+      "dateTime": "2027-02-14T19:00:00.000Z",
+      "originalDateStr": "Mon, Feb 15, 2027, 12:30 AM",
+      "priceCurrency": "LKR",
+      "minPrice": 2500,
+      "maxPrice": 10000,
+      "ticketLink": "https://www.ticketsministry.com/concerts/symphony-of-love/6b32532f618e3",
+      "status": "active",
+      "tags": [
+        "Concert",
+        "Indoor Musical Concert"
+      ],
+      "latitude": 6.901133268661735,
+      "longitude": 79.86998932406588
     },
     {
       "id": "ticketsministry-1484",
