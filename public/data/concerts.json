@@ -1,5 +1,5 @@
 {
-  "lastSyncTime": "2026-12-30T13:40:32.953Z",
+  "lastSyncTime": "2026-12-30T20:32:45.600Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
@@ -1387,7 +1387,7 @@
       "dateTime": "2027-03-04T17:30:00.000Z",
       "originalDateStr": "Thu, Mar 4, 2027, 11:00 PM",
       "priceCurrency": "LKR",
-      "minPrice": 1500,
+      "minPrice": 1400,
       "maxPrice": 5000,
       "ticketLink": "https://www.ticketsministry.com/concerts/saptha-2027/6b3384b967d2a",
       "status": "active",
