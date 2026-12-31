@@ -1,35 +1,12 @@
 {
-  "lastSyncTime": "2026-12-31T02:08:26.446Z",
+  "lastSyncTime": "2026-12-31T11:55:48.153Z",
   "counts": {
     "MyTickets": 0,
     "OneTicket": 7,
-    "TicketsMinistry": 60,
-    "Total": 67
+    "TicketsMinistry": 59,
+    "Total": 66
   },
   "concerts": [
-    {
-      "id": "ticketsministry-1339",
-      "source": "TicketsMinistry",
-      "name": "PUB LONDON NUWARA ELIYA 30TH DECEMBER",
-      "description": "<p>PUB LONDON PARANA PUB EKA - NUWARA ELIYA</p><p>The best event this season is ready for you, the biggest pub in nuwara eliya, come enjoy and experinece the season at PUB LONDON PARANA PUB EKA - NUWARA ELIYA.</p>",
-      "bannerUrl": "https://cdn.ticketsministry.com/events/wr81mKu5x66ItaEfm0fjsYPzDLIfOtsDguqxcGok.jpg",
-      "posterUrl": "https://cdn.ticketsministry.com/events/wtcGv6CUZmWxG7d0CD4hFOZfPY4nkqRTHreWwjXf.png",
-      "venue": "Nuwara Eliya",
-      "city": "Nuwara Eliya",
-      "dateTime": "2026-12-30T16:00:00.000Z",
-      "originalDateStr": "Wed, Dec 30, 2026, 09:30 PM",
-      "priceCurrency": "LKR",
-      "minPrice": 1000,
-      "maxPrice": 25000,
-      "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-30th-december/6acc729c56892",
-      "status": "active",
-      "tags": [
-        "Concert",
-        "Outdoor Musical Concert"
-      ],
-      "latitude": 6.9513662,
-      "longitude": 80.780947
-    },
     {
       "id": "ticketsministry-1340",
       "source": "TicketsMinistry",
@@ -43,7 +20,7 @@
       "originalDateStr": "Thu, Dec 31, 2026, 09:30 PM",
       "priceCurrency": "LKR",
       "minPrice": 1000,
-      "maxPrice": 20000,
+      "maxPrice": 30000,
       "ticketLink": "https://www.ticketsministry.com/concerts/pub-london-nuwara-eliya-31st-december/6acc72cb747b0",
       "status": "active",
       "tags": [
